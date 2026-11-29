@@ -249,6 +249,81 @@ body:has(.hamburguer:hover) .painel,
     transform: translateY(-2px);
 }
 
+.lugares-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 250px);
+    justify-content: center;
+    gap: 20px;
+    margin: 10px auto;
+    padding: 0 10px;
+}
+
+.lugar-card {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    background-color: var(--branco);
+    color: var(--roxo);
+    border: 1px solid var(--rosa);
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.lugar-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    background-color: var(--rosa);
+    border-radius: 10px;
+}
+
+.lugar-card h3 {
+    margin: 5px 0 10px;
+    font-family: Georgia, serif;
+    font-size: 1.3rem;
+    font-weight: normal;
+    line-height: 26px;
+    min-height: 52px;
+}
+
+.especialidade,
+.localizacao,
+.agendar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.especialidades {
+    align-self: flex-start;
+    padding: 3px 8px;
+    background-color: var(--rosa);
+    border-radius: 6px;
+    font-size: 0.85rem;
+}
+
+.localizacao {
+    margin: 12px 0;
+    font-size: 0.9rem;
+}
+
+.localizacao i {
+    color: var(--roxo-hover);
+}
+
+.agendar {
+    justify-content: center;
+    margin-top: 5px;
+    padding: 10px;
+    background-color: var(--roxo);
+    color: var(--branco);
+    border-radius: 10px;
+}
+
+.agendar:hover {
+    background-color: var(--rosa);
+    color: var(--roxo);
+}
 .principais-escolhas {
     background: var(--fundo);
     padding: 80px 8%;
