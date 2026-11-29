@@ -159,7 +159,7 @@ body {
     width: 190px;
     transform: translateX(-150%);
     transition: transform 0.65s ease;
-    background-color: rgba(14, 28, 64, 10);
+    background-color: rgba(14, 28, 64, 0.9);
     color: var(--cor-texto-sobre-primaria);
     position: fixed;
     z-index: 1000;
