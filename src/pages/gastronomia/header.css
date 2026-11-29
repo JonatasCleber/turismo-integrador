@@ -3,9 +3,9 @@
   --dourado-detalhes: #d8b879;
   --branco-cards: #ffffff;
   --terracota-botoes: #c66b45;
-  --verde-escuro-cabecalho: #283b2d;
   --verde-claro-letras: #71805a;
   --cinza-letras: #202020;
+  --verde-escuro-cabecalho: #4b1912;
 }
 
 .pesquisa {
@@ -60,6 +60,7 @@
   position: fixed;
   width: 100%;
   z-index: 1000;
+  box-shadow: 0 7px 20px rgba(0, 0, 0, 0.3);
 }
 .navTags a:hover {
   color: #ffe0a3;
@@ -99,20 +100,34 @@
 .painel {
     display: flex;
     flex-direction: column;
+<<<<<<< Updated upstream
     gap: 15px;
+=======
+>>>>>>> Stashed changes
     height: 100vh;
     width: 200px;
     transform: translateX(-150%);
     transition: transform 0.65s ease;
     background-color: var(--verde-escuro-cabecalho);
-    color: var(--dourado-detalhes);
     position: fixed;
     z-index: 1000;
+    box-shadow: 0 18px 30px rgba(0, 0, 0, 0.45);
 }
 
+<<<<<<< Updated upstream
 .painel a {
     text-decoration: none;
     padding: 15px 15px;
+=======
+.links {
+    display: flex;
+    flex-direction: column;
+}
+
+.links a {
+    text-decoration: none;
+    padding: 17px 28px;
+>>>>>>> Stashed changes
     font-weight: 600;
     color: #f5efe8;
     position: relative;
@@ -120,7 +135,11 @@
     border-bottom: solid 0.1px rgba(255, 255, 255, 0.082);
 }
 
+<<<<<<< Updated upstream
 .painel a:hover {
+=======
+.links a:hover {
+>>>>>>> Stashed changes
     background-color: rgba(255, 255, 255, 0.12);
     border-left: solid 2px white;
     color: var(--dourado-detalhes);
