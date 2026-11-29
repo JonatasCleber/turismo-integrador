@@ -1,43 +1,76 @@
-<!doctype html>
-<html lang="pt-BR">
+<!DOCTYPE html>
+<html lang="pt-br">
+
 
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Login</title>
-  <link rel="stylesheet" href="/src/components/css/login.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Turismo</title>
 </head>
 
+
 <body>
+    <header>
+        <nav>
+            <div class="turismoj">
+               <img src="/turismo-integrador/src/pages/login2/img/logo.png" alt="Logo Portal Mandacaru" class="logoj">
+                <a class="voltarj" href="/turismo-integrador/src/pages/bem-estar/Bem_estar.html">página inicial</a>
+            </div>
+        </nav>
+    </header>
+    </header>
+    <section class="hero">
+        <div class="telamenu0">
+            <div class="login0">
+                <div class="menu-login0">
+                    <form class="tela-login0">
+                        <div class="primeirotexto">
+                            <h3 class="textop0">Boas-vindas de volta!</h3>
+                            <div class="paragrafodologin0">Estamos muito animados em te ver novamente!</div>
+                        </div>
+                        <div class="organizatext0">
+                            <h3 class="Email0">Email</h3>
+                            <h4 class="asteristico01">*</h4>
+                        </div>
+                            <input type="email" class="login0">
+                        <br>
+                        <div class="organizatext0">
+                            <h3 class="textop0">Senha</h3>
+                            <h4 class="asteristico02">*</h4>
+                        </div>
+                        <input type="password" class="senha0" id="senha">
 
-  <main class="login-container">
+                        <div class="checkpoint0">
+                            <div class="svg0">
+                                <h4 class="salvarlogin0">Salvar login</h4>
+                                <a class="senhaesquecida0" href="novasenha.html">Senha Esquecida</a>
+                            </div>
 
-    <div class="login-header">
-      <h1>Bem-vindo de volta</h1>
-      <p>Entre na sua conta para continuar.</p>
-    </div>
+                        </div>
+                        <button type="button" class="Entrar0">Entrar</button>
+                </div>
+               <!-- <iframe class="site"></iframe>-->
+                <div class="cta">Não tem uma conta?
+                   <div class="itensdocta">
+                    <a class="cta20" href="cadastrocliente.html">Cadastre agora</a>
+                     <a class="cta19" href="comercio.html">Cadastre comercio</a>
+                     </div>
+                    </div>
 
-    <form class="login-form">
+                </button>
+            </div>
+        </div>
+        </div>
+        </div>
 
-      <label for="email">E-mail</label>
-      <input type="email" id="email" placeholder="Digite seu e-mail" required />
+    </section>
 
-      <label for="senha">Senha</label>
-      <input type="password" id="senha" placeholder="Digite sua senha" required />
 
-      <a href="" class="esqueci-senha"> Esqueceu sua senha? </a>
 
-      <button type="submit">Entrar</button>
-
-    </form>
-
-    <p class="cadastro">
-      Não tem uma conta?
-      <a href="">Cadastre-se</a>
-    </p>
-  </main>
-
-  <script src="/src/components/js/login.js"></script>
+   <script src="Conta.js" defer></script>
 </body>
+
+
 
 </html>
