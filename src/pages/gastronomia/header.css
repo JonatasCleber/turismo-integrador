@@ -1,7 +1,3 @@
-/*=================
-  PALETA DE CORES
-=================*/
-
 :root {
   --creme-fundo-principal: #f5efe4;
   --dourado-detalhes: #d8b879;
@@ -11,15 +7,6 @@
   --verde-claro-letras: #71805a;
   --cinza-letras: #202020;
 }
-
-/*==================
-  PADRÕES GERAIS
-==================*/
-
-
-/*=============
-  PESQUISA
-=============*/
 
 .pesquisa {
   display: flex;
@@ -63,10 +50,6 @@
   color: var(--branco-cards);
 }
 
-/*=============
-  NAVEGAÇÃO
-=============*/
-
 .nav1 {
   display: flex;
   align-items: center;
@@ -89,10 +72,6 @@
     display: block;
     flex-shrink: 0;
 }
-
-/*==============
-  BOTÃO ENTRAR
-==============*/
 
 .btnEntrar {
   margin-right: 10px;
@@ -117,14 +96,10 @@
   gap: 10px;
 }
 
-/*==============
-  PAINEL LATERAL
-==============*/
-
 .painel {
     display: flex;
     flex-direction: column;
-    gap: 30px;
+    gap: 15px;
     height: 100vh;
     width: 200px;
     transform: translateX(-150%);
@@ -136,12 +111,19 @@
 }
 
 .painel a {
-  text-decoration: none;
-  color: var(--dourado-detalhes);
-  transition: 0.2s;
-  position: relative;
-  top: 150px;
-  left: 20px;
+    text-decoration: none;
+    padding: 15px 15px;
+    font-weight: 600;
+    color: #f5efe8;
+    position: relative;
+    top: 170px;
+    border-bottom: solid 0.1px rgba(255, 255, 255, 0.082);
+}
+
+.painel a:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    border-left: solid 2px white;
+    color: var(--dourado-detalhes);
 }
 
 .hamburguer {
