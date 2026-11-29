@@ -104,6 +104,8 @@ body {
     position: fixed;
     width: 100%;
     z-index: 1000;
+    box-shadow: 0 7px 20px rgba(0, 0, 0, 0.253);
+    backdrop-filter: blur(3px);
 }
 
 .navTags a:hover {
@@ -163,6 +165,7 @@ body {
     color: var(--cor-texto-sobre-primaria);
     position: fixed;
     z-index: 1000;
+    backdrop-filter: blur(3px);
 }
 
 .painel a {
