@@ -78,7 +78,7 @@ header {
     justify-content: space-between;
     background-color: rgb(255, 255, 255);
     color: rgb(74, 69, 76);
-    font-size: 1.1rem;
+    font-size: 1.0rem;
     border-radius: 10px;
 }
 .menu-login0{
@@ -109,7 +109,7 @@ header {
     justify-content: center;
     position: relative;
     right: 0px;
-    margin: 0 20 10px 0;
+    margin: 20;
     font-size: 2.1rem;
     color: rgb(74, 69, 76);
 }
@@ -129,6 +129,9 @@ header {
 .paragrafodologin0{
     margin: 0 0 20px 0;
     font-size: 1.1rem;
+    text-align: center;
+    border-bottom: 1px solid rgb(226, 224, 224);
+    padding: 10px;
 }
 .organizatext0{
     display: flex;
@@ -194,7 +197,7 @@ input.login0:hover,
      border-radius: 10px;
     border:none;
     margin-top: 20px;
-    font-size: 1.1rem;
+    font-size: 1.0rem;
     box-shadow: 0 2px 12px oklch(89.143% 0.0001 271.152 / 0.076);
     color: rgb(255, 252, 252);
     cursor: pointer;
@@ -640,9 +643,9 @@ summary:hover {
 .textop1 {
     display: flex;
     justify-content: center;
-    font-size: 1.5rem;
+    font-size: 1.2rem;
     color: rgb(74, 69, 76);
-    margin-bottom: 10px;
+    margin-bottom: 0px;
     position: relative;
     top: -6px;
 }
@@ -654,13 +657,13 @@ summary:hover {
 .Email {
     position: relative;
 
-    font-size: 1.1rem;
+    font-size: 1.0rem;
     color: rgb(74, 69, 76);
 }
 .asteristico {
     position: relative;
     left: 4px;
-    font-size: 1.1rem;
+    font-size: 1.0rem;
     color: oklch(31.918% 0.00283 16.601);
 }
 input.login {
@@ -669,7 +672,7 @@ input.login {
     padding: 0 10px;
     box-sizing: border-box;
     border-radius: 10px;
-    font-size: 1.1rem;
+    font-size: 1.0rem;
     border: 1px solid oklch(75.328% 0.0034 15.848);
     box-shadow: 0 2px 12px oklch(89.143% 0.0001 271.152 / 0.076);
     outline: none;
@@ -685,13 +688,13 @@ input.login:hover {
     margin-bottom: 5px;
 }
 .textop2 {
-    font-size: 1.1rem;
+    font-size: 1.0rem;
     color: rgb(74, 69, 76);
 }
 .asteristico2 {
     position: relative;
     left: 4px;
-    font-size: 1.1rem;
+    font-size: 1.0rem;
     color: oklch(31.918% 0.00283 16.601);
 }
 .senha {
@@ -700,7 +703,7 @@ input.login:hover {
     padding: 0 10px;
     box-sizing: border-box;
     border-radius: 10px;
-    font-size: 1.1rem;
+    font-size: 1.0rem;
     border: 1px solid oklch(75.328% 0.0034 15.848);
     box-shadow: 0 2px 12px oklch(89.143% 0.0001 271.152 / 0.076);
     outline: none;
@@ -716,13 +719,13 @@ input.login:hover {
     margin-bottom: 5px;
 }
 .textop3 {
-    font-size: 1.1rem;
+    font-size: 1.0rem;
     color: rgb(74, 69, 76);
 }
 .asteristico3 {
     position: relative;
     left: 4px;
-    font-size: 1.1rem;
+    font-size: 1.0rem;
     color: oklch(31.918% 0.00283 16.601);
 }
 .nomedeusuario {
@@ -731,7 +734,7 @@ input.login:hover {
     padding: 0 10px;
     box-sizing: border-box;
     border-radius: 10px;
-    font-size: 1.1rem;
+    font-size: 1.0rem;
     border: 1px solid oklch(75.328% 0.0034 15.848);
     box-shadow: 0 2px 12px oklch(89.143% 0.0001 271.152 / 0.076);
     outline: none;
@@ -934,7 +937,7 @@ input.login:hover {
     color: rgb(255, 252, 252);
 }
 .salvarlogin {
-    margin-top: 10px;
+    margin-top: 15px;
     text-decoration: none;
     color: oklch(62.298% 0.17466 258.708);
     cursor: pointer;
