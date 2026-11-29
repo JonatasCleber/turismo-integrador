@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Mandacaru — Encontre os melhores espaços de beleza</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="painel">
+            <div class="links">
+                <a href="">Início</a>
+                <a href="index.html">Beleza</a>
+                <a href="../saude/index.html">Saúde</a>
+                <a href="../bem-estar/Bem_estar.html">Bem-estar</a>
+                <a href="../gastronomia/index.html">Gastronomia</a>
+                <a href="../turismo/index.html">Turismo</a>
+            </div>
+        </div>
+
+        <nav class="nav1">
+            <div class="lo-burguer">
+                <button class="hamburguer" type="button" aria-label="Abrir menu ou fechar">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <img src="../../../public/assets/images/global-img/logo.png" alt="Logo do Portal Mandacaru" class="logo">
+            </div>
+
+            <div class="pesquisa">
+
+                <input type="search" placeholder="Pesquisar" />
+                <button type="button">&#8981;</button>
+            </div>
+
+            <a href="" class="btnEntrar">Entrar</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="titulo">
+                <h1>Cuide de você nos melhores lugares.</h1>
+                <p>Encontre salões de beleza, barbearias e espaços de estética
+                    em Seabra. Cuidado, atenção e atendimento acolhedor para
+                    realçar a sua beleza do seu jeito.</p>
+            </div>
+        </section>
+
+        <section id="filtro-beleza" class="filtro-beleza">
+
+            <div class="categorias-grid">
+                <button type="button" onclick="filtrar('salao')" class="categoria">
+                    <i class="fa-solid fa-store"></i>
+                    <span>Salão de beleza</span>
+                </button>
+
+                <button type="button" onclick="filtrar('cabelo')" class="categoria">
+                    <i class="fa-solid fa-scissors"></i>
+                    <span>Cabelo</span>
+                </button>
+
+                <button type="button" onclick="filtrar('unhas')" class="categoria">
+                    <i class="fa-solid fa-hand-sparkles"></i>
+                    <span>Unhas</span>
+                </button>
+
+                <button type="button" onclick="filtrar('barbearia')" class="categoria">
+                    <i class="fa-solid fa-user-tie"></i>
+                    <span>Barbearia</span>
+                </button>
+
+                <button type="button" onclick="filtrar('maquiagem')" class="categoria">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    <span>Maquiagem</span>
+                </button>
+
+                <button type="button" onclick="filtrar('sobrancelhas')" class="categoria">
+                    <i class="fa-solid fa-eye"></i>
+                    <span>Sobrancelhas e cílios</span>
+                </button>
+
+                <button type="button" onclick="filtrar('estetica')" class="categoria">
+                    <i class="fa-solid fa-spa"></i>
+                    <span>Estética</span>
+                </button>
+
+                <button type="button" onclick="filtrar('depilacao')" class="categoria">
+                    <i class="fa-solid fa-feather"></i>
+                    <span>Depilação</span>
+                </button>
+
+                <button type="button" onclick="filtrar('todos')" class="categoria">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Ver todos</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="principais-escolhas">
+
+            <div class="mais-vistos">
+
+                <h2><i>Principais escolhas.</i></h2>
+                <span>Lugares mais vistos pelos usuários.</span>
+            </div>
+
+            <div class="servicos">
+                <div class="servico">
+                    <div class="numero">01</div>
+                    <div class="nome-servico">
+                        <h3>Josy Silva | Beauty Studio</h3>
+                        <span>Salão de beleza</span>
+                    </div>
+                    <button>Ver mais →</button>
+                </div>
+
+                <div class="servico">
+                    <div class="numero">02</div>
+                    <div class="nome-servico">
+                        <h3>Studio 7</h3>
+                        <span>Barbearia</span>
+                    </div>
+                    <button>Ver mais →</button>
+                </div>
+
+                <div class="servico">
+                    <div class="numero">03</div>
+                    <div class="nome-servico">
+                        <h3>Janaina Brasil - Estética Integrativa</h3>
+                        <span>Clinica de Estética</span>
+                    </div>
+                    <button>Ver mais →</button>
+                </div>
+
+                <div class="servico">
+                    <div class="numero">04</div>
+                    <div class="nome-servico">
+                        <h3>CN Studio de Beleza</h3>
+                        <span>Salão de beleza</span>
+                    </div>
+                    <button>Ver mais →</button>
+                </div>
+
+                <div class="servico">
+                    <div class="numero">05</div>
+                    <div class="nome-servico">
+                        <h3>Ângela Vieira Designer de Unhas</h3>
+                        <span>Unhas</span>
+                    </div>
+                    <button>Ver mais →</button>
+                </div>
+
+                <div class="servico">
+                    <div class="numero">06</div>
+                    <div class="nome-servico">
+                        <h3>Barbearia Marcelino Oliveira</h3>
+                        <span>Barbearia</span>
+                    </div>
+                    <button>Ver mais →</button>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="como-funciona" id="sobre">
+            <div class="cf-titulo">
+                <h2><i>Como funciona.</i></h2>
+                <span>Em três passos simples você encontra o lugar ideal para cuidar de si.</span>
+            </div>
+
+            <div class="cf-passos">
+                <div class="cf-card">
+                    <div class="cf-numero">1</div>
+                    <h3>Escolha a categoria</h3>
+                    <p>Cabelo, unhas, barbearia, maquiagem ou estética. Selecione o que combina com o seu momento.</p>
+                </div>
+
+                <div class="cf-card">
+                    <div class="cf-numero">2</div>
+                    <h3>Explore os lugares</h3>
+                    <p>Veja as opções da sua cidade e descubra os espaços mais procurados pelos usuários.</p>
+                </div>
+
+                <div class="cf-card">
+                    <div class="cf-numero">3</div>
+                    <h3>Entre em contato</h3>
+                    <p>Clique em "Ver mais", fale direto com o local e agende o seu horário.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="rodape-conteudo">
+
+            <section class="rodape-marca">
+                <img src="../../../public/assets/images/global-img/logo.png" alt="Logo Portal Mandacaru"
+                    class="rodape-logo">
+                <p>Descubra os melhores serviços da Chapada em um só lugar.</p>
+            </section>
+
+            <nav class="rodape-navegacao" aria-label="Categorias">
+                <h3>Categorias</h3>
+
+                <ul>
+                    <li><a href="#">Beleza</a></li>
+                    <li><a href="#">Bem-estar</a></li>
+                    <li><a href="#">Saúde</a></li>
+                    <li><a href="#">Gastronomia</a></li>
+                </ul>
+            </nav>
+
+            <nav class="rodape-navegacao" aria-label="Institucional">
+                <h3>Institucional</h3>
+
+                <ul>
+                    <li><a href="#">Sobre nós</a></li>
+                    <li><a href="#">Contato</a></li>
+                    <li><a href="#">Seja um parceiro</a></li>
+                </ul>
+            </nav>
+
+            <section class="rodape-redes">
+                <h3>Redes sociais</h3>
+
+                <div class="redes-sociais">
+                    <a href="https://www.instagram.com/mandacaru_portal/" target="_blank" rel="noopener noreferrer">
+                        <img src="../../../public/assets/images/global-img/instagram.png" alt="Instagram">
+                    </a>
+
+                    <a href="https://www.facebook.com/mandacaru_portal" target="_blank" rel="noopener noreferrer">
+                        <img src="../../../public/assets/images/global-img/facebook.png" alt="Facebook">
+                    </a>
+
+                    <a href="https://wa.me/5577999999999" target="_blank" rel="noopener noreferrer">
+                        <img src="../../../public/assets/images/global-img/whatsapp.png" alt="WhatsApp">
+                    </a>
+                </div>
+            </section>
+
+        </div>
+
+        <p class="direitos-autorais">
+            &copy; 2026 Portal Mandacarú.
+            Todos os direitos reservados.
+        </p>
+    </footer>
+
+    <script src="../login2/Conta.js" defer></script>
+    <script src="src/script.js"></script>
+</body>
+
+</html>
