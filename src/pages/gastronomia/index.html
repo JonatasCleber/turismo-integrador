@@ -21,6 +21,7 @@
       <a href="../gastronomia/index.html">Gastronomia</a>
       <a href="../turismo/index.html">Turismo</a>
     </div>
+
     <nav class="nav1">
       <div class="lo-burguer">
         <button class="hamburguer" type="button" aria-label="Abrir menu">
@@ -28,11 +29,10 @@
           <span></span>
           <span></span>
         </button>
-        <img src="../../../public/assets/images/global-img/logo.png" alt="logo" class="logo"/>
+        <img src="../../../public/assets/images/global-img/logo.png" alt="logo" class="logo" />
       </div>
 
       <div class="pesquisa">
-
         <input type="search" placeholder="Pesquisar" />
         <button type="button">&#8981;</button>
       </div>
@@ -44,6 +44,7 @@
   </header>
 
   <main>
+
     <section class="hero">
       <div>
         <h1>Criatividade servida <br>à mesa.</h1>
@@ -56,7 +57,9 @@
 
     <section class="gastronomia" id="categorias">
       <h2>Explore por categoria</h2>
+
       <div class="categorias-grid">
+
         <button onclick="filtrar('restaurantes')" class="categoria">
           <i class="fa-solid fa-utensils"></i>
           <span>Restaurantes</span>
@@ -67,7 +70,7 @@
           <span>Hamburguerias</span>
         </button>
 
-        <button onclick="filtrar('cafes')" class="categoria" >
+        <button onclick="filtrar('cafes')" class="categoria">
           <i class="fa-solid fa-mug-hot"></i>
           <span>Cafés</span>
         </button>
@@ -86,45 +89,115 @@
           <i class="fa-solid fa-location-dot"></i>
           <span>Ver todos</span>
         </button>
+
+      </div>
+    </section>
+
+    <section class="principais-escolhas">
+
+      <div class="mais-vistos">
+        <h2>
+          <i>Principais escolhas.</i>
+        </h2>
+
+        <span>
+          Lugares mais vistos pelos usuários.
+        </span>
       </div>
 
-      <section class="lugares" id="lugares">
+      <div class="servicos">
 
-        <h2>Lugares para conhecer</h2>
-
-        <p>
-          Uma seleção de lugares para sua próxima experiência gastronômica.
-        </p>
-
-        <div class="lugares-grid">
-          <a href="#" class="lugar-card" data-tipo="restaurantes">
-            <img src="assets/img/restaurante.jpg" alt="Restaurante com mesas preparadas para jantar" />
-            <h3>Restaurante</h3>
-          </a>
-
-          <a href="#" class="lugar-card" data-tipo="hamburguerias">
-            <img src="assets/img/hamburgueria.jpg" alt="Hambúrguer artesanal com queijo e salada" />
-            <h3>Hamburgueria</h3>
-          </a>
-
-          <a href="#" class="lugar-card" data-tipo="cafes">
-            <img src="assets/img/cafes.jpg" alt="Café servido em uma cafeteria aconchegante" />
-            <h3>Café</h3>
-          </a>
-          <a href="#" class="lugar-card" data-tipo="lanchonetes">
-            <img src="assets/img/lanchonete.jpg" alt="Café servido em uma cafeteria aconchegante" />
-            <h3>lanchonete</h3>
-          </a>
-
-          <a href="#" class="lugar-card" data-tipo="pizzarias">
-            <img src="assets/img/pizzaria.jpg" alt="Café servido em uma cafeteria aconchegante" />
-            <h3>pizzaria</h3>
-          </a>
+        <div class="servico">
+          <div class="numero">01</div>
+          <div class="nome-servico">
+            <h3>Restaurante Orquídea</h3>
+            <span>Restaurante</span>
+          </div>
+          <button>Ver mais →</button>
         </div>
-      </section>
+
+        <div class="servico">
+          <div class="numero">02</div>
+          <div class="nome-servico">
+            <h3>Snack Mix</h3>
+            <span>Hamburgueria</span>
+          </div>
+          <button>Ver mais →</button>
+        </div>
+
+        <div class="servico">
+          <div class="numero">03</div>
+
+          <div class="nome-servico">
+            <h3>Pizzaria Tribus</h3>
+            <span>Pizzaria</span>
+          </div>
+          <button>Ver mais →</button>
+        </div>
+
+        <div class="servico">
+          <div class="numero">04</div>
+
+          <div class="nome-servico">
+            <h3>Padaria Carvalho</h3>
+            <span>Padaria</span>
+          </div>
+          <button>Ver mais →</button>
+        </div>
+
+        <div class="servico">
+          <div class="numero">05</div>
+
+          <div class="nome-servico">
+            <h3>Edilma Café</h3>
+            <span>Cafeteria</span>
+          </div>
+          <button>Ver mais →</button>
+        </div>
+
+        <div class="servico">
+          <div class="numero">06</div>
+
+          <div class="nome-servico">
+            <h3>Atacadão dos Salgados</h3>
+            <span>Salgados</span>
+          </div>
+          <button>Ver mais →</button>
+        </div>
+
+      </div>
+
     </section>
-  </main>
+
+  <section class="como-funciona" id="sobre">
+    <div class="cf-titulo">
+        <h2><i>Como funciona.</i></h2>
+        <span>Em três passos simples você encontra o lugar ideal para saborear o melhor da gastronomia de Seabra.</span>
+    </div>
+
+    <div class="cf-passos">
+        <div class="cf-card">
+            <div class="cf-numero">1</div>
+            <h3>Escolha a categoria</h3>
+            <p>Restaurantes, hamburguerias, cafés, pizzarias ou lanchonetes. Selecione o que combina com o seu paladar.</p>
+        </div>
+
+        <div class="cf-card">
+            <div class="cf-numero">2</div>
+            <h3>Explore os lugares</h3>
+            <p>Conheça os estabelecimentos da cidade e descubra novos sabores e experiências gastronômicas.</p>
+        </div>
+
+        <div class="cf-card">
+            <div class="cf-numero">3</div>
+            <h3>Entre em contato</h3>
+            <p>Clique em "Ver mais", conheça o estabelecimento, entre em contato e aproveite sua próxima experiência gastronômica.</p>
+        </div>
+    </div>
+</section>
+
   <footer class="rodape">
+
     <div class="rodape-conteudo">
 
       <section class="rodape-marca">
@@ -141,6 +214,7 @@
           <li><a href="#">Saúde</a></li>
           <li><a href="#">Gastronomia</a></li>
         </ul>
+
       </nav>
 
       <nav class="rodape-navegacao" aria-label="Institucional">
@@ -151,24 +225,28 @@
           <li><a href="#">Contato</a></li>
           <li><a href="#">Seja um parceiro</a></li>
         </ul>
+
       </nav>
 
       <section class="rodape-redes">
         <h3>Redes sociais</h3>
 
         <div class="redes-sociais">
-          <a href="https://www.instagram.com/mandacaru_portal/" target="_blank" rel="noopener noreferrer">
-            <img src="../../../public/assets/images/global-img/instagram.png" alt="Instagram">
+
+          <a href="https://www.instagram.com/mandacaru_portal/">
+              <img src="assets/img/instagram.png" alt="Instagram">
           </a>
 
-          <a href="https://www.facebook.com/mandacaru_portal" target="_blank" rel="noopener noreferrer">
-            <img src="../../../public/assets/images/global-img/facebook.png" alt="Facebook">
+          <a href="https://www.facebook.com/mandacaru_portal">
+              <img src="assets/img/facebook.png" alt="Facebook">
           </a>
 
-          <a href="https://wa.me/5577999999999" target="_blank" rel="noopener noreferrer">
-            <img src="../../../public/assets/images/global-img/whatsapp.png" alt="WhatsApp">
+          <a href="https://wa.me/5577999999999">
+              <img src="assets/img/whatsapp.png" alt="WhatsApp">
           </a>
+
         </div>
+
       </section>
 
     </div>
@@ -177,9 +255,12 @@
       &copy; 2026 Portal Mandacarú.
       Todos os direitos reservados.
     </p>
+
   </footer>
+
   <script src="script.js"></script>
   <script src="../login2/Conta.js" defer></script>
+
 </body>
 
 </html>
