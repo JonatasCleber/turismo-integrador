@@ -16,11 +16,51 @@ body {
 
 :root {
     --creme-fundo-principal: #f5efe4;
+    --creme-claro: #f5efe8;
+    --bege-areia: #d8c9b9;
     --dourado-detalhes: #d8b879;
-    --branco-cards: #ffffff;
+    --dourado-hover: #ffe0a3;
+    --branco: #ffffff;
     --terracota-botoes: #c66b45;
+    --terracota-hover: #a94f30;
     --verde-claro-letras: #71805a;
     --cinza-letras: #202020;
+    --verde-pesquisa: #315247b2;
+    --verde-foco: #356946;
+    --verde-icone: #3f8d59;
+    --verde-escuro: #264138;
+    --verde-hover: #3b6456;
+    --verde-medio: #4a774a;
+    --verde-profundo: #162b1d;
+    --verde-card: #28433a;
+    --verde-card-escuro: #1a2c26;
+    --marrom-texto: #302a25;
+    --marrom-suave: #76695e;
+    --marrom-detalhe: #8b7663;
+    --marrom-claro: #a99888;
+    --bege-borda: #cfc2b5;
+    --verde-botao-hover: #2a4e42;
+    --creme-hover: #f7ede3;
+    --gradiente-inicio: rgba(0, 6, 6, 1);
+    --gradiente-inicio-transparente: rgba(0, 6, 6, 0.9);
+    --gradiente-meio: rgba(22, 43, 29, 1);
+    --gradiente-meio-transparente: rgba(22, 43, 29, 0.9);
+    --verde-overlay: rgba(22, 43, 29, 0.8);
+    --gradiente-fim: rgba(74, 119, 74, 1);
+    --gradiente-fim-transparente: rgba(74, 119, 74, 0.9);
+    --sombra-suave: rgba(0, 0, 0, 0.1);
+    --sombra-media: rgba(0, 0, 0, 0.3);
+    --sombra-card: rgba(0, 0, 0, 0.35);
+    --sombra-forte: rgba(0, 0, 0, 0.4);
+    --sombra-painel: rgba(0, 0, 0, 0.45);
+    --branco-placeholder: rgba(255, 255, 255, 0.438);
+    --branco-borda-sutil: rgba(255, 255, 255, 0.082);
+    --branco-hover: rgba(255, 255, 255, 0.12);
+    --texto-creme: rgba(234, 223, 204, 1);
+    --borda-creme: rgba(234, 223, 204, 0.5);
+    --texto-creme: rgb(234, 223, 204);
+    --branco-cards: var(--branco);
+    --cor-destaque: var(--bege-borda);
 }
 
 .pesquisa {
@@ -34,18 +74,18 @@ body {
     border: none;
     border-radius: 10px;
     padding: 10px;
-    background-color: rgba(216, 184, 121, 0.25);
+    background-color: rgba(255, 255, 255, 0.11);
     color: var(--branco-cards);
     outline: none;
     width: 60vh;
 }
 
 .pesquisa input::placeholder {
-    color: var(--dourado-detalhes);
+    color: var(--branco-placeholder);
 }
 
 .pesquisa input:focus {
-    outline: 1px solid var(--dourado-detalhes);
+    outline: 1px solid var(--verde-foco);
 }
 
 .pesquisa button {
@@ -56,7 +96,7 @@ body {
     background-color: transparent;
     border: none;
     border-radius: 50%;
-    color: var(--dourado-detalhes);
+    color: rgba(255, 255, 255, 0.336);
     cursor: pointer;
     transition: 0.2s;
 }
@@ -69,18 +109,18 @@ body {
     display: flex;
     align-items: center;
     gap: 20px;
-    background: linear-gradient(to right, rgba(0, 6, 6, 0.9) 15%, rgba(22, 43, 29, 0.9), rgba(74, 119, 74, 0.9));
+    background: linear-gradient(to right, var(--gradiente-inicio-transparente) 15%, var(--gradiente-meio-transparente), var(--gradiente-fim-transparente));
     color: var(--dourado-detalhes);
     justify-content: space-between;
     position: fixed;
     width: 100%;
     z-index: 1000;
-    box-shadow: 0 7px 20px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 7px 20px var(--sombra-media);
     backdrop-filter: blur(5px);
 }
 
 .navTags a:hover {
-    color: #ffe0a3;
+    color: var(--dourado-hover);
     text-decoration: underline;
 }
 
@@ -104,7 +144,7 @@ body {
 }
 
 .btnEntrar:hover {
-    background-color: #a94f30;
+    background-color: var(--terracota-hover);
 }
 
 .lo-burguer {
@@ -125,10 +165,10 @@ body {
     width: 200px;
     transform: translateX(-150%);
     transition: transform 0.65s ease;
-    background: linear-gradient(to bottom, rgba(0, 6, 6, 1) 15%, rgba(22, 43, 29, 1), rgba(74, 119, 74, 1));
+    background: linear-gradient(to bottom, var(--gradiente-inicio) 15%, var(--gradiente-meio), var(--gradiente-fim));
     position: fixed;
     z-index: 1000;
-    box-shadow: 0 18px 30px rgba(0, 0, 0, 0.45);
+    box-shadow: 0 18px 30px var(--sombra-painel);
 }
 
 .links {
@@ -140,45 +180,16 @@ body {
     text-decoration: none;
     padding: 17px 28px;
     font-weight: 600;
-    color: #f5efe8;
+    color: var(--creme-claro);
     position: relative;
     top: 170px;
-    border-bottom: solid 0.1px rgba(255, 255, 255, 0.082);
+    border-bottom: solid 0.1px var(--branco-borda-sutil);
 }
 
 .links a:hover {
-    background-color: rgba(255, 255, 255, 0.12);
+    background-color: var(--branco-hover);
     border-left: solid 2px white;
     color: var(--dourado-detalhes);
-}
-
-.account {
-    position: relative;
-    top: 30%;
-    padding: 20px;
-    text-align: center;
-}
-
-.account a {
-    display: block;
-    padding: 13px 0;
-    text-decoration: none;
-    font-family: sans-serif;
-    font-weight: 600;
-    font-size: 0.95rem;
-    letter-spacing: 1px;
-    color: #f5efe8;
-    background: rgba(255, 255, 255, 0.08);
-    border: 1px solid rgba(255, 255, 255, 0.25);
-    border-radius: 10px;
-    transition: background 0.3s ease, border-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
-}
-
-.account a:hover {
-    background: linear-gradient(135deg, rgba(74, 119, 74, 1), rgba(22, 43, 29, 1));
-    border-color: var(--dourado-detalhes);
-    color: var(--dourado-detalhes);
-    transform: translateY(-2px);
 }
 
 .hamburguer {
@@ -199,11 +210,11 @@ body {
     width: 28px;
     height: 3px;
     border-radius: 2px;
-    background: rgb(234, 223, 204);
+    background: var(--texto-creme);
 }
 
 .hamburguer:hover span {
-    background: #ffffff;
+    background: var(--branco);
 }
 
 body:has(.hamburguer:hover) .painel,
@@ -220,7 +231,7 @@ body:has(.hamburguer:hover) .painel,
     background-position: center;
     background-size: cover;
     top: 0;
-    border-bottom: solid 1px #264138;
+    border-bottom: solid 1px var(--verde-escuro);
 }
 
 .texto_pincipal {
@@ -231,7 +242,7 @@ body:has(.hamburguer:hover) .painel,
 }
 
 .d1 p {
-    color: #f5efe8;
+    color: var(--creme-claro);
     max-width: 400px;
     margin-top: 30px;
     font-size: 1.1rem;
@@ -248,7 +259,7 @@ body:has(.hamburguer:hover) .painel,
 
 .s2 {
     padding: 20px 10px;
-    background: linear-gradient(#f5efe8, #d8c9b9);
+    background: linear-gradient(var(--creme-claro), var(--bege-areia));
     position: relative;
     overflow: hidden;
 }
@@ -320,8 +331,8 @@ body:has(.hamburguer:hover) .painel,
     min-height: 60px;
     padding: 8px;
 
-    background-color: #264138;
-    color: #f5efe8;
+    background-color: var(--verde-escuro);
+    color: var(--creme-claro);
     text-decoration: none;
     text-align: center;
     border-radius: 12px;
@@ -340,7 +351,7 @@ body:has(.hamburguer:hover) .painel,
 }
 
 .categoria:hover {
-    background-color: #3b6456;
+    background-color: var(--verde-hover);
     transform: translateY(-2px);
     z-index: 1;
 }
@@ -355,7 +366,7 @@ body:has(.hamburguer:hover) .painel,
 .texto h1 {
     text-align: center;
     font-size: 55px;
-    color: #302a25;
+    color: var(--marrom-texto);
     font-weight: 500;
     border-radius: 20px;
     text-decoration: solid;
@@ -368,7 +379,7 @@ body:has(.hamburguer:hover) .painel,
 
 .texto h3 {
     font-size: 24px;
-    color: #76695e;
+    color: var(--marrom-suave);
     max-width: 600px;
     margin: 0 auto;
     position: relative;
@@ -380,11 +391,11 @@ body:has(.hamburguer:hover) .painel,
     font-family: Georgia, serif;
     font-size: 1.5rem;
     line-height: 1.7;
-    color: #1a2c26;
+    color: var(--verde-card-escuro);
     max-width: 750px;
     margin: 0 auto;
     padding: 10px 0 10px 30px;
-    border-left: 5px solid #4a774a;
+    border-left: 5px solid var(--verde-medio);
     text-align: left;
     position: relative;
     top: 70px;
@@ -393,7 +404,7 @@ body:has(.hamburguer:hover) .painel,
 /* Carrossel */
 
 .rolagem {
-    background: linear-gradient(#f5efe8, #d8c9b9);
+    background: linear-gradient(var(--creme-claro), var(--bege-areia));
 }
 
 .carrosel {
@@ -413,32 +424,32 @@ body:has(.hamburguer:hover) .painel,
 
 .conte {
     min-width: 350px;
-    background: linear-gradient(to bottom right, #162b1d, #28433a);
+    background: linear-gradient(to bottom right, var(--verde-profundo), var(--verde-card));
     border-radius: 0 50px 0 50px;
     padding: 20px;
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+    box-shadow: 0 10px 25px var(--sombra-card);
     transition: transform 0.4s, box-shadow 0.4s;
 }
 
 .conte:hover {
     transform: translateY(-10px);
-    box-shadow: 0 18px 30px rgba(0, 0, 0, 0.45);
+    box-shadow: 0 18px 30px var(--sombra-painel);
 }
 
 .conte h4 {
     font-family: Georgia, serif;
     font-size: 1.4rem;
-    color: #ffffff;
+    color: var(--branco);
     text-align: center;
     padding: 25px 15px 15px;
     margin: 0 0 15px;
-    border-bottom: 1px solid rgba(234, 223, 204, 0.5);
+    border-bottom: 1px solid var(--borda-creme);
 }
 
 .conte p {
     font-size: 1rem;
     line-height: 1.6;
-    color: rgb(234, 223, 204);
+    color: var(--texto-creme);
     text-align: center;
     padding: 0 15px 20px;
     margin: 0;
@@ -451,7 +462,7 @@ body:has(.hamburguer:hover) .painel,
     position: absolute;
     top: 90%;
     transform: translateY(-50%);
-    background-color: rgba(22, 43, 29, 0.8);
+    background-color: var(--verde-overlay);
     color: white;
     border: none;
     padding: 2px 16px;
@@ -471,13 +482,13 @@ body:has(.hamburguer:hover) .painel,
 
 #prev:hover,
 #next:hover {
-    background-color: rgba(74, 119, 74, 1);
+    background-color: var(--gradiente-fim);
 }
 
 /* principais escolhas */
 
 .principais-escolhas {
-    background: linear-gradient(#d8c9b9, #f5efe8);
+    background: linear-gradient(var(--bege-areia), var(--creme-claro));
     padding: 80px 8%;
     position: relative;
     overflow: hidden;
@@ -514,14 +525,14 @@ body:has(.hamburguer:hover) .painel,
 }
 
 .mais-vistos p {
-    color: #8b7663;
+    color: var(--marrom-detalhe);
     font-size: 12px;
     letter-spacing: 3px;
     margin-bottom: 20px;
 }
 
 .mais-vistos h2 {
-    color: #302a25;
+    color: var(--marrom-texto);
     font-size: 55px;
     font-weight: normal;
     line-height: 1.1;
@@ -534,7 +545,7 @@ body:has(.hamburguer:hover) .painel,
 
 .mais-vistos span {
     display: block;
-    color: #76695e;
+    color: var(--marrom-suave);
     font-size: 16px;
     line-height: 1.6;
     margin-top: 25px;
@@ -544,14 +555,14 @@ body:has(.hamburguer:hover) .painel,
 .servicos {
     max-width: 1100px;
     margin: auto;
-    border-top: 1px solid #cfc2b5;
+    border-top: 1px solid var(--bege-borda);
 }
 
 .servico {
     min-height: 10px;
     display: flex;
     align-items: center;
-    border-bottom: 1px solid #cfc2b5;
+    border-bottom: 1px solid var(--bege-borda);
     gap: 20px;
     padding: 10px 5px;
     transition: 0.3s;
@@ -559,7 +570,7 @@ body:has(.hamburguer:hover) .painel,
 
 
 .numero {
-    color: #a99888;
+    color: var(--marrom-claro);
     font-size: 14px;
     width: 40px;
     border-radius: 10px;
@@ -571,27 +582,27 @@ body:has(.hamburguer:hover) .painel,
 }
 
 .nome-servico h3 {
-    color: #302a25;
+    color: var(--marrom-texto);
     font-size: 25px;
     font-weight: normal;
     margin: 0 0 8px;
 }
 
 .nome-servico span {
-    color: #8b7663;
+    color: var(--marrom-detalhe);
     font-size: 13px;
 }
 
 
 .info-servico {
-    color: #76695e;
+    color: var(--marrom-suave);
     font-size: 14px;
 }
 
 .servico button {
     background-color: transparent;
-    border: 1px solid #8b7663;
-    color: #302a25;
+    border: 1px solid var(--marrom-detalhe);
+    color: var(--marrom-texto);
     padding: 12px 20px;
     border-radius: 30px;
     font-size: 13px;
@@ -600,22 +611,22 @@ body:has(.hamburguer:hover) .painel,
 }
 
 .servico button:hover {
-    background-color: #2a4e42;
+    background-color: var(--verde-botao-hover);
     color: white;
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 10px 20px var(--sombra-media);
 }
 
 .servico:hover {
     padding-left: 20px;
     padding-right: 20px;
-    background-color: #f7ede3;
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    background-color: var(--creme-hover);
+    box-shadow: 0 10px 20px var(--sombra-suave);
 }
 
 /* Como funciona */
 
 .como-funciona {
-    background: linear-gradient(#d8c9b9, #f5efe8);
+    background: linear-gradient(var(--bege-areia), var(--creme-claro));
     padding: 10px 8% 90px;
 }
 
@@ -626,7 +637,7 @@ body:has(.hamburguer:hover) .painel,
 }
 
 .cf-titulo h2 {
-    color: #302a25;
+    color: var(--marrom-texto);
     font-size: 45px;
     font-weight: normal;
     font-family: Georgia, serif;
@@ -634,7 +645,7 @@ body:has(.hamburguer:hover) .painel,
 
 .cf-titulo span {
     display: block;
-    color: #76695e;
+    color: var(--marrom-suave);
     font-size: 16px;
     line-height: 1.6;
     margin-top: 20px;
@@ -650,18 +661,18 @@ body:has(.hamburguer:hover) .painel,
 
 .cf-card {
     flex: 1;
-    background-color: #1a2c26;
-    color: rgb(234, 223, 204);
+    background-color: var(--verde-card-escuro);
+    color: var(--texto-creme);
     border-radius: 12px;
     padding: 40px 25px 35px;
     text-align: center;
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 10px 20px var(--sombra-media);
     transition: transform 0.4s ease, box-shadow 0.4s ease;
 }
 
 .cf-card:hover {
     transform: translateY(-8px);
-    box-shadow: 0 18px 25px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 18px 25px var(--sombra-forte);
 }
 
 .cf-numero {
@@ -669,14 +680,14 @@ body:has(.hamburguer:hover) .painel,
     height: 55px;
     margin: 0 auto 20px;
     border-radius: 50%;
-    border: 1px solid rgba(74, 119, 74, 1);
+    border: 1px solid var(--gradiente-fim);
     display: flex;
     align-items: center;
     justify-content: center;
     font-family: Georgia, serif;
     font-size: 1.6rem;
-    color: #ffffff;
-    background: linear-gradient(to right, rgba(22, 43, 29, 1), rgba(74, 119, 74, 1));
+    color: var(--branco);
+    background: linear-gradient(to right, var(--gradiente-meio), var(--gradiente-fim));
 }
 
 .cf-card h3 {
@@ -695,7 +706,7 @@ body:has(.hamburguer:hover) .painel,
 /* footer */
 
 .rodape {
-    background: linear-gradient(to right, rgba(0, 6, 6, 1) 15%, rgba(22, 43, 29, 1), rgba(74, 119, 74, 1));
+    background: linear-gradient(to right, var(--gradiente-inicio) 15%, var(--gradiente-meio), var(--gradiente-fim));
     color: white;
     border-radius: 40px 40px 0 0;
     padding: 40px;

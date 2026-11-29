@@ -170,7 +170,7 @@ body:has(.hamburguer:hover) .painel,
     display: flex;
     align-items: center;
     background-image: url(../../../public/assets/images/turismo-img/fundo.png);
-    min-height: 93vh;
+    min-height: 600px;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -297,7 +297,7 @@ body:has(.hamburguer:hover) .painel,
 }
 
 .mais-vistos span {
-     display: block;
+    display: block;
     color: #76695e;
     font-size: 16px;
     line-height: 1.6;

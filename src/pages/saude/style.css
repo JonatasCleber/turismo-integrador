@@ -214,6 +214,10 @@ body:has(.hamburguer:hover) .painel,
         radial-gradient(circle at 92% 78%, #487fa8 0, transparent 38%),
         radial-gradient(circle at 62% 95%, #6AA6F8 0, transparent 45%),
         #1C5FBF;
+        background-image: url(../../../public/assets/images/saude-img/fundo.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
 }
 
 .apresentacao {
