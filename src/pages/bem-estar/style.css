@@ -261,6 +261,22 @@ body:has(.hamburguer:hover) .painel,
     filter: invert(100%);
     opacity: 70%;
 }
+.ph-volleyball{
+    scale: 1.3;
+}
+.fa-martini-glass-citrus{
+    scale: 1.0;
+}
+.ph-barbell{
+    scale: 1.3;
+}
+.ph-flower-lotus{
+    scale: 1.3;
+}
+.ph-map-pin{
+    scale: 1.1;
+}
+
 
 .planta-esquerda-cima,
 .planta-direita-cima {
@@ -328,6 +344,7 @@ body:has(.hamburguer:hover) .painel,
     transform: translateY(-2px);
     z-index: 1;
 }
+
 
 .texto {
     padding: 150px 40px;
