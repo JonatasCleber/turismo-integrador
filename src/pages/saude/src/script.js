@@ -25,3 +25,9 @@ function filtrar(pedido) {
     }
   });
 }
+
+
+// aqui é so pra mostrar uma especialidade expecifica logo de cara, fique de boa
+window.addEventListener('DOMContentLoaded', () => {
+  filtrar('clinicaGeral');
+});
