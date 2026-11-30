@@ -116,6 +116,82 @@ body {
     z-index: 1;
 }
 
+.lugares-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    justify-items: stretch;
+    gap: 20px;
+    width: 98%;
+    margin: 30px auto;
+}
+
+.lugar-card {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    background-color: var(--branco-cards);
+    color: var(--verde-escuro-cabecalho);
+    border: 1px solid var(--dourado-detalhes);
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.lugar-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    background-color: var(--creme-fundo-principal);
+    border-radius: 10px;
+}
+
+.lugar-card h3 {
+    margin: 5px 0 10px;
+    font-family: Georgia, serif;
+    font-size: 1.3rem;
+    font-weight: normal;
+    line-height: 26px;
+    min-height: 52px;
+}
+
+.especialidades,
+.localizacao,
+.agendar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.especialidades {
+    align-self: flex-start;
+    padding: 3px 8px;
+    background-color: var(--dourado-detalhes);
+    border-radius: 6px;
+    font-size: 0.85rem;
+}
+
+.localizacao {
+    margin: 12px 0;
+    font-size: 0.9rem;
+}
+
+.localizacao i {
+    color: var(--terracota-botoes);
+}
+
+.agendar {
+    justify-content: center;
+    margin-top: 5px;
+    padding: 10px;
+    background-color: var(--verde-escuro-cabecalho);
+    color: var(--branco-cards);
+    border-radius: 10px;
+}
+
+.agendar:hover {
+    background-color: var(--dourado-detalhes);
+    color: var(--verde-escuro-cabecalho);
+}
+
 .principais-escolhas {
     background: linear-gradient(var(--creme-fundo-principal),
             var(--creme-claro));

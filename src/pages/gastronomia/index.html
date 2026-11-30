@@ -56,42 +56,473 @@
       </div>
     </section>
 
-    <section class="gastronomia" id="categorias">
+   <section class="gastronomia" id="categorias">
 
-      <div class="categorias-grid">
+    <div class="categorias-grid">
 
-        <button onclick="filtrar('restaurantes')" class="categoria">
-          <i class="fa-solid fa-utensils"></i>
-          <span>Restaurantes</span>
+        <button onclick="filtrar('restaurante')" class="categoria">
+            <i class="fa-solid fa-utensils"></i>
+            <span>Restaurantes</span>
         </button>
 
-        <button onclick="filtrar('hamburguerias')" class="categoria">
-          <i class="fa-solid fa-burger"></i>
-          <span>Hamburguerias</span>
+        <button onclick="filtrar('hamburgueria')" class="categoria">
+            <i class="fa-solid fa-burger"></i>
+            <span>Hamburguerias</span>
         </button>
 
-        <button onclick="filtrar('cafes')" class="categoria">
-          <i class="fa-solid fa-mug-hot"></i>
-          <span>Cafés</span>
+        <button onclick="filtrar('cafe')" class="categoria">
+            <i class="fa-solid fa-mug-hot"></i>
+            <span>Cafés</span>
         </button>
 
-        <button onclick="filtrar('pizzarias')" class="categoria">
-          <i class="fa-solid fa-pizza-slice"></i>
-          <span>Pizzarias</span>
+        <button onclick="filtrar('pizzaria')" class="categoria">
+            <i class="fa-solid fa-pizza-slice"></i>
+            <span>Pizzarias</span>
         </button>
 
-        <button onclick="filtrar('lanchonetes')" class="categoria">
-          <i class="fa-solid fa-bread-slice"></i>
-          <span>Lanchonetes</span>
+        <button onclick="filtrar('lanchonete')" class="categoria">
+            <i class="fa-solid fa-bread-slice"></i>
+            <span>Lanchonetes</span>
         </button>
 
         <button onclick="filtrar('todos')" class="categoria">
-          <i class="fa-solid fa-location-dot"></i>
-          <span>Ver todos</span>
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Ver todos</span>
         </button>
 
-      </div>
-    </section>
+    </div>
+
+</section>
+
+    <section class="lugares" id="lugares">
+    <div class="lugares-grid">
+        <a href="#" class="lugar-card" data-tipo="cafe">
+            <img src="" alt="Del Luca Café" />
+            <h3>Del Luca Café</h3>
+            <span class="especialidades">
+                <i class="fa-solid fa-mug-hot"></i>
+                Café
+            </span>
+            <p class="localizacao">
+                <i class="fa-solid fa-location-dot"></i>
+                Seabra
+            </p>
+            <span class="agendar">
+                Agendar
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+        </a>
+
+        <a href="#" class="lugar-card" data-tipo="cafe">
+            <img src="" alt="Café Santa Fé" />
+            <h3>Café Santa Fé</h3>
+            <span class="especialidades">
+                <i class="fa-solid fa-mug-hot"></i>
+                Café
+            </span>
+            <p class="localizacao">
+                <i class="fa-solid fa-location-dot"></i>
+                Lençóis
+            </p>
+            <span class="agendar">
+                Agendar
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+        </a>
+
+        <a href="#" class="lugar-card" data-tipo="cafe">
+            <img src="" alt="Café do Mato" />
+            <h3>Café do Mato</h3>
+            <span class="especialidades">
+                <i class="fa-solid fa-mug-hot"></i>
+                Café
+            </span>
+            <p class="localizacao">
+                <i class="fa-solid fa-location-dot"></i>
+                Lençóis
+            </p>
+            <span class="agendar">
+                Agendar
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+        </a>
+
+        <a href="#" class="lugar-card" data-tipo="cafe">
+            <img src="" alt="Café Preto Bistrô e Cafeteria" />
+            <h3>Café Preto Bistrô e Cafeteria</h3>
+            <span class="especialidades">
+                <i class="fa-solid fa-mug-hot"></i>
+                Café
+            </span>
+            <p class="localizacao">
+                <i class="fa-solid fa-location-dot"></i>
+                Mucugê
+            </p>
+            <span class="agendar">
+                Agendar
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+        </a>
+
+        <a href="#" class="lugar-card" data-tipo="cafe">
+            <img src="" alt="Bia Maria Café" />
+            <h3>Bia Maria Café</h3>
+            <span class="especialidades">
+                <i class="fa-solid fa-mug-hot"></i>
+                Café
+            </span>
+            <p class="localizacao">
+                <i class="fa-solid fa-location-dot"></i>
+                Mucugê
+            </p>
+            <span class="agendar">
+                Agendar
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+        </a>
+
+        <a href="#" class="lugar-card" data-tipo="hamburgueria">
+            <img src="" alt="Family Food Contêiner" />
+            <h3>Family Food Contêiner</h3>
+            <span class="especialidades">
+                <i class="fa-solid fa-burger"></i>
+                Hamburgueria
+            </span>
+            <p class="localizacao">
+                <i class="fa-solid fa-location-dot"></i>
+                Seabra
+            </p>
+            <span class="agendar">
+                Agendar
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+        </a>
+
+        <a href="#" class="lugar-card" data-tipo="hamburgueria">
+            <img src="" alt="Hamburgueria Ponto G" />
+            <h3>Hamburgueria Ponto G</h3>
+            <span class="especialidades">
+                <i class="fa-solid fa-burger"></i>
+                Hamburgueria
+            </span>
+            <p class="localizacao">
+                <i class="fa-solid fa-location-dot"></i>
+                Seabra
+            </p>
+            <span class="agendar">
+                Agendar
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+        </a>
+
+        <a href="#" class="lugar-card" data-tipo="hamburgueria">
+            <img src="" alt="Picuá Hamburgueria" />
+            <h3>Picuá Hamburgueria</h3>
+            <span class="especialidades">
+                <i class="fa-solid fa-burger"></i>
+                Hamburgueria
+            </span>
+            <p class="localizacao">
+                <i class="fa-solid fa-location-dot"></i>
+                Lençóis
+            </p>
+            <span class="agendar">
+                Agendar
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+        </a>
+
+        <a href="#" class="lugar-card" data-tipo="hamburgueria">
+            <img src="" alt="Excelência Caseira" />
+            <h3>Excelência Caseira</h3>
+            <span class="especialidades">
+                <i class="fa-solid fa-burger"></i>
+                Hamburgueria
+            </span>
+            <p class="localizacao">
+                <i class="fa-solid fa-location-dot"></i>
+                Seabra
+            </p>
+            <span class="agendar">
+                Agendar
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+        </a>
+
+        <a href="#" class="lugar-card" data-tipo="hamburgueria">
+            <img src="" alt="Casa Amarela Hamburgueria" />
+            <h3>Casa Amarela Hamburgueria</h3>
+            <span class="especialidades">
+                <i class="fa-solid fa-burger"></i>
+                Hamburgueria
+            </span>
+            <p class="localizacao">
+                <i class="fa-solid fa-location-dot"></i>
+                Mucugê
+            </p>
+            <span class="agendar">
+                Agendar
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+        </a>
+
+        <a href="#" class="lugar-card" data-tipo="restaurante">
+            <img src="" alt="Orquídea Restaurante" />
+            <h3>Orquídea Restaurante</h3>
+            <span class="especialidades">
+                <i class="fa-solid fa-utensils"></i>
+                Restaurante
+            </span>
+            <p class="localizacao">
+                <i class="fa-solid fa-location-dot"></i>
+                Seabra
+            </p>
+            <span class="agendar">
+                Agendar
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+        </a>
+
+        <a href="#" class="lugar-card" data-tipo="restaurante">
+            <img src="" alt="Dom Obá Restaurante" />
+            <h3>Dom Obá Restaurante</h3>
+            <span class="especialidades">
+                <i class="fa-solid fa-utensils"></i>
+                Restaurante
+            </span>
+            <p class="localizacao">
+                <i class="fa-solid fa-location-dot"></i>
+                Lençóis
+            </p>
+            <span class="agendar">
+                Agendar
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+        </a>
+
+        <a href="#" class="lugar-card" data-tipo="restaurante">
+            <img src="" alt="Point da Chapada" />
+            <h3>Point da Chapada</h3>
+            <span class="especialidades">
+                <i class="fa-solid fa-utensils"></i>
+                Restaurante
+            </span>
+            <p class="localizacao">
+                <i class="fa-solid fa-location-dot"></i>
+                Mucugê
+            </p>
+            <span class="agendar">
+                Agendar
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+        </a>
+
+        <a href="#" class="lugar-card" data-tipo="restaurante">
+            <img src="" alt="Boa Vista Restaurante e Chalés" />
+            <h3>Boa Vista Restaurante e Chalés</h3>
+            <span class="especialidades">
+                <i class="fa-solid fa-utensils"></i>
+                Restaurante
+            </span>
+            <p class="localizacao">
+                <i class="fa-solid fa-location-dot"></i>
+                Palmeiras
+            </p>
+            <span class="agendar">
+                Agendar
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+        </a>
+
+        <a href="#" class="lugar-card" data-tipo="restaurante">
+            <img src="" alt="Toscano Restaurante" />
+            <h3>Toscano Restaurante</h3>
+            <span class="especialidades">
+                <i class="fa-solid fa-utensils"></i>
+                Restaurante
+            </span>
+            <p class="localizacao">
+                <i class="fa-solid fa-location-dot"></i>
+                Iraquara
+            </p>
+            <span class="agendar">
+                Agendar
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+        </a>
+
+        <a href="#" class="lugar-card" data-tipo="pizzaria">
+            <img src="" alt="Pizzaria Tribus" />
+            <h3>Pizzaria Tribus</h3>
+            <span class="especialidades">
+                <i class="fa-solid fa-pizza-slice"></i>
+                Pizzaria
+            </span>
+            <p class="localizacao">
+                <i class="fa-solid fa-location-dot"></i>
+                Seabra
+            </p>
+            <span class="agendar">
+                Agendar
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+        </a>
+
+        <a href="#" class="lugar-card" data-tipo="pizzaria">
+            <img src="" alt="Forneria Pizza Gourmet" />
+            <h3>Forneria Pizza Gourmet</h3>
+            <span class="especialidades">
+                <i class="fa-solid fa-pizza-slice"></i>
+                Pizzaria
+            </span>
+            <p class="localizacao">
+                <i class="fa-solid fa-location-dot"></i>
+                Seabra
+            </p>
+            <span class="agendar">
+                Agendar
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+        </a>
+
+        <a href="#" class="lugar-card" data-tipo="pizzaria">
+            <img src="" alt="Natora Pizzaria" />
+            <h3>Natora Pizzaria</h3>
+            <span class="especialidades">
+                <i class="fa-solid fa-pizza-slice"></i>
+                Pizzaria
+            </span>
+            <p class="localizacao">
+                <i class="fa-solid fa-location-dot"></i>
+                Lençóis
+            </p>
+            <span class="agendar">
+                Agendar
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+        </a>
+
+        <a href="#" class="lugar-card" data-tipo="pizzaria">
+            <img src="" alt="Trattoria Bell’Italia" />
+            <h3>Trattoria Bell’Italia</h3>
+            <span class="especialidades">
+                <i class="fa-solid fa-pizza-slice"></i>
+                Pizzaria
+            </span>
+            <p class="localizacao">
+                <i class="fa-solid fa-location-dot"></i>
+                Lençóis
+            </p>
+            <span class="agendar">
+                Agendar
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+        </a>
+
+        <a href="#" class="lugar-card" data-tipo="pizzaria">
+            <img src="" alt="Pizza no Prato" />
+            <h3>Pizza no Prato</h3>
+            <span class="especialidades">
+                <i class="fa-solid fa-pizza-slice"></i>
+                Pizzaria
+            </span>
+            <p class="localizacao">
+                <i class="fa-solid fa-location-dot"></i>
+                Mucugê
+            </p>
+            <span class="agendar">
+                Agendar
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+        </a>
+
+        <a href="#" class="lugar-card" data-tipo="lanchonete">
+            <img src="" alt="Lanchonete Medeiros" />
+            <h3>Lanchonete Medeiros</h3>
+            <span class="especialidades">
+                <i class="fa-solid fa-hotdog"></i>
+                Lanchonete
+            </span>
+            <p class="localizacao">
+                <i class="fa-solid fa-location-dot"></i>
+                Seabra
+            </p>
+            <span class="agendar">
+                Agendar
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+        </a>
+
+        <a href="#" class="lugar-card" data-tipo="lanchonete">
+            <img src="" alt="Point da Josy" />
+            <h3>Point da Josy</h3>
+            <span class="especialidades">
+                <i class="fa-solid fa-hotdog"></i>
+                Lanchonete
+            </span>
+            <p class="localizacao">
+                <i class="fa-solid fa-location-dot"></i>
+                Seabra
+            </p>
+            <span class="agendar">
+                Agendar
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+        </a>
+
+        <a href="#" class="lugar-card" data-tipo="lanchonete">
+            <img src="" alt="A Mistura da Mariza" />
+            <h3>A Mistura da Mariza</h3>
+            <span class="especialidades">
+                <i class="fa-solid fa-hotdog"></i>
+                Lanchonete
+            </span>
+            <p class="localizacao">
+                <i class="fa-solid fa-location-dot"></i>
+                Lençóis
+            </p>
+            <span class="agendar">
+                Agendar
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+        </a>
+
+        <a href="#" class="lugar-card" data-tipo="lanchonete">
+            <img src="" alt="Lanchonete Serra Verde" />
+            <h3>Lanchonete Serra Verde</h3>
+            <span class="especialidades">
+                <i class="fa-solid fa-hotdog"></i>
+                Lanchonete
+            </span>
+            <p class="localizacao">
+                <i class="fa-solid fa-location-dot"></i>
+                Mucugê
+            </p>
+            <span class="agendar">
+                Agendar
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+        </a>
+
+        <a href="#" class="lugar-card" data-tipo="lanchonete">
+            <img src="" alt="Lanchonete Flor de Mandacaru" />
+            <h3>Lanchonete Flor de Mandacaru</h3>
+            <span class="especialidades">
+                <i class="fa-solid fa-hotdog"></i>
+                Lanchonete
+            </span>
+            <p class="localizacao">
+                <i class="fa-solid fa-location-dot"></i>
+                Igatu – Andaraí
+            </p>
+            <span class="agendar">
+                Agendar
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+        </a>
+
+    </div>
+</section>
 
     <section class="principais-escolhas">
 
@@ -260,6 +691,7 @@
 
     </footer>
     <script src="../../../public/src/pesquisar.js" defer></script>
+    <script src="script.js" defer></script>
 </body>
 
 </html>

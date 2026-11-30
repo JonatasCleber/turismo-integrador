@@ -1,5 +1,3 @@
-
-
 function filtrar(pedido) {
   document.querySelectorAll('.lugar-card').forEach(lugar => {
     if (pedido === 'todos' || lugar.dataset.tipo === pedido) {
@@ -9,3 +7,7 @@ function filtrar(pedido) {
     }
   });
 }
+
+window.addEventListener('DOMContentLoaded', () => {
+    filtrar('restaurante');
+});
