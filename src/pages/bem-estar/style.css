@@ -251,7 +251,7 @@ body:has(.hamburguer:hover) .painel,
 }
 
 .lugar-card img {
-    background-color: #8a919b;
+    background: linear-gradient(to top right, #fa0089, #001aff);
     border-radius: 10px;
     border: 1px solid #162b1d;
     display: block;
@@ -315,11 +315,11 @@ body:has(.hamburguer:hover) .painel,
     text-align: center;
     color: white;
     padding: 10px;
-
+    border: solid 1px #264138;
 }
 
 .agendar:hover {
-    background-color: var(--cor-primaria);
+    background: linear-gradient(to top left, rgba(22, 43, 29, 0.9), rgba(74, 119, 74, 0.9));
 }
 
 
