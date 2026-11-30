@@ -324,7 +324,6 @@ body:has(.hamburguer:hover) .painel,
 /*===========
    CARDS
 ===========*/
-/*Adicionado */
 
 .lugares-grid {
     display: grid;
@@ -364,7 +363,6 @@ body:has(.hamburguer:hover) .painel,
 
     transition: filter 0.2s;
 }
-
 
 .lugar-card h3 {
     width: 100%;
@@ -1004,10 +1002,6 @@ body:has(.hamburguer:hover) .painel,
     margin-top: 5px;
 }
 
-
-
-
-
 .especialidade {
     display: inline-flex;
     align-items: center;
@@ -1053,7 +1047,6 @@ body:has(.hamburguer:hover) .painel,
     text-align: center;
     color: white;
     padding: 10px;
-    
 }
 
 .agendar:hover {
