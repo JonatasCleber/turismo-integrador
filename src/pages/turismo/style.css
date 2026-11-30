@@ -388,7 +388,7 @@ body:has(.hamburguer:hover) .painel,
 }
 
 .cf-titulo h2 {
-    color: #302a25;
+    color: var(--marrom-escuro-conteudo);
     font-size: 45px;
     font-weight: normal;
     font-family: Georgia, serif;
