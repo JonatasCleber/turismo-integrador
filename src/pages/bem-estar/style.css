@@ -112,10 +112,11 @@ body {
     width: 200px;
     transform: translateX(-150%);
     transition: transform 0.65s ease;
-    background: linear-gradient(to bottom, rgba(0, 6, 6, 1) 15%, rgba(22, 43, 29, 1), rgba(74, 119, 74, 1));
+    background: linear-gradient(to bottom, rgba(0, 6, 6, 0.9) 15%, rgba(22, 43, 29, 0.9), rgba(74, 119, 74, 0.9));
     position: fixed;
     z-index: 1000;
     box-shadow: 0 18px 30px rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(5px);
 }
 
 .links {
@@ -136,7 +137,7 @@ body {
 .links a:hover {
     background-color: rgba(255, 255, 255, 0.12);
     border-left: solid 2px white;
-    color: #d8b879;
+    color: #cfebd8;
 }
 
 .hamburguer {
@@ -179,13 +180,17 @@ body:has(.hamburguer:hover) .painel,
     background-size: cover;
     top: 0;
     border-bottom: solid 1px #264138;
+    min-height: 560px;
 }
 
 .texto_pincipal {
-    font-size: 4rem;
-    max-width: 550px;
     text-transform: uppercase;
-    color: white;
+    font-size: 3.7rem;
+    line-height: 1.1;
+    font-weight: 900;
+    color: #fff;
+    max-width: 550px;
+    margin-top: 90px;
 }
 
 .d1 p {
@@ -201,6 +206,122 @@ body:has(.hamburguer:hover) .painel,
     margin-left: 15%;
     margin-top: 50px;
 }
+
+.lugares {
+    background-color: var(--creme-fundo-principal);
+    margin: 12px 0 30px;
+    padding: 20px;
+    border-radius: 0 0 12px 12px;
+}
+
+
+/*===========
+   CARDS
+===========*/
+
+.lugares-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    justify-items: center;
+    gap: 20px;
+}
+
+.lugar-card {
+    display: flex;
+    overflow: hidden;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    padding: 10px;
+    min-width: 0;
+    width: 100%;
+    height: auto;
+    margin-top: 10px;
+    background-color: var(--cor-destaque);
+    text-decoration: none;
+    color: var(--marrom-texto);
+    border-radius: 5px;
+    border: 1px solid var(--cor-primaria);
+}
+
+.lugar-card img {
+    background-color: #8a919b;
+    border-radius: 10px;
+    border: 1px solid var(--cor-borda);
+    display: block;
+    width: 100%;
+    height: 180px;
+    aspect-ratio: 1.3 / 1;
+    object-fit: cover;
+
+
+    transition: filter 0.2s;
+}
+
+.lugar-card h3 {
+    width: 100%;
+    font-size: 1.3rem;
+    align-self: flex-start;
+    font-family: georgia, sans-serif;
+    font-weight: 400;
+    margin-bottom: 10px;
+    margin-top: 5px;
+}
+
+.especialidade {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+
+    align-self: flex-start;
+
+    background-color: var(--cor);
+    color: #283B2D;
+
+   
+    border-radius: 6px;
+
+    font-size: 0.85rem;
+}
+.especialidade i {
+    font-size: 0.9rem;
+}
+
+.localizacao i {
+    color: var(--cor-primaria-escura);
+    font-size: 1rem;
+}
+
+.agendar i {
+    font-size: 1rem;
+}
+.localizacao {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    align-self: flex-start;
+    font-size: 0.9rem;
+    margin: 12px 0;
+}
+
+.agendar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 5px;
+    background-color: var(--cor-primaria-escura);
+    border-radius: 10px;
+    width: 100%;
+    text-align: center;
+    color: white;
+    padding: 10px;
+}
+
+.agendar:hover {
+    background-color: var(--cor-primaria);
+}
+
 
 /* Section 2 */
 

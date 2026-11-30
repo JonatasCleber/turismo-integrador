@@ -69,3 +69,19 @@ window.addEventListener('resize', updateCarousel);
 
 updateCarousel();
 }
+
+function filtrar(pedido) {
+  document.querySelectorAll('.lugar-card').forEach(lugar => {
+    if (pedido === 'todos' || lugar.dataset.tipo === pedido) {
+      lugar.style.display = '';
+    } else {
+      lugar.style.display = 'none';
+    }
+  });
+}
+
+
+// aqui é so pra mostrar uma especialidade expecifica logo de cara, fique de boa
+window.addEventListener('DOMContentLoaded', () => {
+  filtrar('academia');
+});
