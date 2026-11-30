@@ -9,7 +9,7 @@ function pesquisar() {
   } else if (pesquisa === 'saude' || pesquisa=== 'saúde') {
     window.location.href = '../saude/index.html';
   } else if (pesquisa === 'bem-estar' || pesquisa === 'bem estar') {
-    window.location.href = '../bem-estar/index.html';
+    window.location.href = '../bem-estar/bem_estar.html';
   } else if (pesquisa === 'gastronomia') {
     window.location.href = '../gastronomia/index.html';
   } else if (pesquisa === 'turismo') {
