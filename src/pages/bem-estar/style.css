@@ -31,6 +31,10 @@ body {
     color: rgba(255, 255, 255, 0.438);
 }
 
+.pesquisa input.erro::placeholder {
+    color: #e65151ef;
+}
+
 .pesquisa input:focus {
     outline: 1px solid #356946;
 }

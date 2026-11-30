@@ -36,6 +36,10 @@
     color: var(--dourado-detalhes);
 }
 
+.pesquisa input.erro::placeholder {
+    color: #e65151ef;
+}
+
 .pesquisa input:focus {
     outline: 1px solid var(--dourado-detalhes);
 }
