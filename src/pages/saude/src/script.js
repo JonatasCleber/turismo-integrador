@@ -31,3 +31,4 @@ function filtrar(pedido) {
 window.addEventListener('DOMContentLoaded', () => {
   filtrar('clinicaGeral');
 });
+
