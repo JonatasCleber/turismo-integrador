@@ -85,17 +85,19 @@ body {
 .btnEntrar {
     margin-right: 10px;
     display: inline-block;
-    padding: 10px 16px;
+    padding: 14px 20px;
     text-decoration: none;
     text-align: center;
-    border-radius: 5px;
+    border-radius: 0 17px 17px 17px;
     color: #ffffff;
-    background-color: #c66b45;
+    background: linear-gradient(to bottom right, rgba(36, 70, 47, 0.9), rgba(74, 119, 74, 0.9));
     transition: 0.2s;
+    border: dotted 1px #264138;
 }
 
 .btnEntrar:hover {
-    background-color: #a94f30;
+    background: linear-gradient(to top left, rgba(22, 43, 29, 0.9), rgba(74, 119, 74, 0.9));
+    border: solid 1px #264138;
 }
 
 .lo-burguer {
@@ -241,17 +243,17 @@ body:has(.hamburguer:hover) .painel,
     width: 100%;
     height: auto;
     margin-top: 10px;
-    background-color: var(--cor-destaque);
+    background: linear-gradient(to bottom right, #162b1d, #28433a);
     text-decoration: none;
-    color: var(--marrom-texto);
-    border-radius: 5px;
+    color: #f7ede3;
+    border-radius: 15px;
     border: 1px solid var(--cor-primaria);
 }
 
 .lugar-card img {
     background-color: #8a919b;
     border-radius: 10px;
-    border: 1px solid var(--cor-borda);
+    border: 1px solid #162b1d;
     display: block;
     width: 100%;
     height: 180px;
@@ -276,15 +278,10 @@ body:has(.hamburguer:hover) .painel,
     display: inline-flex;
     align-items: center;
     gap: 6px;
-
     align-self: flex-start;
-
     background-color: var(--cor);
-    color: #283B2D;
-
-   
+    color: #d8c9b9;
     border-radius: 6px;
-
     font-size: 0.85rem;
 }
 .especialidade i {
@@ -306,20 +303,19 @@ body:has(.hamburguer:hover) .painel,
     align-self: flex-start;
     font-size: 0.9rem;
     margin: 12px 0;
+    flex: 1;
 }
 
 .agendar {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 10px;
-    margin-top: 5px;
-    background-color: var(--cor-primaria-escura);
+    background-color: #2a4e42;
     border-radius: 10px;
-    width: 100%;
     text-align: center;
     color: white;
     padding: 10px;
+
 }
 
 .agendar:hover {
@@ -484,7 +480,6 @@ body:has(.hamburguer:hover) .painel,
     overflow: hidden;
     width: 100%;
     padding: 70px 0 70px 0;
-    margin-top: 20px;
 }
 
 .carrosel-track {
@@ -564,6 +559,7 @@ body:has(.hamburguer:hover) .painel,
     padding: 80px 8%;
     position: relative;
     overflow: hidden;
+    margin-top: 100px;
 }
 
 .planta-esquerda-baixo,
