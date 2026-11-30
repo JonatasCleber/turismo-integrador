@@ -255,11 +255,11 @@ body:has(.hamburguer:hover) .painel,
 
 .lugares-grid {
     display: grid;
-    grid-template-columns: repeat(4, 250px);
-    justify-content: center;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    justify-items: stretch;
     gap: 20px;
-    margin: 10px auto;
-    padding: 0 10px;
+    width: 98%;
+    margin: 30px auto;
 }
 
 .lugar-card {
@@ -290,7 +290,7 @@ body:has(.hamburguer:hover) .painel,
     min-height: 52px;
 }
 
-.especialidade,
+.especialidades,
 .localizacao,
 .agendar {
     display: flex;
