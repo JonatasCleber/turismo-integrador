@@ -21,10 +21,6 @@ function pesquisar() {
   }
 }
 
-document.getElementById('pesquisa').addEventListener('input', function () {
-  this.classList.remove('erro');
-});
-
 document.getElementById('pesquisa').addEventListener('keydown', function (event) {
     if (event.key === 'Enter') {
         pesquisar();
