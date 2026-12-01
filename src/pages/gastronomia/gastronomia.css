@@ -33,7 +33,7 @@ body {
     align-items: center;
     background: linear-gradient(to right, rgba(58, 2, 2, 0.788) 20%, rgba(255, 255, 255, 0.2)),
         url(../../../public/assets/images/gastronomia-img/fundo.png);
-    min-height: 600px;
+    min-height: 100vh;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -44,7 +44,7 @@ body {
 }
 
 .hero h1 {
-    font-size: 4rem;
+    font-size: 3.7rem;
     color: var(--cinza-letras);
     text-transform: uppercase;
     margin-bottom: 10px;

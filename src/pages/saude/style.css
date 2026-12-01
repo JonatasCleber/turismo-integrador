@@ -131,7 +131,7 @@ body {
 .btnEntrar {
     margin-right: 10px;
     display: inline-block;
-    padding: 10px 25px;
+    padding: 10px 16px;
     text-decoration: none;
     text-align: center;
     border-radius: 5px;
@@ -227,7 +227,7 @@ body:has(.hamburguer:hover) .painel,
     display: flex;
     align-items: center;
     width: 100%;
-    min-height: 600px;
+    min-height: 100vh;
     padding: 80px 6% 0;
     background:
         linear-gradient(90deg, rgba(14, 28, 64, 0.9) 0%, rgba(14, 28, 64, 0.5) 60%, rgba(14, 28, 64, 0.1) 100%),

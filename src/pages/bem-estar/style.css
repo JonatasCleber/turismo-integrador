@@ -85,7 +85,7 @@ body {
 .btnEntrar {
     margin-right: 10px;
     display: inline-block;
-    padding: 14px 20px;
+    padding: 10px 16px;
     text-decoration: none;
     text-align: center;
     border-radius: 0 17px 17px 17px;
@@ -179,14 +179,16 @@ body:has(.hamburguer:hover) .painel,
 /* Section 1 */
 
 .s1 {
-    padding: 80px 70px;
+   display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 100vh;
+    padding: 80px 6% 0;
     background-image: url(../../../public/assets/images/bem-estar-img/fundo.png);
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
-    top: 0;
     border-bottom: solid 1px #264138;
-    min-height: 560px;
 }
 
 .texto_pincipal {
@@ -196,7 +198,6 @@ body:has(.hamburguer:hover) .painel,
     font-weight: 900;
     color: #fff;
     max-width: 550px;
-    margin-top: 90px;
 }
 
 .d1 p {
