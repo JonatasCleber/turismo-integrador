@@ -173,7 +173,7 @@ body:has(.hamburguer:hover) .painel,
         linear-gradient(to right, rgba(64, 8, 73, 0.85), rgba(231, 176, 222, 0.35)),
         url(../../../public/assets/images/beleza-img/fundo.png);
     background-color: var(--roxo);
-    min-height: 600px;
+    min-height: 100vh;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -186,7 +186,7 @@ body:has(.hamburguer:hover) .painel,
 }
 
 .titulo h1 {
-    font-size: 4rem;
+    font-size: 3.7rem;
     max-width: 550px;
     text-transform: uppercase;
     color: var(--branco);

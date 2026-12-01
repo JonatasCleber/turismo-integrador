@@ -383,7 +383,7 @@ body:has(.hamburguer:hover) .painel,
     min-height: 60px;
     padding: 8px;
 
-    background-color: #264138;
+    background-color: #2f715b8c;
     color: #f5efe8;
     text-decoration: none;
     text-align: center;
@@ -391,6 +391,7 @@ body:has(.hamburguer:hover) .painel,
     border: 1px solid;
     transition: 0.2s;
     cursor: pointer;
+    border: solid 1px #264138;
 }
 
 .categoria i {
