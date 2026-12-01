@@ -447,6 +447,7 @@ body:has(.hamburguer:hover) .painel,
     object-fit: cover; 
     border-bottom: solid 1px var(--marrom-escuro-cabecalho);
     background: linear-gradient(to top right, #0044ff, #ff00b3);
+    border-radius: 7px;
 }
 
 .conte h6 {
@@ -484,7 +485,7 @@ body:has(.hamburguer:hover) .painel,
     border-radius: 40%; 
     font-size: 1rem;
     transition: 0.3s;
-    left: 45%;
+    left: 48%;
     margin-top: 15px;
     box-shadow: 0 7px 10px rgba(0, 0, 0, 0.3);
 }
