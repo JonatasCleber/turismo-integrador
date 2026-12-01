@@ -15,6 +15,10 @@
     box-sizing: border-box;
 }
 
+body {
+    background-color: var(--creme-fundo-principal);
+}
+
 .pesquisa {
     display: flex;
     align-items: center;
@@ -374,6 +378,119 @@ body:has(.hamburguer:hover) .painel,
     padding-right: 20px;
     background-color: var(--creme-fundo-principal);
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.carrosel {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    padding: 20px;
+}
+
+.section-carrossel {
+    padding: 80px;
+    background-color: var(--bege-fundo);
+}
+
+
+.section-carrossel .txt {
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.section-carrossel .txt h5 {
+    color: var(--marrom-escuro-cabecalho);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase; 
+    margin-bottom: 10px;
+}
+
+
+.section-carrossel .txt h2 {
+    font-size: 2.5rem;
+    color: var(--marrom-escuro-conteudo);
+    margin-bottom: 10px;
+    font-family: Georgia, serif;
+    font-weight: 500;
+}
+
+
+.section-carrossel .txt p {
+    color: #76695e;
+    font-size: 1rem;
+}
+
+
+.carrosel-track {
+    display: flex;
+    gap: 30px; 
+    transition: transform 0.4s ease-in-out; 
+}
+
+
+.conte {
+    min-width: 350px;
+    background-color: #f1e9d8;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3); 
+    padding-bottom: 15px;
+    border: solid 1px var(--marrom-escuro-cabecalho);
+}
+
+
+.conte img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover; 
+    border-bottom: solid 1px var(--marrom-escuro-cabecalho);
+    background: linear-gradient(to top right, #0044ff, #ff00b3);
+}
+
+.conte h6 {
+    color: #3c3c3cd0;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin: 20px 20px 5px 20px;
+}
+
+
+.conte h4 {
+    font-size: 1.5rem;
+    margin: 0 20px 10px 20px;
+    color: #222222;
+}
+
+
+.conte p {
+    color: var(--cinza-texto);
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin: 0 20px;
+    flex: 1;
+}
+
+
+#prev, #next {
+    position: relative; 
+    background: linear-gradient(to top left, #412c1e, #c4a567); 
+    color: white;
+    border: none;
+    padding: 4px 12px;
+    cursor: pointer;
+    border-radius: 40%; 
+    font-size: 1rem;
+    transition: 0.3s;
+    left: 45%;
+    margin-top: 15px;
+    box-shadow: 0 7px 10px rgba(0, 0, 0, 0.3);
+}
+
+#prev:hover, #next:hover {
+    background: linear-gradient(to bottom right, #412c1e, #c4a567);; 
 }
 
 .como-funciona {
