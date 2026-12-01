@@ -294,6 +294,7 @@ body:has(.hamburguer:hover) .painel,
     border-radius: 12px;
     border: 1px solid var(--cor-foco);
     transition: 0.2s;
+    cursor: pointer;
 }
 
 .categoria i {
