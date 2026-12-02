@@ -231,8 +231,8 @@ body:has(.hamburguer:hover) .painel,
     gap: 5px;
     min-height: 60px;
     padding: 8px;
-    background-color: var(--roxo);
-    color: var(--rosa);
+    background-color: #e7b0dead;
+    color: var(--roxo-hover);
     text-align: center;
     border-radius: 12px;
     border: 1px solid var(--roxo-hover);
@@ -250,7 +250,7 @@ body:has(.hamburguer:hover) .painel,
 }
 
 .categoria:hover {
-    background-color: var(--roxo-hover);
+    background-color: #FAF5F9;
     transform: translateY(-2px);
 }
 
