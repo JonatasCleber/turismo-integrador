@@ -554,6 +554,9 @@ summary:hover {
     overflow-y: auto;
     z-index: 2;
 }
+
+
+
 .mesd {
     display: block; 
     width: 100%;
@@ -570,22 +573,46 @@ summary:hover {
     background-color: oklch(84.579% 0.16251 86.925);
     color: oklch(0% 0 0);
 }
-.diad:hover{
-    width: 104px;
-   background-color: oklch(84.579% 0.16251 86.925);
-    color: oklch(0% 0 0);
+
+
+
+
+
+
+
+.menudasdatasd2 {
+    position: absolute;
+    top: 5px;
+    left: 0;
+    background-color: #ffffff;
+    border: 1px solid oklch(87.297% 0.21974 139.149 / 0.781);
+    border-radius: 8px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+   padding: 3px;
+    max-height: 143px;
+    width: 113px; 
+    display: flex; 
+    flex-direction: column;
+    gap: 4px;
+    transform: translate(18px, 50px);
+    overflow-y: auto;
+    z-index: 2;
 }
 .diad {
-    width: 100px;
-    display: flex;
-    padding: 3px;
-    justify-content: center;
-    height: 30px;
-    font-size: 0.8rem;
-    color: oklch(37.537% 0.02864 232.885);
+    display: block; 
+    width: 100%;
+    box-sizing: border-box; 
+    padding: 8px 10px;
+    font-size: 13px;
+    font-weight: 400;
+    color: #374151;
     border-radius: 6px;
     cursor: pointer;
     transition: background-color 0.15s ease, color 0.15s ease;
+}
+.diad:hover {
+    background-color: oklch(84.579% 0.16251 86.925);
+    color: oklch(0% 0 0);
 }
 .menudasdatasd3{
     position: absolute;
@@ -595,16 +622,17 @@ summary:hover {
     border: 1px solid oklch(87.297% 0.21974 139.149 / 0.781);
     border-radius: 8px;
     box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
-    padding: 3px;
-    max-height: 142px;
-    max-width: 310px;
+   padding: 3px;
+    max-height: 143px;
+    width: 113px; 
+    display: flex; 
+    flex-direction: column;
     gap: 4px;
-    
     transform: translate(18px, 50px);
-    overflow: auto;
+    overflow-y: auto;
     z-index: 2;
 }
-.item-anod {
+.itema-anod {
     width: 113px;
     padding: 6px 12px;
     font-size: 13px;
@@ -614,7 +642,7 @@ summary:hover {
     text-align: center;
     transition: background-color 0.15s ease, color 0.15s ease;
 }
-.item-anod:hover {
+.itema-anod:hover {
     background-color: oklch(84.579% 0.16251 86.925);
     color: oklch(0% 0 0);
     font-weight: 500;
