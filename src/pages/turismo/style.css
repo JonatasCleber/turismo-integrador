@@ -15,6 +15,10 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     background-color: var(--creme-fundo-principal);
 }
@@ -206,22 +210,61 @@ body:has(.hamburguer:hover) .painel,
     letter-spacing: 0.8px;
 }
 
+.filtro-cabecalho {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 50px 20px 0;
+}
+
+.filtro-cabecalho h2 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: 2.5rem;
+    line-height: 1.1;
+    color: var(--marrom-escuro-conteudo);
+    position: static;
+    text-shadow: none;
+}
+
+.filtro-cabecalho span {
+    display: block;
+    color: #76695e;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-top: 10px;
+}
+
+.link-duvidas {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 8px 18px;
+    border: 1px solid var(--marrom-escuro-conteudo);
+    border-radius: 30px;
+    color: var(--marrom-escuro-conteudo);
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.link-duvidas:hover {
+    background-color: var(--marrom-escuro-conteudo);
+    color: var(--branco-cards);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.link-duvidas i {
+    margin-left: 5px;
+    font-size: 0.75rem;
+}
+
 .filtro-turismo {
     background-color: var(--creme-fundo-principal);
     position: relative;
     top: 0;
 }
 
-.filtro-turismo h2 {
-    text-align: center;
-    font-family: serif;
-    font-weight: 600;
-    color: var(--marrom-escuro-conteudo);
-    font-size: 1.9rem;
-    position: relative;
-    top: 10px;
-    text-shadow: 0 3px 30px var(--marrom-escuro-conteudo);
-}
 
 .categorias-grid {
     display: grid;
@@ -238,17 +281,15 @@ body:has(.hamburguer:hover) .painel,
     align-items: center;
     justify-content: center;
     gap: 5px;
-
+    cursor: pointer;
     min-height: 60px;
     padding: 8px;
-
-    background-color: var(--marrom-escuro-conteudo);
-    color: var(--dourado-detalhes);
+    background-color: #5a3e2a9f;
+    color: #1b120b;
     text-decoration: none;
     text-align: center;
     border-radius: 12px;
-    border: 1px solid var(--marrom-secundario);
-    transition: 0.2s;
+    border: 2px solid var(--marrom-escuro-conteudo);
 }
 
 .categoria i {
@@ -261,7 +302,7 @@ body:has(.hamburguer:hover) .painel,
 }
 
 .categoria:hover {
-    background-color: #7c5539;
+    background-color: #b89f8d;
     transform: translateY(-2px);
     z-index: 1;
 }
@@ -497,6 +538,7 @@ body:has(.hamburguer:hover) .painel,
 .como-funciona {
     background-color: var(--creme-fundo-principal);
     padding: 10px 8% 90px;
+    scroll-margin-top: 180px;
 }
 
 .cf-titulo {

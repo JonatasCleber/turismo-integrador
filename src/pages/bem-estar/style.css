@@ -8,6 +8,10 @@ body {
     background-color: #EFF4F0;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 /* Navbar */
 
 .pesquisa {
@@ -243,7 +247,7 @@ body:has(.hamburguer:hover) .painel,
     width: 100%;
     height: auto;
     margin-top: 10px;
-    background: linear-gradient(to bottom left, #E3EEE7);
+    background-color: #2f715b56;
     text-decoration: none;
     color: #162b1d;
     border-radius: 15px;
@@ -316,6 +320,7 @@ body:has(.hamburguer:hover) .painel,
     color: white;
     padding: 10px;
     border: solid 1px #264138;
+    gap: 10px;
 }
 
 .agendar:hover {
@@ -353,6 +358,55 @@ body:has(.hamburguer:hover) .painel,
 
 .planta-direita-cima {
     right: 0;
+}
+
+.filtro-cabecalho {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 10px 20px 0;
+}
+
+.filtro-cabecalho h2 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: 2.5rem;
+    line-height: 1.1;
+    color: var(--marrom-escuro-conteudo);
+    position: static;
+    text-shadow: none;
+}
+
+.filtro-cabecalho span {
+    display: block;
+    color: #76695e;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-top: 10px;
+}
+
+.link-duvidas {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 8px 18px;
+    border: 1px solid #1a2c26;
+    border-radius: 30px;
+    color: #1a2c26;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.link-duvidas:hover {
+    background-color: #2f715b85;
+    color: var(--branco-cards);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.link-duvidas i {
+    margin-left: 5px;
+    font-size: 0.75rem;
 }
 
 .categorias-grid {

@@ -2,696 +2,733 @@
 <html lang="pt-BR">
 
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portal Mandacaru — Descubra os melhores sabores da região</title>
-  <link rel="stylesheet" href="header.css" />
-  <link rel="stylesheet" href="gastronomia.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portal Mandacaru — Descubra os melhores sabores da região</title>
+    <link rel="stylesheet" href="header.css" />
+    <link rel="stylesheet" href="gastronomia.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
 </head>
 
 <body>
-  <header>
-    <div class="painel">
-      <div class="links">
-        <a href="">Inicio</a>
-        <a href="../beleza/index.html">Beleza</a>
-        <a href="../saude/index.html">Saúde</a>
-        <a href="../bem-estar/Bem_estar.html">Bem estar</a>
-        <a href="../gastronomia/index.html">Gastronomia</a>
-        <a href="../turismo/index.html">Turismo</a>
-      </div>
-    </div>
-
-    <nav class="nav1">
-      <div class="lo-burguer">
-        <button class="hamburguer" type="button" aria-label="Abrir menu">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-        <img src="../../../public/assets/images/global-img/logo.png" alt="logo" class="logo" />
-      </div>
-
-      <div class="pesquisa">
-        <input type="search" placeholder="Pesquisar"  autocomplete="off" id="pesquisa"/>
-        <button type="button" onclick="pesquisar()">&#8981;</button>
-      </div>
-
-      <a href="" class="btnEntrar">Entrar</a>
-
-    </nav>
-
-  </header>
-
-  <main>
-
-    <section class="hero">
-      <div>
-        <h1>Criatividade servida <br>à mesa.</h1>
-        <p>
-          Onde o sabor encontra a arte. <br> Pratos autorais preparados com ingredientes selecionados <br>para
-          transformar sua refeição em uma experiência única.
-        </p>
-      </div>
-    </section>
-
-   <section class="gastronomia" id="categorias">
-
-    <div class="categorias-grid">
-
-        <button onclick="filtrar('restaurante')" class="categoria">
-            <i class="fa-solid fa-utensils"></i>
-            <span>Restaurantes</span>
-        </button>
-
-        <button onclick="filtrar('hamburgueria')" class="categoria">
-            <i class="fa-solid fa-burger"></i>
-            <span>Hamburguerias</span>
-        </button>
-
-        <button onclick="filtrar('cafe')" class="categoria">
-            <i class="fa-solid fa-mug-hot"></i>
-            <span>Cafés</span>
-        </button>
-
-        <button onclick="filtrar('pizzaria')" class="categoria">
-            <i class="fa-solid fa-pizza-slice"></i>
-            <span>Pizzarias</span>
-        </button>
-
-        <button onclick="filtrar('lanchonete')" class="categoria">
-            <i class="fa-solid fa-bread-slice"></i>
-            <span>Lanchonetes</span>
-        </button>
-
-        <button onclick="filtrar('todos')" class="categoria">
-            <i class="fa-solid fa-location-dot"></i>
-            <span>Ver todos</span>
-        </button>
-
-    </div>
-
-</section>
-
-    <section class="lugares" id="lugares">
-    <div class="lugares-grid">
-        <a href="#" class="lugar-card" data-tipo="cafe">
-            <img src="../../../public/assets/ImgConteudo/Gastronômica img/Cafe/Arte&Cafe-Seabra.png" alt="Arte & Cafe" />
-            <h3>Arte & Cafe</h3>
-            <span class="especialidades">
-                <i class="fa-solid fa-mug-hot"></i>
-                Café
-            </span>
-            <p class="localizacao">
-                <i class="fa-solid fa-location-dot"></i>
-                Seabra
-            </p>
-            <span class="agendar">
-                Agendar
-                <i class="fa-solid fa-arrow-right"></i>
-            </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="cafe">
-            <img src="../../../public/assets/ImgConteudo/Gastronômica img/Cafe/Benedito-Lecois.png" alt="Benedito" />
-            <h3>Café Benedito</h3>
-            <span class="especialidades">
-                <i class="fa-solid fa-mug-hot"></i>
-                Café
-            </span>
-            <p class="localizacao">
-                <i class="fa-solid fa-location-dot"></i>
-                Lençóis
-            </p>
-            <span class="agendar">
-                Agendar
-                <i class="fa-solid fa-arrow-right"></i>
-            </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="cafe">
-            <img src="../../../public/assets/ImgConteudo/Gastronômica img/Cafe/Bristo&Cafe-Piata.png" alt="Bristo & Cafe" />
-            <h3>CBristo & Café</h3>
-            <span class="especialidades">
-                <i class="fa-solid fa-mug-hot"></i>
-                Café
-            </span>
-            <p class="localizacao">
-                <i class="fa-solid fa-location-dot"></i>
-                Piatã
-            </p>
-            <span class="agendar">
-                Agendar
-                <i class="fa-solid fa-arrow-right"></i>
-            </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="cafe">
-            <img src="../../../public/assets/ImgConteudo/Gastronômica img/Cafe/Carol-Cafe--MorroDoChapeu.png" alt="Carol Cafe" />
-            <h3>Carol Café</h3>
-            <span class="especialidades">
-                <i class="fa-solid fa-mug-hot"></i>
-                Café
-            </span>
-            <p class="localizacao">
-                <i class="fa-solid fa-location-dot"></i>
-                Morro do Chapeu
-            </p>
-            <span class="agendar">
-                Agendar
-                <i class="fa-solid fa-arrow-right"></i>
-            </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="cafe">
-            <img src="../../../public/assets/ImgConteudo/Gastronômica img/Cafe/JDCafeSeabra.png" alt="JD Cafe" />
-            <h3>JD Café</h3>
-            <span class="especialidades">
-                <i class="fa-solid fa-mug-hot"></i>
-                Café
-            </span>
-            <p class="localizacao">
-                <i class="fa-solid fa-location-dot"></i>
-                Seabra
-            </p>
-            <span class="agendar">
-                Agendar
-                <i class="fa-solid fa-arrow-right"></i>
-            </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="hamburgueria">
-            <img src="../../../public/assets/ImgConteudo/Gastronômica img/Hamburguerias/CasaAmarela-Mucuge.png" alt="Casa Amarela" />
-            <h3>Casa Amarela</h3>
-            <span class="especialidades">
-                <i class="fa-solid fa-burger"></i>
-                Hamburgueria
-            </span>
-            <p class="localizacao">
-                <i class="fa-solid fa-location-dot"></i>
-                Mucugê
-            </p>
-            <span class="agendar">
-                Agendar
-                <i class="fa-solid fa-arrow-right"></i>
-            </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="hamburgueria">
-            <img src="../../../public/assets/ImgConteudo/Gastronômica img/Hamburguerias/CBD-CapaoBurgerDestiny-ValeDoCapao.png" alt="CBD Capao Burger Destiny" />
-            <h3>CBD Capao Burger Destiny</h3>
-            <span class="especialidades">
-                <i class="fa-solid fa-burger"></i>
-                Hamburgueria
-            </span>
-            <p class="localizacao">
-                <i class="fa-solid fa-location-dot"></i>
-                Vale do Capão
-            </p>
-            <span class="agendar">
-                Agendar
-                <i class="fa-solid fa-arrow-right"></i>
-            </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="hamburgueria">
-            <img src="../../../public/assets/ImgConteudo/Gastronômica img/Hamburguerias/GarimpoBurger-Palmeiras.png" alt="/Garimpo Burger" />
-            <h3>/Garimpo Burger</h3>
-            <span class="especialidades">
-                <i class="fa-solid fa-burger"></i>
-                Hamburgueria
-            </span>
-            <p class="localizacao">
-                <i class="fa-solid fa-location-dot"></i>
-                Palmeiras
-            </p>
-            <span class="agendar">
-                Agendar
-                <i class="fa-solid fa-arrow-right"></i>
-            </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="hamburgueria">
-            <img src="../../../public/assets/ImgConteudo/Gastronômica img/Hamburguerias/Lencois-Ovelhas.png" alt="Lencois Ovelhas" />
-            <h3>Ovelhas Burguer</h3>
-            <span class="especialidades">
-                <i class="fa-solid fa-burger"></i>
-                Hamburgueria
-            </span>
-            <p class="localizacao">
-                <i class="fa-solid fa-location-dot"></i>
-                Lençois
-            </p>
-            <span class="agendar">
-                Agendar
-                <i class="fa-solid fa-arrow-right"></i>
-            </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="hamburgueria">
-            <img src="../../../public/assets/ImgConteudo/Gastronômica img/Hamburguerias/PaulistanoHaburguer-Iraquara.png" alt="Paulistano Haburguer" />
-            <h3>Paulistano Haburguer</h3>
-            <span class="especialidades">
-                <i class="fa-solid fa-burger"></i>
-                Hamburgueria
-            </span>
-            <p class="localizacao">
-                <i class="fa-solid fa-location-dot"></i>
-                Iraquara
-            </p>
-            <span class="agendar">
-                Agendar
-                <i class="fa-solid fa-arrow-right"></i>
-            </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="restaurante">
-            <img src="../../../public/assets/ImgConteudo/Gastronômica img/Restaurante/CozinhaAberta-Lencois.png" alt="Cozinha Aberta" />
-            <h3>Cozinha Aberta</h3>
-            <span class="especialidades">
-                <i class="fa-solid fa-utensils"></i>
-                Restaurante
-            </span>
-            <p class="localizacao">
-                <i class="fa-solid fa-location-dot"></i>
-                Lencois
-            </p>
-            <span class="agendar">
-                Agendar
-                <i class="fa-solid fa-arrow-right"></i>
-            </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="restaurante">
-            <img src="../../../public/assets/ImgConteudo/Gastronômica img/Restaurante/Paraguassu-Mucuge.png" alt="Paraguassu" />
-            <h3>Paraguassu</h3>
-            <span class="especialidades">
-                <i class="fa-solid fa-utensils"></i>
-                Restaurante
-            </span>
-            <p class="localizacao">
-                <i class="fa-solid fa-location-dot"></i>
-                Mucugê
-            </p>
-            <span class="agendar">
-                Agendar
-                <i class="fa-solid fa-arrow-right"></i>
-            </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="restaurante">
-            <img src="../../../public/assets/ImgConteudo/Gastronômica img/Restaurante/PointGrillLanchoneteeRestaurante-Seabra.png" alt="Point da Chapada" />
-            <h3>Point Grill Chapada</h3>
-            <span class="especialidades">
-                <i class="fa-solid fa-utensils"></i>
-                Restaurante
-            </span>
-            <p class="localizacao">
-                <i class="fa-solid fa-location-dot"></i>
-                Seabra
-            </p>
-            <span class="agendar">
-                Agendar
-                <i class="fa-solid fa-arrow-right"></i>
-            </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="restaurante">
-            <img src="../../../public/assets/ImgConteudo/Gastronômica img/Restaurante/TalismaGastrobar-Lencois.png" alt="Talisma Gastrobar" />
-            <h3>Talismã Gastrobar</h3>
-            <span class="especialidades">
-                <i class="fa-solid fa-utensils"></i>
-                Restaurante
-            </span>
-            <p class="localizacao">
-                <i class="fa-solid fa-location-dot"></i>
-                Lençois
-            </p>
-            <span class="agendar">
-                Agendar
-                <i class="fa-solid fa-arrow-right"></i>
-            </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="restaurante">
-            <img src="../../../public/assets/ImgConteudo/Gastronômica img/Restaurante/VegetarianoIGATU-Andarai.png" alt="Vegetariano IGATU" />
-            <h3>Vegetariano IGATU</h3>
-            <span class="especialidades">
-                <i class="fa-solid fa-utensils"></i>
-                Restaurante
-            </span>
-            <p class="localizacao">
-                <i class="fa-solid fa-location-dot"></i>
-                Igatu
-            </p>
-            <span class="agendar">
-                Agendar
-                <i class="fa-solid fa-arrow-right"></i>
-            </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="pizzaria">
-            <img src="../../../public/assets/ImgConteudo/Gastronômica img/Pizzaria/GraoDaSerra-RuyBarbosa.png" alt="Grao da Serra" />
-            <h3>Grao da Serra</h3>
-            <span class="especialidades">
-                <i class="fa-solid fa-pizza-slice"></i>
-                Pizzaria
-            </span>
-            <p class="localizacao">
-                <i class="fa-solid fa-location-dot"></i>
-                Ruy Barbosa
-            </p>
-            <span class="agendar">
-                Agendar
-                <i class="fa-solid fa-arrow-right"></i>
-            </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="pizzaria">
-            <img src="../../../public/assets/ImgConteudo/Gastronômica img/Pizzaria/MammaMia-Piata.png" alt="Mamma Mia Piata" />
-            <h3>Mamma Mia</h3>
-            <span class="especialidades">
-                <i class="fa-solid fa-pizza-slice"></i>
-                Pizzaria
-            </span>
-            <p class="localizacao">
-                <i class="fa-solid fa-location-dot"></i>
-                Piatã
-            </p>
-            <span class="agendar">
-                Agendar
-                <i class="fa-solid fa-arrow-right"></i>
-            </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="pizzaria">
-            <img src="../../../public/assets/ImgConteudo/Gastronômica img/Pizzaria/PizzaariadEnrico-Mucuge.png" alt="Pizzaria dEnrico" />
-            <h3>Pizzaria d'Enrico</h3>
-            <span class="especialidades">
-                <i class="fa-solid fa-pizza-slice"></i>
-                Pizzaria
-            </span>
-            <p class="localizacao">
-                <i class="fa-solid fa-location-dot"></i>
-                Mucugê
-            </p>
-            <span class="agendar">
-                Agendar
-                <i class="fa-solid fa-arrow-right"></i>
-            </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="pizzaria">
-            <img src="../../../public/assets/ImgConteudo/Gastronômica img/Pizzaria/PizzariaCapaoGrande-ValeDoCapao.png" alt="Capao Grande" />
-            <h3>Capao Grande Pizza</h3>
-            <span class="especialidades">
-                <i class="fa-solid fa-pizza-slice"></i>
-                Pizzaria
-            </span>
-            <p class="localizacao">
-                <i class="fa-solid fa-location-dot"></i>
-                Vale do Capão
-            </p>
-            <span class="agendar">
-                Agendar
-                <i class="fa-solid fa-arrow-right"></i>
-            </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="pizzaria">
-            <img src="../../../public/assets/ImgConteudo/Gastronômica img/Pizzaria/PizzariaTribus.png" alt="Tribus" />
-            <h3>Tribus</h3>
-            <span class="especialidades">
-                <i class="fa-solid fa-pizza-slice"></i>
-                Pizzaria
-            </span>
-            <p class="localizacao">
-                <i class="fa-solid fa-location-dot"></i>
-                Seabra
-            </p>
-            <span class="agendar">
-                Agendar
-                <i class="fa-solid fa-arrow-right"></i>
-            </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="lanchonete">
-            <img src="../../../public/assets/ImgConteudo/Gastronômica img/Pizzaria/PointDaPizzas-Utinga.png" alt="Point das Pizzas" />
-            <h3>Point das Pizzas</h3>
-            <span class="especialidades">
-                <i class="fa-solid fa-hotdog"></i>
-                Lanchonete
-            </span>
-            <p class="localizacao">
-                <i class="fa-solid fa-location-dot"></i>
-                Utinga
-            </p>
-            <span class="agendar">
-                Agendar
-                <i class="fa-solid fa-arrow-right"></i>
-            </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="lanchonete">
-            <img src="../../../public/assets/ImgConteudo/Gastronômica img/Lanchonetes/Danburger-Abaira.png" alt="Danburger" />
-            <h3>Danburger Lanchonete</h3>
-            <span class="especialidades">
-                <i class="fa-solid fa-hotdog"></i>
-                Lanchonete
-            </span>
-            <p class="localizacao">
-                <i class="fa-solid fa-location-dot"></i>
-                Abaira
-            </p>
-            <span class="agendar">
-                Agendar
-                <i class="fa-solid fa-arrow-right"></i>
-            </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="lanchonete">
-            <img src="../../../public/assets/ImgConteudo/Gastronômica img/Lanchonetes/Erasmo-Jussiape.png" alt="Erasmo" />
-            <h3>Erasmo</h3>
-            <span class="especialidades">
-                <i class="fa-solid fa-hotdog"></i>
-                Lanchonete
-            </span>
-            <p class="localizacao">
-                <i class="fa-solid fa-location-dot"></i>
-                Jussiape
-            </p>
-            <span class="agendar">
-                Agendar
-                <i class="fa-solid fa-arrow-right"></i>
-            </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="lanchonete">
-            <img src="../../../public/assets/ImgConteudo/Gastronômica img/Lanchonetes/Lanches&Cafeteria-RiodeContas.png" alt="Lanches & Cafeteria" />
-            <h3>Lanches & Cafeteria</h3>
-            <span class="especialidades">
-                <i class="fa-solid fa-hotdog"></i>
-                Lanchonete
-            </span>
-            <p class="localizacao">
-                <i class="fa-solid fa-location-dot"></i>
-                Rio de Contas
-            </p>
-            <span class="agendar">
-                Agendar
-                <i class="fa-solid fa-arrow-right"></i>
-            </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="lanchonete">
-            <img src="../../../public/assets/ImgConteudo/Gastronômica img/Lanchonetes/LanchoneteSoares-SoutoSoares.png" alt="Lanchonete Soares" />
-            <h3>Soares Lanchonete</h3>
-            <span class="especialidades">
-                <i class="fa-solid fa-hotdog"></i>
-                Lanchonete
-            </span>
-            <p class="localizacao">
-                <i class="fa-solid fa-location-dot"></i>
-                Souto Soares
-            </p>
-            <span class="agendar">
-                Agendar
-                <i class="fa-solid fa-arrow-right"></i>
-            </span>
-        </a>
-
-    </div>
-</section>
-
-    <section class="principais-escolhas">
-
-      <div class="mais-vistos">
-        <h2>
-          <i>Principais escolhas.</i>
-        </h2>
-
-        <span>
-          Lugares mais vistos pelos usuários.
-        </span>
-      </div>
-
-      <div class="servicos">
-
-        <div class="servico">
-          <div class="numero">01</div>
-          <div class="nome-servico">
-            <h3>Restaurante Orquídea</h3>
-            <span>Restaurante</span>
-          </div>
-          <button>Ver mais →</button>
+    <header>
+        <div class="painel">
+            <div class="links">
+                <a href="">Inicio</a>
+                <a href="../beleza/index.html">Beleza</a>
+                <a href="../saude/index.html">Saúde</a>
+                <a href="../bem-estar/Bem_estar.html">Bem estar</a>
+                <a href="../gastronomia/index.html">Gastronomia</a>
+                <a href="../turismo/index.html">Turismo</a>
+            </div>
         </div>
 
-        <div class="servico">
-          <div class="numero">02</div>
-          <div class="nome-servico">
-            <h3>Snack Mix</h3>
-            <span>Hamburgueria</span>
-          </div>
-          <button>Ver mais →</button>
-        </div>
+        <nav class="nav1">
+            <div class="lo-burguer">
+                <button class="hamburguer" type="button" aria-label="Abrir menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <img src="../../../public/assets/images/global-img/logo.png" alt="logo" class="logo" />
+            </div>
 
-        <div class="servico">
-          <div class="numero">03</div>
+            <div class="pesquisa">
+                <input type="search" placeholder="Pesquisar" autocomplete="off" id="pesquisa" />
+                <button type="button" onclick="pesquisar()">&#8981;</button>
+            </div>
 
-          <div class="nome-servico">
-            <h3>Pizzaria Tribus</h3>
-            <span>Pizzaria</span>
-          </div>
-          <button>Ver mais →</button>
-        </div>
-
-        <div class="servico">
-          <div class="numero">04</div>
-
-          <div class="nome-servico">
-            <h3>Padaria Carvalho</h3>
-            <span>Padaria</span>
-          </div>
-          <button>Ver mais →</button>
-        </div>
-
-        <div class="servico">
-          <div class="numero">05</div>
-
-          <div class="nome-servico">
-            <h3>Edilma Café</h3>
-            <span>Cafeteria</span>
-          </div>
-          <button>Ver mais →</button>
-        </div>
-
-        <div class="servico">
-          <div class="numero">06</div>
-
-          <div class="nome-servico">
-            <h3>Atacadão dos Salgados</h3>
-            <span>Salgados</span>
-          </div>
-          <button>Ver mais →</button>
-        </div>
-
-      </div>
-
-    </section>
-
-    <section class="como-funciona" id="sobre">
-      <div class="cf-titulo">
-        <h2><i>Como funciona.</i></h2>
-        <span>Em três passos simples você encontra o lugar ideal para saborear o melhor da gastronomia de Seabra.</span>
-      </div>
-
-      <div class="cf-passos">
-        <div class="cf-card">
-          <div class="cf-numero">1</div>
-          <h3>Escolha a categoria</h3>
-          <p>Restaurantes, hamburguerias, cafés, pizzarias ou lanchonetes. Selecione o que combina com o seu paladar.
-          </p>
-        </div>
-
-        <div class="cf-card">
-          <div class="cf-numero">2</div>
-          <h3>Explore os lugares</h3>
-          <p>Conheça os estabelecimentos da cidade e descubra novos sabores e experiências gastronômicas.</p>
-        </div>
-
-        <div class="cf-card">
-          <div class="cf-numero">3</div>
-          <h3>Entre em contato</h3>
-          <p>Clique em "Ver mais", conheça o estabelecimento, entre em contato e aproveite sua próxima experiência
-            gastronômica.</p>
-        </div>
-      </div>
-    </section>
-
-    <footer class="rodape">
-
-      <div class="rodape-conteudo">
-
-        <section class="rodape-marca">
-          <img src="../../../public/assets/images/global-img/logo.png" alt="Logo Portal Mandacaru" class="rodape-logo">
-          <p>Descubra os melhores serviços da Chapada em um só lugar.</p>
-        </section>
-
-        <nav class="rodape-navegacao" aria-label="Categorias">
-          <h3>Categorias</h3>
-          <ul>
-            <li><a href="../beleza/index.html">Beleza</a></li>
-            <li><a href="../bem-estar/Bem_estar.html">Bem-estar</a></li>
-            <li><a href="../saude/index.html">Saúde</a></li>
-            <li><a href="../gastronomia/index.html">Gastronomia</a></li>
-            <li><a href="../turismo/index.html">Turismo</a><li>
-          </ul>
+            <a href="" class="btnEntrar">Entrar</a>
 
         </nav>
 
-        <nav class="rodape-navegacao" aria-label="Institucional">
-          <h3>Institucional</h3>
+    </header>
 
-          <ul>
-            <li><a href="#">Sobre nós</a></li>
-            <li><a href="#">Contato</a></li>
-            <li><a href="#">Seja um parceiro</a></li>
-          </ul>
+    <main>
 
-        </nav>
+        <section class="hero">
+            <div>
+                <h1>Criatividade servida <br>à mesa.</h1>
+                <p>
+                    Onde o sabor encontra a arte. <br> Pratos autorais preparados com ingredientes selecionados <br>para
+                    transformar sua refeição em uma experiência única.
+                </p>
+            </div>
+        </section>
 
-        <section class="rodape-redes">
-          <h3>Redes sociais</h3>
+        <section class="gastronomia" id="categorias">
 
-          <div class="redes-sociais">
+            <div class="filtro-cabecalho">
+                <h2><i>Explore por categoria.</i></h2>
+                <a href="#sobre" class="link-duvidas">
+                    Dúvidas sobre como funciona? <i class="fa-solid fa-arrow-down"></i>
+                </a>
+            </div><br>
 
-            <a href="https://www.instagram.com/mandacaru_portal/" target="_blank" rel="noopener noreferrer">
-              <img src="../../../public/assets/images/global-img/instagram.png" alt="Instagram">
-            </a>
+            <div class="categorias-grid">
 
-            <a href="https://www.facebook.com/mandacaru_portal" target="_blank" rel="noopener noreferrer">
-              <img src="../../../public/assets/images/global-img/facebook.png" alt="Facebook">
-            </a>
+                <button onclick="filtrar('restaurante')" class="categoria">
+                    <i class="fa-solid fa-utensils"></i>
+                    <span>Restaurantes</span>
+                </button>
 
-            <a href="https://wa.me/5577999999999" target="_blank" rel="noopener noreferrer">
-              <img src="../../../public/assets/images/global-img/whatsapp.png" alt="WhatsApp">
-            </a>
+                <button onclick="filtrar('hamburgueria')" class="categoria">
+                    <i class="fa-solid fa-burger"></i>
+                    <span>Hamburguerias</span>
+                </button>
 
-          </div>
+                <button onclick="filtrar('cafe')" class="categoria">
+                    <i class="fa-solid fa-mug-hot"></i>
+                    <span>Cafés</span>
+                </button>
+
+                <button onclick="filtrar('pizzaria')" class="categoria">
+                    <i class="fa-solid fa-pizza-slice"></i>
+                    <span>Pizzarias</span>
+                </button>
+
+                <button onclick="filtrar('lanchonete')" class="categoria">
+                    <i class="fa-solid fa-bread-slice"></i>
+                    <span>Lanchonetes</span>
+                </button>
+
+                <button onclick="filtrar('todos')" class="categoria">
+                    <i class="fa-solid fa-list"></i>
+                    <span>Ver todos</span>
+                </button>
+
+            </div>
 
         </section>
 
-      </div>
+        <section class="lugares" id="lugares">
+            <div class="lugares-grid">
+                <a href="#" class="lugar-card" data-tipo="cafe">
+                    <img src="../../../public/assets/ImgConteudo/Gastronômica img/Cafe/Arte&Cafe-Seabra.png"
+                        alt="Arte & Cafe" />
+                    <h3>Arte & Cafe</h3>
+                    <span class="especialidades">
+                        <i class="fa-solid fa-mug-hot"></i>
+                        Café
+                    </span>
+                    <p class="localizacao">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Seabra
+                    </p>
+                    <span class="agendar">
+                        Agendar
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </a>
 
-      <p class="direitos-autorais">
-        &copy; 2026 Portal Mandacarú.
-        Todos os direitos reservados.
-      </p>
+                <a href="#" class="lugar-card" data-tipo="cafe">
+                    <img src="../../../public/assets/ImgConteudo/Gastronômica img/Cafe/Benedito-Lecois.png"
+                        alt="Benedito" />
+                    <h3>Café Benedito</h3>
+                    <span class="especialidades">
+                        <i class="fa-solid fa-mug-hot"></i>
+                        Café
+                    </span>
+                    <p class="localizacao">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Lençóis
+                    </p>
+                    <span class="agendar">
+                        Agendar
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </a>
 
-    </footer>
-    <script src="../../../public/src/pesquisar.js" defer></script>
-    <script src="script.js" defer></script>
+                <a href="#" class="lugar-card" data-tipo="cafe">
+                    <img src="../../../public/assets/ImgConteudo/Gastronômica img/Cafe/Bristo&Cafe-Piata.png"
+                        alt="Bristo & Cafe" />
+                    <h3>CBristo & Café</h3>
+                    <span class="especialidades">
+                        <i class="fa-solid fa-mug-hot"></i>
+                        Café
+                    </span>
+                    <p class="localizacao">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Piatã
+                    </p>
+                    <span class="agendar">
+                        Agendar
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </a>
+
+                <a href="#" class="lugar-card" data-tipo="cafe">
+                    <img src="../../../public/assets/ImgConteudo/Gastronômica img/Cafe/Carol-Cafe--MorroDoChapeu.png"
+                        alt="Carol Cafe" />
+                    <h3>Carol Café</h3>
+                    <span class="especialidades">
+                        <i class="fa-solid fa-mug-hot"></i>
+                        Café
+                    </span>
+                    <p class="localizacao">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Morro do Chapeu
+                    </p>
+                    <span class="agendar">
+                        Agendar
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </a>
+
+                <a href="#" class="lugar-card" data-tipo="cafe">
+                    <img src="../../../public/assets/ImgConteudo/Gastronômica img/Cafe/JDCafeSeabra.png"
+                        alt="JD Cafe" />
+                    <h3>JD Café</h3>
+                    <span class="especialidades">
+                        <i class="fa-solid fa-mug-hot"></i>
+                        Café
+                    </span>
+                    <p class="localizacao">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Seabra
+                    </p>
+                    <span class="agendar">
+                        Agendar
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </a>
+
+                <a href="#" class="lugar-card" data-tipo="hamburgueria">
+                    <img src="../../../public/assets/ImgConteudo/Gastronômica img/Hamburguerias/CasaAmarela-Mucuge.png"
+                        alt="Casa Amarela" />
+                    <h3>Casa Amarela</h3>
+                    <span class="especialidades">
+                        <i class="fa-solid fa-burger"></i>
+                        Hamburgueria
+                    </span>
+                    <p class="localizacao">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Mucugê
+                    </p>
+                    <span class="agendar">
+                        Agendar
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </a>
+
+                <a href="#" class="lugar-card" data-tipo="hamburgueria">
+                    <img src="../../../public/assets/ImgConteudo/Gastronômica img/Hamburguerias/CBD-CapaoBurgerDestiny-ValeDoCapao.png"
+                        alt="CBD Capao Burger Destiny" />
+                    <h3>CBD Capao Burger Destiny</h3>
+                    <span class="especialidades">
+                        <i class="fa-solid fa-burger"></i>
+                        Hamburgueria
+                    </span>
+                    <p class="localizacao">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Vale do Capão
+                    </p>
+                    <span class="agendar">
+                        Agendar
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </a>
+
+                <a href="#" class="lugar-card" data-tipo="hamburgueria">
+                    <img src="../../../public/assets/ImgConteudo/Gastronômica img/Hamburguerias/GarimpoBurger-Palmeiras.png"
+                        alt="/Garimpo Burger" />
+                    <h3>/Garimpo Burger</h3>
+                    <span class="especialidades">
+                        <i class="fa-solid fa-burger"></i>
+                        Hamburgueria
+                    </span>
+                    <p class="localizacao">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Palmeiras
+                    </p>
+                    <span class="agendar">
+                        Agendar
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </a>
+
+                <a href="#" class="lugar-card" data-tipo="hamburgueria">
+                    <img src="../../../public/assets/ImgConteudo/Gastronômica img/Hamburguerias/Lencois-Ovelhas.png"
+                        alt="Lencois Ovelhas" />
+                    <h3>Ovelhas Burguer</h3>
+                    <span class="especialidades">
+                        <i class="fa-solid fa-burger"></i>
+                        Hamburgueria
+                    </span>
+                    <p class="localizacao">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Lençois
+                    </p>
+                    <span class="agendar">
+                        Agendar
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </a>
+
+                <a href="#" class="lugar-card" data-tipo="hamburgueria">
+                    <img src="../../../public/assets/ImgConteudo/Gastronômica img/Hamburguerias/PaulistanoHaburguer-Iraquara.png"
+                        alt="Paulistano Haburguer" />
+                    <h3>Paulistano Haburguer</h3>
+                    <span class="especialidades">
+                        <i class="fa-solid fa-burger"></i>
+                        Hamburgueria
+                    </span>
+                    <p class="localizacao">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Iraquara
+                    </p>
+                    <span class="agendar">
+                        Agendar
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </a>
+
+                <a href="#" class="lugar-card" data-tipo="restaurante">
+                    <img src="../../../public/assets/ImgConteudo/Gastronômica img/Restaurante/CozinhaAberta-Lencois.png"
+                        alt="Cozinha Aberta" />
+                    <h3>Cozinha Aberta</h3>
+                    <span class="especialidades">
+                        <i class="fa-solid fa-utensils"></i>
+                        Restaurante
+                    </span>
+                    <p class="localizacao">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Lencois
+                    </p>
+                    <span class="agendar">
+                        Agendar
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </a>
+
+                <a href="#" class="lugar-card" data-tipo="restaurante">
+                    <img src="../../../public/assets/ImgConteudo/Gastronômica img/Restaurante/Paraguassu-Mucuge.png"
+                        alt="Paraguassu" />
+                    <h3>Paraguassu</h3>
+                    <span class="especialidades">
+                        <i class="fa-solid fa-utensils"></i>
+                        Restaurante
+                    </span>
+                    <p class="localizacao">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Mucugê
+                    </p>
+                    <span class="agendar">
+                        Agendar
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </a>
+
+                <a href="#" class="lugar-card" data-tipo="restaurante">
+                    <img src="../../../public/assets/ImgConteudo/Gastronômica img/Restaurante/PointGrillLanchoneteeRestaurante-Seabra.png"
+                        alt="Point da Chapada" />
+                    <h3>Point Grill Chapada</h3>
+                    <span class="especialidades">
+                        <i class="fa-solid fa-utensils"></i>
+                        Restaurante
+                    </span>
+                    <p class="localizacao">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Seabra
+                    </p>
+                    <span class="agendar">
+                        Agendar
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </a>
+
+                <a href="#" class="lugar-card" data-tipo="restaurante">
+                    <img src="../../../public/assets/ImgConteudo/Gastronômica img/Restaurante/TalismaGastrobar-Lencois.png"
+                        alt="Talisma Gastrobar" />
+                    <h3>Talismã Gastrobar</h3>
+                    <span class="especialidades">
+                        <i class="fa-solid fa-utensils"></i>
+                        Restaurante
+                    </span>
+                    <p class="localizacao">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Lençois
+                    </p>
+                    <span class="agendar">
+                        Agendar
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </a>
+
+                <a href="#" class="lugar-card" data-tipo="restaurante">
+                    <img src="../../../public/assets/ImgConteudo/Gastronômica img/Restaurante/VegetarianoIGATU-Andarai.png"
+                        alt="Vegetariano IGATU" />
+                    <h3>Vegetariano IGATU</h3>
+                    <span class="especialidades">
+                        <i class="fa-solid fa-utensils"></i>
+                        Restaurante
+                    </span>
+                    <p class="localizacao">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Igatu
+                    </p>
+                    <span class="agendar">
+                        Agendar
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </a>
+
+                <a href="#" class="lugar-card" data-tipo="pizzaria">
+                    <img src="../../../public/assets/ImgConteudo/Gastronômica img/Pizzaria/GraoDaSerra-RuyBarbosa.png"
+                        alt="Grao da Serra" />
+                    <h3>Grao da Serra</h3>
+                    <span class="especialidades">
+                        <i class="fa-solid fa-pizza-slice"></i>
+                        Pizzaria
+                    </span>
+                    <p class="localizacao">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Ruy Barbosa
+                    </p>
+                    <span class="agendar">
+                        Agendar
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </a>
+
+                <a href="#" class="lugar-card" data-tipo="pizzaria">
+                    <img src="../../../public/assets/ImgConteudo/Gastronômica img/Pizzaria/MammaMia-Piata.png"
+                        alt="Mamma Mia Piata" />
+                    <h3>Mamma Mia</h3>
+                    <span class="especialidades">
+                        <i class="fa-solid fa-pizza-slice"></i>
+                        Pizzaria
+                    </span>
+                    <p class="localizacao">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Piatã
+                    </p>
+                    <span class="agendar">
+                        Agendar
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </a>
+
+                <a href="#" class="lugar-card" data-tipo="pizzaria">
+                    <img src="../../../public/assets/ImgConteudo/Gastronômica img/Pizzaria/PizzaariadEnrico-Mucuge.png"
+                        alt="Pizzaria dEnrico" />
+                    <h3>Pizzaria d'Enrico</h3>
+                    <span class="especialidades">
+                        <i class="fa-solid fa-pizza-slice"></i>
+                        Pizzaria
+                    </span>
+                    <p class="localizacao">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Mucugê
+                    </p>
+                    <span class="agendar">
+                        Agendar
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </a>
+
+                <a href="#" class="lugar-card" data-tipo="pizzaria">
+                    <img src="../../../public/assets/ImgConteudo/Gastronômica img/Pizzaria/PizzariaCapaoGrande-ValeDoCapao.png"
+                        alt="Capao Grande" />
+                    <h3>Capao Grande Pizza</h3>
+                    <span class="especialidades">
+                        <i class="fa-solid fa-pizza-slice"></i>
+                        Pizzaria
+                    </span>
+                    <p class="localizacao">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Vale do Capão
+                    </p>
+                    <span class="agendar">
+                        Agendar
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </a>
+
+                <a href="#" class="lugar-card" data-tipo="pizzaria">
+                    <img src="../../../public/assets/ImgConteudo/Gastronômica img/Pizzaria/PizzariaTribus.png"
+                        alt="Tribus" />
+                    <h3>Tribus</h3>
+                    <span class="especialidades">
+                        <i class="fa-solid fa-pizza-slice"></i>
+                        Pizzaria
+                    </span>
+                    <p class="localizacao">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Seabra
+                    </p>
+                    <span class="agendar">
+                        Agendar
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </a>
+
+                <a href="#" class="lugar-card" data-tipo="lanchonete">
+                    <img src="../../../public/assets/ImgConteudo/Gastronômica img/Pizzaria/PointDaPizzas-Utinga.png"
+                        alt="Point das Pizzas" />
+                    <h3>Point das Pizzas</h3>
+                    <span class="especialidades">
+                        <i class="fa-solid fa-hotdog"></i>
+                        Lanchonete
+                    </span>
+                    <p class="localizacao">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Utinga
+                    </p>
+                    <span class="agendar">
+                        Agendar
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </a>
+
+                <a href="#" class="lugar-card" data-tipo="lanchonete">
+                    <img src="../../../public/assets/ImgConteudo/Gastronômica img/Lanchonetes/Danburger-Abaira.png"
+                        alt="Danburger" />
+                    <h3>Danburger Lanchonete</h3>
+                    <span class="especialidades">
+                        <i class="fa-solid fa-hotdog"></i>
+                        Lanchonete
+                    </span>
+                    <p class="localizacao">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Abaira
+                    </p>
+                    <span class="agendar">
+                        Agendar
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </a>
+
+                <a href="#" class="lugar-card" data-tipo="lanchonete">
+                    <img src="../../../public/assets/ImgConteudo/Gastronômica img/Lanchonetes/Erasmo-Jussiape.png"
+                        alt="Erasmo" />
+                    <h3>Erasmo</h3>
+                    <span class="especialidades">
+                        <i class="fa-solid fa-hotdog"></i>
+                        Lanchonete
+                    </span>
+                    <p class="localizacao">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Jussiape
+                    </p>
+                    <span class="agendar">
+                        Agendar
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </a>
+
+                <a href="#" class="lugar-card" data-tipo="lanchonete">
+                    <img src="../../../public/assets/ImgConteudo/Gastronômica img/Lanchonetes/Lanches&Cafeteria-RiodeContas.png"
+                        alt="Lanches & Cafeteria" />
+                    <h3>Lanches & Cafeteria</h3>
+                    <span class="especialidades">
+                        <i class="fa-solid fa-hotdog"></i>
+                        Lanchonete
+                    </span>
+                    <p class="localizacao">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Rio de Contas
+                    </p>
+                    <span class="agendar">
+                        Agendar
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </a>
+
+                <a href="#" class="lugar-card" data-tipo="lanchonete">
+                    <img src="../../../public/assets/ImgConteudo/Gastronômica img/Lanchonetes/LanchoneteSoares-SoutoSoares.png"
+                        alt="Lanchonete Soares" />
+                    <h3>Soares Lanchonete</h3>
+                    <span class="especialidades">
+                        <i class="fa-solid fa-hotdog"></i>
+                        Lanchonete
+                    </span>
+                    <p class="localizacao">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Souto Soares
+                    </p>
+                    <span class="agendar">
+                        Agendar
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </a>
+
+            </div>
+        </section>
+
+        <section class="principais-escolhas">
+
+            <div class="mais-vistos">
+                <h2>
+                    <i>Principais escolhas.</i>
+                </h2>
+
+                <span>
+                    Lugares mais vistos pelos usuários.
+                </span>
+            </div>
+
+            <div class="servicos">
+
+                <div class="servico">
+                    <div class="numero">01</div>
+                    <div class="nome-servico">
+                        <h3>Restaurante Orquídea</h3>
+                        <span>Restaurante</span>
+                    </div>
+                    <button>Ver mais →</button>
+                </div>
+
+                <div class="servico">
+                    <div class="numero">02</div>
+                    <div class="nome-servico">
+                        <h3>Snack Mix</h3>
+                        <span>Hamburgueria</span>
+                    </div>
+                    <button>Ver mais →</button>
+                </div>
+
+                <div class="servico">
+                    <div class="numero">03</div>
+
+                    <div class="nome-servico">
+                        <h3>Pizzaria Tribus</h3>
+                        <span>Pizzaria</span>
+                    </div>
+                    <button>Ver mais →</button>
+                </div>
+
+                <div class="servico">
+                    <div class="numero">04</div>
+
+                    <div class="nome-servico">
+                        <h3>Padaria Carvalho</h3>
+                        <span>Padaria</span>
+                    </div>
+                    <button>Ver mais →</button>
+                </div>
+
+                <div class="servico">
+                    <div class="numero">05</div>
+
+                    <div class="nome-servico">
+                        <h3>Edilma Café</h3>
+                        <span>Cafeteria</span>
+                    </div>
+                    <button>Ver mais →</button>
+                </div>
+
+                <div class="servico">
+                    <div class="numero">06</div>
+
+                    <div class="nome-servico">
+                        <h3>Atacadão dos Salgados</h3>
+                        <span>Salgados</span>
+                    </div>
+                    <button>Ver mais →</button>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="como-funciona" id="sobre">
+            <div class="cf-titulo">
+                <h2><i>Como funciona.</i></h2>
+                <span>Em três passos simples você encontra o lugar ideal para saborear o melhor da gastronomia de
+                    Seabra.</span>
+            </div>
+
+            <div class="cf-passos">
+                <div class="cf-card">
+                    <div class="cf-numero">1</div>
+                    <h3>Escolha a categoria</h3>
+                    <p>Restaurantes, hamburguerias, cafés, pizzarias ou lanchonetes. Selecione o que combina com o seu
+                        paladar.
+                    </p>
+                </div>
+
+                <div class="cf-card">
+                    <div class="cf-numero">2</div>
+                    <h3>Explore os lugares</h3>
+                    <p>Conheça os estabelecimentos da cidade e descubra novos sabores e experiências gastronômicas.</p>
+                </div>
+
+                <div class="cf-card">
+                    <div class="cf-numero">3</div>
+                    <h3>Entre em contato</h3>
+                    <p>Clique em "Ver mais", conheça o estabelecimento, entre em contato e aproveite sua próxima
+                        experiência
+                        gastronômica.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="rodape">
+
+            <div class="rodape-conteudo">
+
+                <section class="rodape-marca">
+                    <img src="../../../public/assets/images/global-img/logo.png" alt="Logo Portal Mandacaru"
+                        class="rodape-logo">
+                    <p>Descubra os melhores serviços da Chapada em um só lugar.</p>
+                </section>
+
+                <nav class="rodape-navegacao" aria-label="Categorias">
+                    <h3>Categorias</h3>
+                    <ul>
+                        <li><a href="../beleza/index.html">Beleza</a></li>
+                        <li><a href="../bem-estar/Bem_estar.html">Bem-estar</a></li>
+                        <li><a href="../saude/index.html">Saúde</a></li>
+                        <li><a href="../gastronomia/index.html">Gastronomia</a></li>
+                        <li><a href="../turismo/index.html">Turismo</a>
+                        <li>
+                    </ul>
+
+                </nav>
+
+                <nav class="rodape-navegacao" aria-label="Institucional">
+                    <h3>Institucional</h3>
+
+                    <ul>
+                        <li><a href="#">Sobre nós</a></li>
+                        <li><a href="#">Contato</a></li>
+                        <li><a href="#">Seja um parceiro</a></li>
+                    </ul>
+
+                </nav>
+
+                <section class="rodape-redes">
+                    <h3>Redes sociais</h3>
+
+                    <div class="redes-sociais">
+
+                        <a href="https://www.instagram.com/mandacaru_portal/" target="_blank" rel="noopener noreferrer">
+                            <img src="../../../public/assets/images/global-img/instagram.png" alt="Instagram">
+                        </a>
+
+                        <a href="https://www.facebook.com/mandacaru_portal" target="_blank" rel="noopener noreferrer">
+                            <img src="../../../public/assets/images/global-img/facebook.png" alt="Facebook">
+                        </a>
+
+                        <a href="https://wa.me/5577999999999" target="_blank" rel="noopener noreferrer">
+                            <img src="../../../public/assets/images/global-img/whatsapp.png" alt="WhatsApp">
+                        </a>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+            <p class="direitos-autorais">
+                &copy; 2026 Portal Mandacarú.
+                Todos os direitos reservados.
+            </p>
+
+        </footer>
+        <script src="../../../public/src/pesquisar.js" defer></script>
+        <script src="script.js" defer></script>
 </body>
 
 </html>

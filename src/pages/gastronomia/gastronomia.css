@@ -76,6 +76,55 @@ body {
     margin-bottom: 12px;
 }
 
+.filtro-cabecalho {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 10px 20px 0;
+}
+
+.filtro-cabecalho h2 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: 2.5rem;
+    line-height: 1.1;
+    color: var(--verde-escuro-cabecalho);
+    position: static;
+    text-shadow: none;
+}
+
+.filtro-cabecalho span {
+    display: block;
+    color: #76695e;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-top: 10px;
+}
+
+.link-duvidas {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 8px 18px;
+    border: 1px solid var(--verde-escuro-cabecalho);
+    border-radius: 30px;
+    color: var(--verde-escuro-cabecalho);
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.link-duvidas:hover {
+    background-color: var(--creme-hover);
+    color: var(--verde-escuro-cabecalho);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.link-duvidas i {
+    margin-left: 5px;
+    font-size: 0.75rem;
+}
+
 .categorias-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -88,7 +137,7 @@ body {
     align-items: center;
     justify-content: center;
     gap: 5px;
-
+    cursor: pointer;
     min-height: 60px;
     padding: 8px;
 

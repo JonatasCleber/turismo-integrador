@@ -14,6 +14,10 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 .pesquisa {
     display: flex;
     align-items: center;
@@ -213,6 +217,55 @@ body:has(.hamburguer:hover) .painel,
     position: relative;
     top: 10px;
     text-shadow: 0 3px 30px var(--roxo);
+}
+
+.filtro-cabecalho {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 50px 20px 0;
+}
+
+.filtro-cabecalho h2 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: 2.5rem;
+    line-height: 1.1;
+    color: var(--roxo);
+    position: static;
+    text-shadow: none;
+}
+
+.filtro-cabecalho span {
+    display: block;
+    color: #76695e;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-top: 10px;
+}
+
+.link-duvidas {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 8px 18px;
+    border: 1px solid var(--roxo);
+    border-radius: 30px;
+    color: var(--roxo);
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.link-duvidas:hover {
+    background-color: var(--rosa);
+    color: var(--branco-cards);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.link-duvidas i {
+    margin-left: 5px;
+    font-size: 0.75rem;
 }
 
 .categorias-grid {
