@@ -175,21 +175,22 @@ input.login0:hover,
 }
 .svg0{
     display: flex;
-    justify-content: space-between;
     align-items: center;
 }
 .salvarlogin0{
     margin: 0;
-    font-size: 1.0rem;
-    font-weight: normal;
+    font-size: 0.9rem;
     position: relative;
-    left: 30px;
-    color: oklch(33.191% 0.00977 260.764);
+    left: 20px;
+    top: -1px;
+    color: oklch(22.145% 0.0025 248.172);
 }
 .senhaesquecida0{
     color: oklch(62.298% 0.17466 258.708);
     cursor: pointer;
     font-size: 0.8rem;
+    left: 200px;
+    position: relative;
 }
 .Entrar0{
     width: 100%;
@@ -619,9 +620,22 @@ summary:hover {
     font-weight: 500;
 }
 .termosdeusod{
-    margin-top: 20px;
+    margin-top: 0;
+    position: relative;
+    transform: translate(27px, 20px);
+    font-size: 0.80rem;
 }
-
+.btn2-lembrar{
+    display: flex;
+    align-items: center;
+    transform: translate(4px,28px);
+    cursor: pointer;
+    scale: 1.2;
+    accent-color: #131715;
+    height: 10px;
+    margin: 0;
+    
+}
 
 
 
@@ -763,7 +777,7 @@ input.login:hover {
     list-style: none;
     width: 100%;
     height: 40px;
-    padding: 0 12px;
+    padding: 10px 12px 10px 38px ;
     font-size: 0.95rem;
     color: rgb(74, 69, 76);
     background-color: #ffffff;
@@ -789,7 +803,7 @@ input.login:hover {
     list-style: none;
     width: 100%;
     height: 40px;
-    padding: 0 12px;
+    padding: 10px 12px 10px 20px ;
     font-size: 0.95rem;
     color: rgb(74, 69, 76);
     background-color: #ffffff;
@@ -1042,5 +1056,26 @@ input.login:hover {
 .cta2j{
     color: rgb(74, 128, 214);
     text-decoration: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+/*configurações do botao*/
+.btn-lembrar {
+    display: flex;
+    align-items: center;
+    transform: translateX(10px);
+    cursor: pointer;
+    gap: 9px;
+    scale: 1.4;
+    accent-color: #131715;
 }
 
