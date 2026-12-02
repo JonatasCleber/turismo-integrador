@@ -5,7 +5,7 @@
 }
 
 body {
-    background-color: #d8c9b9;
+    background-color: #EFF4F0;
 }
 
 /* Navbar */
@@ -217,7 +217,7 @@ body:has(.hamburguer:hover) .painel,
 .lugares {
     padding: 20px;
     border-radius: 0 0 12px 12px;
-    background: linear-gradient(to top, #d8c9b9, #f5efe8);
+    background: linear-gradient(to top, #EFF4F0);
 }
 
 
@@ -243,7 +243,7 @@ body:has(.hamburguer:hover) .painel,
     width: 100%;
     height: auto;
     margin-top: 10px;
-    background: linear-gradient(to bottom left, #eee1d3, #f5f2ef);
+    background: linear-gradient(to bottom left, #E3EEE7);
     text-decoration: none;
     color: #162b1d;
     border-radius: 15px;
@@ -327,7 +327,7 @@ body:has(.hamburguer:hover) .painel,
 
 .s2 {
     padding: 20px 10px;
-    background: linear-gradient(to top, #f5efe8, #d8c9b9);
+    background: linear-gradient(to top, #EFF4F0);
     position: relative;
     overflow: hidden;
 }
@@ -383,15 +383,15 @@ body:has(.hamburguer:hover) .painel,
     min-height: 60px;
     padding: 8px;
 
-    background-color: #2f715b8c;
-    color: #f5efe8;
+    background-color: #2f715b85;
+    color: black;
     text-decoration: none;
     text-align: center;
     border-radius: 12px;
     border: 1px solid;
     transition: 0.2s;
     cursor: pointer;
-    border: solid 1px #264138;
+    border: solid 1px #254E3F;
 }
 
 .categoria i {
@@ -404,7 +404,7 @@ body:has(.hamburguer:hover) .painel,
 }
 
 .categoria:hover {
-    background-color: #3b6456;
+    background-color: #F5F8F5;
     transform: translateY(-2px);
     z-index: 1;
 }
@@ -457,7 +457,7 @@ body:has(.hamburguer:hover) .painel,
 /* Carrossel */
 
 .rolagem {
-    background: linear-gradient(#f5efe8, #d8c9b9);
+    background: linear-gradient(#EFF4F0);
 }
 
 .carrosel {
@@ -540,7 +540,7 @@ body:has(.hamburguer:hover) .painel,
 /* principais escolhas */
 
 .principais-escolhas {
-    background: linear-gradient(to bottom, #d8c9b9, #f5efe8);
+    background: linear-gradient(to bottom, #EFF4F0);
     padding: 80px 8%;
     position: relative;
     overflow: hidden;
@@ -672,14 +672,14 @@ body:has(.hamburguer:hover) .painel,
 .servico:hover {
     padding-left: 20px;
     padding-right: 20px;
-    background-color: #f7ede3;
+    background-color: #F5F8F5;
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
 }
 
 /* Como funciona */
 
 .como-funciona {
-    background: linear-gradient(#d8c9b9, #f5efe8);
+    background: linear-gradient(#EFF4F0);
     padding: 10px 8% 90px;
 }
 
