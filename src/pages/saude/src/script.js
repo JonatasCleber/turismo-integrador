@@ -51,4 +51,3 @@ function filtrarCidade(cidade) {
 window.addEventListener('DOMContentLoaded', () => {
   filtrar('clinicaGeral');
 });
-
