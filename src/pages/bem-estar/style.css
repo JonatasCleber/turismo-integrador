@@ -222,6 +222,7 @@ body:has(.hamburguer:hover) .painel,
     padding: 20px;
     border-radius: 0 0 12px 12px;
     background: linear-gradient(to top, #EFF4F0);
+    scroll-margin-top: 100px;
 }
 
 

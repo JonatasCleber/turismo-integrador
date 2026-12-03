@@ -375,6 +375,10 @@ body:has(.hamburguer:hover) .painel,
    CARDS
 ===========*/
 
+.lugares {
+    scroll-margin-top: 90px;
+}
+
 .lugares-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));

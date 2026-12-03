@@ -284,13 +284,14 @@ body:has(.hamburguer:hover) .painel,
     cursor: pointer;
     min-height: 60px;
     padding: 8px;
-    background-color: #5a3e2a9f;
+    background-color: #865839ad;
     color: #1b120b;
     text-decoration: none;
     text-align: center;
     border-radius: 12px;
     border: 2px solid var(--marrom-escuro-conteudo);
 }
+
 
 .categoria i {
     font-size: 20px;
@@ -305,6 +306,87 @@ body:has(.hamburguer:hover) .painel,
     background-color: #b89f8d;
     transform: translateY(-2px);
     z-index: 1;
+}
+
+.lugares-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    justify-items: stretch;
+    gap: 20px;
+    width: 98%;
+    margin: 30px auto;
+}
+
+#lugares {
+    scroll-margin-top: 130px;
+}
+
+.lugar-card {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    background-color: #865839ad;
+    color: var(--roxo);
+    border: 2px solid var(--marrom-escuro-conteudo);
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.lugar-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    background-color: pink;
+    border-radius: 10px;
+}
+
+.lugar-card h3 {
+    margin: 5px 0 10px;
+    font-family: Georgia, serif;
+    font-size: 1.3rem;
+    font-weight: normal;
+    line-height: 26px;
+    min-height: 52px;
+}
+
+.especialidades,
+.localizacao,
+.agendar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.especialidades {
+    align-self: flex-start;
+    padding: 3px 8px;
+    background-color: #865839ad;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    color: var(--cinza-letras);
+}
+
+.localizacao {
+    margin: 12px 0;
+    font-size: 0.9rem;
+}
+
+.localizacao i {
+    color: var(--marrom-escuro-conteudo);
+}
+
+.agendar {
+    justify-content: center;
+    margin-top: 5px;
+    padding: 10px;
+    background-color: var(--marrom-escuro-cabecalho);
+    color: var(--creme-fundo-principal);
+    border-radius: 10px;
+}
+
+.agendar:hover {
+    background-color: #865b3d;
+    color: var(--creme-fundo-principal);
 }
 
 .principais-escolhas {
