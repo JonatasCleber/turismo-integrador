@@ -94,13 +94,13 @@ html {
     text-align: center;
     border-radius: 0 17px 17px 17px;
     color: #ffffff;
-    background: linear-gradient(to bottom right, rgba(36, 70, 47, 0.9), rgba(74, 119, 74, 0.9));
+    background-color: #1c4336cd;
     transition: 0.2s;
     border: dotted 1px #264138;
 }
 
 .btnEntrar:hover {
-    background: linear-gradient(to top left, rgba(22, 43, 29, 0.9), rgba(74, 119, 74, 0.9));
+    background: linear-gradient(to top left, rgba(22, 43, 29, 0.9), #1c4336cd);
     border: solid 1px #264138;
 }
 
@@ -459,7 +459,7 @@ body:has(.hamburguer:hover) .painel,
 }
 
 .categoria:hover {
-    background-color: #F5F8F5;
+    background-color: #3b6456;
     transform: translateY(-2px);
     z-index: 1;
 }

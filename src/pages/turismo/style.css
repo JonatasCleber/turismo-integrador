@@ -98,12 +98,12 @@ body {
     text-align: center;
     border-radius: 5px;
     color: var(--branco-cards);
-    background-color: var(--terracota-botoes);
+    background-color: #362318;
     transition: 0.2s;
 }
 
 .btnEntrar:hover {
-    background-color: #a94f30;
+    background-color: #a47451;
 }
 
 .lo-burguer {
