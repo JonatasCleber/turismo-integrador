@@ -1,1024 +1,984 @@
-  <!doctype html>
+<!doctype html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portal Mandacaru — Encontre os melhores espaços de beleza</title>
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
-    />
-    <link rel="stylesheet" href="style.css" />
-  </head>
 
-  <body>
-    <header>
-      <div class="painel">
-        <div class="links">
-          <a href="">Início</a>
-          <a href="index.html">Beleza</a>
-          <a href="../saude/index.html">Saúde</a>
-          <a href="../bem-estar/Bem_estar.html">Bem-estar</a>
-          <a href="../gastronomia/index.html">Gastronomia</a>
-          <a href="../turismo/index.html">Turismo</a>
-        </div>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal Mandacaru — Encontre os melhores espaços de beleza</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <div class="painel">
+      <div class="links">
+        <a href="">Início</a>
+        <a href="index.html">Beleza</a>
+        <a href="../saude/index.html">Saúde</a>
+        <a href="../bem-estar/Bem_estar.html">Bem-estar</a>
+        <a href="../gastronomia/index.html">Gastronomia</a>
+        <a href="../turismo/index.html">Turismo</a>
+      </div>
+    </div>
+
+    <nav class="nav1">
+      <div class="lo-burguer">
+        <button class="hamburguer" type="button" aria-label="Abrir menu ou fechar">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <img src="../../../public/assets/images/global-img/logo.png" alt="Logo do Portal Mandacaru" class="logo" />
       </div>
 
-      <nav class="nav1">
-        <div class="lo-burguer">
-          <button
-            class="hamburguer"
-            type="button"
-            aria-label="Abrir menu ou fechar"
-          >
-            <span></span>
-            <span></span>
-            <span></span>
-          </button>
-          <img
-            src="../../../public/assets/images/global-img/logo.png"
-            alt="Logo do Portal Mandacaru"
-            class="logo"
-          />
-        </div>
+      <div class="pesquisa">
+        <input type="search" placeholder="Pesquisar" autocomplete="off" id="pesquisa" />
+        <button type="button" onclick="pesquisar()">&#8981;</button>
+      </div>
 
-        <div class="pesquisa">
-          <input
-            type="search"
-            placeholder="Pesquisar"
-            autocomplete="off"
-            id="pesquisa"
-          />
-          <button type="button" onclick="pesquisar()">&#8981;</button>
-        </div>
+      <a href="../login/login.html" class="btnEntrar">Entrar</a>
+    </nav>
+  </header>
 
-        <a href="../login/login.html" class="btnEntrar">Entrar</a>
-      </nav>
-    </header>
+  <main>
+    <section class="hero">
+      <div class="titulo">
+        <h1>Cuide de você nos melhores lugares.</h1>
+        <p>
+          Encontre salões de beleza, barbearias e espaços de estética na
+          Chapada Diamantina. Cuidado, atenção e atendimento acolhedor para
+          realçar a sua beleza do seu jeito.
+        </p>
+      </div>
+    </section>
 
-    <main>
-      <section class="hero">
-        <div class="titulo">
-          <h1>Cuide de você nos melhores lugares.</h1>
-          <p>
-            Encontre salões de beleza, barbearias e espaços de estética na
-            Chapada Diamantina. Cuidado, atenção e atendimento acolhedor para
-            realçar a sua beleza do seu jeito.
-          </p>
-        </div>
-      </section>
+    <section id="filtro-beleza" class="filtro-beleza">
 
-      <section id="filtro-beleza" class="filtro-beleza">
+      <div class="filtro-cabecalho">
+        <h2><i>Explore por categoria.</i></h2>
+        <a href="#sobre" class="link-duvidas">
+          Dúvidas sobre como funciona? <i class="fa-solid fa-arrow-down"></i>
+        </a>
+      </div>
 
-        <div class="filtro-cabecalho">
-                <h2><i>Explore por categoria.</i></h2>
-                <a href="#sobre" class="link-duvidas">
-                    Dúvidas sobre como funciona? <i class="fa-solid fa-arrow-down"></i>
-                </a>
-            </div>
+      <div class="categorias-grid">
 
-        <div class="categorias-grid">
-
-          <form action="#lugares" style="display: contents;">
+        <form action="#lugares" style="display: contents;">
           <button onclick="filtrar('salao')" class="categoria">
             <i class="fa-solid fa-store"></i>
             <span>Salão de beleza</span>
           </button>
-          </form>
+        </form>
 
-          <form action="#lugares" style="display: contents;">
+        <form action="#lugares" style="display: contents;">
           <button onclick="filtrar('cabelo')" class="categoria">
             <i class="fa-solid fa-scissors"></i>
             <span>Cabelo</span>
           </button>
-          </form>
+        </form>
 
-          <form action="#lugares" style="display: contents;">
+        <form action="#lugares" style="display: contents;">
           <button onclick="filtrar('unhas')" class="categoria">
             <i class="fa-solid fa-hand-sparkles"></i>
             <span>Unhas</span>
           </button>
-          </form>
+        </form>
 
-          <form action="#lugares" style="display: contents;">
+        <form action="#lugares" style="display: contents;">
           <button onclick="filtrar('barbearia')" class="categoria">
             <i class="fa-solid fa-user-tie"></i>
             <span>Barbearia</span>
           </button>
-          </form>
+        </form>
 
-          <form action="#lugares" style="display: contents;">
-          <button
-            onclick="filtrar('maquiagem')"
-            class="categoria"
-          >
+        <form action="#lugares" style="display: contents;">
+          <button onclick="filtrar('maquiagem')" class="categoria">
             <i class="fa-solid fa-wand-magic-sparkles"></i>
             <span>Maquiagem</span>
           </button>
-          </form>
+        </form>
 
-          <form action="#lugares" style="display: contents;">
-          <button
-            onclick="filtrar('sobrancelhas')"
-            class="categoria"
-          >
+        <form action="#lugares" style="display: contents;">
+          <button onclick="filtrar('sobrancelhas')" class="categoria">
             <i class="fa-solid fa-eye"></i>
             <span>Sobrancelhas e cílios</span>
           </button>
-          </form>
+        </form>
 
-          <form action="#lugares" style="display: contents;">
+        <form action="#lugares" style="display: contents;">
           <button onclick="filtrar('estetica')" class="categoria">
             <i class="fa-solid fa-spa"></i>
             <span>Estética</span>
           </button>
-          </form>
+        </form>
 
-          <form action="#lugares" style="display: contents;">
-          <button
-            onclick="filtrar('depilacao')"
-            class="categoria"
-          >
+        <form action="#lugares" style="display: contents;">
+          <button onclick="filtrar('depilacao')" class="categoria">
             <i class="fa-solid fa-feather"></i>
             <span>Depilação</span>
           </button>
-          </form>
+        </form>
 
-          <form action="#lugares" style="display: contents;">
+        <form action="#lugares" style="display: contents;">
           <button onclick="filtrar('todos')" class="categoria">
             <i class="fa-solid fa-list"></i>
             <span>Ver todos</span>
           </button>
-          </form>
-        </div>
-      </section>
+        </form>
+      </div>
+    </section>
 
-      <section class="lugares" id="lugares">
-        <div class="lugares-grid">
-          <a href="#" class="lugar-card" data-tipo="salao">
-             <img src="../../../public/assets/ImgConteudo/Beleza img/Salao de beleza/" alt="CN Studio de Beleza" />
-            <h3>CN Studio de Beleza</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-store"></i>
-              Salão de beleza
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Seabra
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+    <section class="lugares" id="lugares">
+      <div class="lugares-grid">
+        <a href="#" class="lugar-card" data-tipo="salao">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Salao de beleza/" alt="CN Studio de Beleza" />
+          <h3>CN Studio de Beleza</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-store"></i>
+            Salão de beleza
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Seabra
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="salao">
-             <img src="../../../public/assets/ImgConteudo/Beleza img/Salao de beleza/" alt="Espaço Beleza Cássia Macario" />
-            <h3>Espaço Beleza Cássia Macario</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-store"></i>
-              Salão de beleza
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Lençóis
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="salao">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Salao de beleza/"
+            alt="Espaço Beleza Cássia Macario" />
+          <h3>Espaço Beleza Cássia Macario</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-store"></i>
+            Salão de beleza
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Lençóis
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="salao">
-            <img src="../../../public/assets/ImgConteudo/Beleza img/Salao de beleza/" alt="Salão de Beleza SIDSTAR" />
-            <h3>Salão de Beleza SIDSTAR</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-store"></i>
-              Salão de beleza
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Mucugê
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="salao">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Salao de beleza/" alt="Salão de Beleza SIDSTAR" />
+          <h3>Salão de Beleza SIDSTAR</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-store"></i>
+            Salão de beleza
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Mucugê
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="salao">
-             <img src="../../../public/assets/ImgConteudo/Beleza img/Salao de beleza/" alt="Salão e Barbearia Prosperidade" />
-            <h3>Salão e Barbearia Prosperidade</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-store"></i>
-              Salão de beleza
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Palmeiras
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="salao">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Salao de beleza/"
+            alt="Salão e Barbearia Prosperidade" />
+          <h3>Salão e Barbearia Prosperidade</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-store"></i>
+            Salão de beleza
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Palmeiras
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="salao">
-            <img src="../../../public/assets/ImgConteudo/Beleza img/Salao de beleza/" alt="Cabeleireiros P &amp; A – Paulinho e Apolo" />
-            <h3>Cabeleireiros P &amp; A – Paulinho e Apolo</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-store"></i>
-              Salão de beleza
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Iraquara
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="salao">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Salao de beleza/"
+            alt="Cabeleireiros P &amp; A – Paulinho e Apolo" />
+          <h3>Cabeleireiros P &amp; A – Paulinho e Apolo</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-store"></i>
+            Salão de beleza
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Iraquara
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="cabelo">
-            <img src="" alt="Salão Modelo" />
-            <h3>Salão Modelo</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-scissors"></i>
-              Cabelo
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Seabra
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="cabelo">
+          <img src="" alt="Salão Modelo" />
+          <h3>Salão Modelo</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-scissors"></i>
+            Cabelo
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Seabra
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="cabelo">
+        <a href="#" class="lugar-card" data-tipo="cabelo">
           <img src="../../../public/assets/ImgConteudo/Beleza img/Cabelo/" alt="Nara Caline Cabeleireira" />
-            <h3>Nara Caline Cabeleireira</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-scissors"></i>
-              Cabelo
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Seabra
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+          <h3>Nara Caline Cabeleireira</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-scissors"></i>
+            Cabelo
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Seabra
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="cabelo">
-            <img src="../../../public/assets/ImgConteudo/Beleza img/Cabelo/" alt="Salão Dy Almeida – Espaço de Beleza" />
-            <h3>Salão Dy Almeida – Espaço de Beleza</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-scissors"></i>
-              Cabelo
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Mucugê
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="cabelo">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Cabelo/" alt="Salão Dy Almeida – Espaço de Beleza" />
+          <h3>Salão Dy Almeida – Espaço de Beleza</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-scissors"></i>
+            Cabelo
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Mucugê
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="cabelo">
-            <img src="../../../public/assets/ImgConteudo/Beleza img/Cabelo/" alt="Salão e Barbearia Prosperidade" />
-            <h3>Salão e Barbearia Prosperidade</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-scissors"></i>
-              Cabelo
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Palmeiras
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="cabelo">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Cabelo/" alt="Salão e Barbearia Prosperidade" />
+          <h3>Salão e Barbearia Prosperidade</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-scissors"></i>
+            Cabelo
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Palmeiras
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="cabelo">
-            <img src="../../../public/assets/ImgConteudo/Beleza img/Cabelo/" alt="Cabeleireiros P &amp; A – Paulinho e Apolo" />
-            <h3>Cabeleireiros P &amp; A – Paulinho e Apolo</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-scissors"></i>
-              Cabelo
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Iraquara
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="cabelo">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Cabelo/"
+            alt="Cabeleireiros P &amp; A – Paulinho e Apolo" />
+          <h3>Cabeleireiros P &amp; A – Paulinho e Apolo</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-scissors"></i>
+            Cabelo
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Iraquara
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="unhas">
-            <img src="../../../public/assets/ImgConteudo/Beleza img/Unhas/" alt="Ângela Vieira Designer de Unhas" />
-            <h3>Ângela Vieira Designer de Unhas</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-hand-sparkles"></i>
-              Unhas
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Seabra
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="unhas">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Unhas/" alt="Ângela Vieira Designer de Unhas" />
+          <h3>Ângela Vieira Designer de Unhas</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-hand-sparkles"></i>
+            Unhas
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Seabra
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="unhas">
+        <a href="#" class="lugar-card" data-tipo="unhas">
           <img src="../../../public/assets/ImgConteudo/Beleza img/Unhas/" alt="Cantinho da Manicure" />
-            <h3>Cantinho da Manicure</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-hand-sparkles"></i>
-              Unhas
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Palmeiras
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+          <h3>Cantinho da Manicure</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-hand-sparkles"></i>
+            Unhas
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Palmeiras
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="unhas">
-            <img src="../../../public/assets/ImgConteudo/Beleza img/Unhas/" alt="Layla-nails-21" />
-            <h3>Layla-nails-21</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-hand-sparkles"></i>
-              Unhas
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Mucugê
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="unhas">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Unhas/" alt="Layla-nails-21" />
+          <h3>Layla-nails-21</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-hand-sparkles"></i>
+            Unhas
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Mucugê
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="unhas">
-            <img src="" alt="Espaço Jessica Ribeiro Nail Designer" />
-            <h3>Espaço Jessica Ribeiro Nail Designer</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-hand-sparkles"></i>
-              Unhas
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Iraquara
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="unhas">
+          <img src="" alt="Espaço Jessica Ribeiro Nail Designer" />
+          <h3>Espaço Jessica Ribeiro Nail Designer</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-hand-sparkles"></i>
+            Unhas
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Iraquara
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="unhas">
-            <img src="../../../public/assets/ImgConteudo/Beleza img/Unhas/" alt="Esmalteria GShow" />
-            <h3>Esmalteria GShow</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-hand-sparkles"></i>
-              Unhas
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Lençóis
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="unhas">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Unhas/" alt="Esmalteria GShow" />
+          <h3>Esmalteria GShow</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-hand-sparkles"></i>
+            Unhas
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Lençóis
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="barbearia">
-            <img src="../../../public/assets/ImgConteudo/Beleza img/Barbearia/" alt="Kadu do Corte" />
-            <h3>Kadu do Corte</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-user-tie"></i>
-              Barbearia
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Seabra
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="barbearia">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Barbearia/" alt="Kadu do Corte" />
+          <h3>Kadu do Corte</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-user-tie"></i>
+            Barbearia
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Seabra
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="barbearia">
-            <img src="../../../public/assets/ImgConteudo/Beleza img/Barbearia/" alt="Barbearia do Tisso" />
-            <h3>Barbearia do Tisso</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-user-tie"></i>
-              Barbearia
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Seabra
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="barbearia">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Barbearia/" alt="Barbearia do Tisso" />
+          <h3>Barbearia do Tisso</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-user-tie"></i>
+            Barbearia
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Seabra
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="barbearia">
-            <img src="../../../public/assets/ImgConteudo/Beleza img/Barbearia/" alt="JM Barbearia" />
-            <h3>JM Barbearia</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-user-tie"></i>
-              Barbearia
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Seabra
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="barbearia">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Barbearia/" alt="JM Barbearia" />
+          <h3>JM Barbearia</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-user-tie"></i>
+            Barbearia
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Seabra
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="barbearia">
-            <img src="../../../public/assets/ImgConteudo/Beleza img/Barbearia/" alt="Barbearia 2Irmãos" />
-            <h3>Barbearia 2Irmãos</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-user-tie"></i>
-              Barbearia
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Lençóis
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="barbearia">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Barbearia/" alt="Barbearia 2Irmãos" />
+          <h3>Barbearia 2Irmãos</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-user-tie"></i>
+            Barbearia
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Lençóis
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="barbearia">
-            <img src="../../../public/assets/ImgConteudo/Beleza img/Barbearia/" alt="Salão e Barbearia Prosperidade" />
-            <h3>Salão e Barbearia Prosperidade</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-user-tie"></i>
-              Barbearia
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Palmeiras
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="barbearia">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Barbearia/" alt="Salão e Barbearia Prosperidade" />
+          <h3>Salão e Barbearia Prosperidade</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-user-tie"></i>
+            Barbearia
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Palmeiras
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="maquiagem">
-             <img src="../../../public/assets/ImgConteudo/Beleza img/Maquiagem/" alt="Amanda Carla Beauty Studio" />
-            <h3>Amanda Carla Beauty Studio</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-wand-magic-sparkles"></i>
-              Maquiagem
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Seabra
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="maquiagem">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Maquiagem/" alt="Amanda Carla Beauty Studio" />
+          <h3>Amanda Carla Beauty Studio</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            Maquiagem
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Seabra
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="maquiagem">
-             <img src="../../../public/assets/ImgConteudo/Beleza img/Maquiagem/" alt="Studio La Bella Makeup" />
-            <h3>Studio La Bella Makeup</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-wand-magic-sparkles"></i>
-              Maquiagem
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Seabra
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="maquiagem">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Maquiagem/" alt="Studio La Bella Makeup" />
+          <h3>Studio La Bella Makeup</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            Maquiagem
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Seabra
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="maquiagem">
-             <img src="../../../public/assets/ImgConteudo/Beleza img/Maquiagem/" alt="Vanessa Souza Beauty Studio" />
-            <h3>Vanessa Souza Beauty Studio</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-wand-magic-sparkles"></i>
-              Maquiagem
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Seabra
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="maquiagem">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Maquiagem/" alt="Vanessa Souza Beauty Studio" />
+          <h3>Vanessa Souza Beauty Studio</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            Maquiagem
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Seabra
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="maquiagem">
-            <img src="../../../public/assets/ImgConteudo/Beleza img/Maquiagem/" alt="Mega Makeup" />
-            <h3>Mega Makeup</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-wand-magic-sparkles"></i>
-              Maquiagem
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Seabra
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="maquiagem">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Maquiagem/" alt="Mega Makeup" />
+          <h3>Mega Makeup</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            Maquiagem
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Seabra
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="maquiagem">
-            <img src="../../../public/assets/ImgConteudo/Beleza img/Maquiagem/" alt="Bem Mulher – Maquiagem e Acessórios" />
-            <h3>Bem Mulher – Maquiagem e Acessórios</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-wand-magic-sparkles"></i>
-              Maquiagem
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Seabra
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="maquiagem">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Maquiagem/"
+            alt="Bem Mulher – Maquiagem e Acessórios" />
+          <h3>Bem Mulher – Maquiagem e Acessórios</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            Maquiagem
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Seabra
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="sobrancelhas">
-            <img src="../../../public/assets/ImgConteudo/Beleza img/Sobrancelhas e cilios/" alt="Clara Lash Designer" />
-            <h3>Clara Lash Designer</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-eye"></i>
-              Sobrancelhas e cílios
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Seabra
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="sobrancelhas">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Sobrancelhas e cilios/" alt="Clara Lash Designer" />
+          <h3>Clara Lash Designer</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-eye"></i>
+            Sobrancelhas e cílios
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Seabra
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="sobrancelhas">
-            <img src="../../../public/assets/ImgConteudo/Beleza img/Sobrancelhas e cilios/" alt="Mariane Ferreira Sobrancelhas" />
-            <h3>Mariane Ferreira Sobrancelhas</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-eye"></i>
-              Sobrancelhas e cílios
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Seabra
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="sobrancelhas">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Sobrancelhas e cilios/"
+            alt="Mariane Ferreira Sobrancelhas" />
+          <h3>Mariane Ferreira Sobrancelhas</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-eye"></i>
+            Sobrancelhas e cílios
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Seabra
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="sobrancelhas">
-            <img src="../../../public/assets/ImgConteudo/Beleza img/Sobrancelhas e cilios/" alt="Studio Fernanda Lima" />
-            <h3>Studio Fernanda Lima</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-eye"></i>
-              Sobrancelhas e cílios
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Seabra
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="sobrancelhas">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Sobrancelhas e cilios/" alt="Studio Fernanda Lima" />
+          <h3>Studio Fernanda Lima</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-eye"></i>
+            Sobrancelhas e cílios
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Seabra
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="sobrancelhas">
-            <img src="../../../public/assets/ImgConteudo/Beleza img/Sobrancelhas e cilios/" alt="Thaislane Evans Beauty" />
-            <h3>Thaislane Evans Beauty</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-eye"></i>
-              Sobrancelhas e cílios
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Seabra
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="sobrancelhas">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Sobrancelhas e cilios/"
+            alt="Thaislane Evans Beauty" />
+          <h3>Thaislane Evans Beauty</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-eye"></i>
+            Sobrancelhas e cílios
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Seabra
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="sobrancelhas">
-            <img src="../../../public/assets/ImgConteudo/Beleza img/Sobrancelhas e cilios/" alt="Estética Lotus" />
-            <h3>Estética Lotus</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-eye"></i>
-              Sobrancelhas e cílios
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Lençóis
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="sobrancelhas">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Sobrancelhas e cilios/" alt="Estética Lotus" />
+          <h3>Estética Lotus</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-eye"></i>
+            Sobrancelhas e cílios
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Lençóis
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="estetica">
-            <img src="../../../public/assets/ImgConteudo/Beleza img/Estetica/" alt="Estética Adrielle Araújo" />
-            <h3>Estética Adrielle Araújo</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-spa"></i>
-              Estética
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Seabra
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="estetica">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Estetica/" alt="Estética Adrielle Araújo" />
+          <h3>Estética Adrielle Araújo</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-spa"></i>
+            Estética
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Seabra
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="estetica">
-            <img src="../../../public/assets/ImgConteudo/Beleza img/Estetica/" alt="Dra. Ana Clara Estética Integrativa" />
-            <h3>Dra. Ana Clara Estética Integrativa</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-spa"></i>
-              Estética
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Seabra
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="estetica">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Estetica/"
+            alt="Dra. Ana Clara Estética Integrativa" />
+          <h3>Dra. Ana Clara Estética Integrativa</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-spa"></i>
+            Estética
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Seabra
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="estetica">
-            <img src="../../../public/assets/ImgConteudo/Beleza img/Estetica/" alt="Janaína Brasil Estética Integrativa" />
-            <h3>Janaína Brasil Estética Integrativa</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-spa"></i>
-              Estética
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Seabra
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="estetica">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Estetica/"
+            alt="Janaína Brasil Estética Integrativa" />
+          <h3>Janaína Brasil Estética Integrativa</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-spa"></i>
+            Estética
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Seabra
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="estetica">
-            <img src="../../../public/assets/ImgConteudo/Beleza img/Estetica/" alt="Jane Santos Esteticista" />
-            <h3>Jane Santos Esteticista</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-spa"></i>
-              Estética
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Lençóis
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="estetica">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Estetica/" alt="Jane Santos Esteticista" />
+          <h3>Jane Santos Esteticista</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-spa"></i>
+            Estética
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Lençóis
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="estetica">
-            <img src="../../../public/assets/ImgConteudo/Beleza img/Estetica/" alt="Estética Ana Gabriela" />
-            <h3>Estética Ana Gabriela</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-spa"></i>
-              Estética
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Mucugê
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="estetica">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Estetica/" alt="Estética Ana Gabriela" />
+          <h3>Estética Ana Gabriela</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-spa"></i>
+            Estética
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Mucugê
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="depilacao">
-            <img src="../../../public/assets/ImgConteudo/Beleza img/Depilacao/" alt="Sol Centro de Depilação" />
-            <h3>Sol Centro de Depilação</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-feather"></i>
-              Depilação
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Seabra
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="depilacao">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Depilacao/" alt="Sol Centro de Depilação" />
+          <h3>Sol Centro de Depilação</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-feather"></i>
+            Depilação
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Seabra
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="depilacao">
-            <img src="../../../public/assets/ImgConteudo/Beleza img/Depilacao/" alt="Dinah Depiladora" />
-            <h3>Dinah Depiladora</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-feather"></i>
-              Depilação
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Seabra
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="depilacao">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Depilacao/" alt="Dinah Depiladora" />
+          <h3>Dinah Depiladora</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-feather"></i>
+            Depilação
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Seabra
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="depilacao">
-            <img src="../../../public/assets/ImgConteudo/Beleza img/Depilacao/" alt="Estética Adrielle Araújo" />
-            <h3>Estética Adrielle Araújo</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-feather"></i>
-              Depilação
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Seabra
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="depilacao">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Depilacao/" alt="Estética Adrielle Araújo" />
+          <h3>Estética Adrielle Araújo</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-feather"></i>
+            Depilação
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Seabra
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="depilacao">
-            <img src="../../../public/assets/ImgConteudo/Beleza img/Depilacao/" alt="Thaislane Evans Beauty" />
-            <h3>Thaislane Evans Beauty</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-feather"></i>
-              Depilação
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Seabra
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
+        <a href="#" class="lugar-card" data-tipo="depilacao">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Depilacao/" alt="Thaislane Evans Beauty" />
+          <h3>Thaislane Evans Beauty</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-feather"></i>
+            Depilação
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Seabra
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
 
-          <a href="#" class="lugar-card" data-tipo="depilacao">
-            <img src="../../../public/assets/ImgConteudo/Beleza img/Depilacao/" alt="Jane Santos Esteticista" />
-            <h3>Jane Santos Esteticista</h3>
-            <span class="especialidades">
-              <i class="fa-solid fa-feather"></i>
-              Depilação
-            </span>
-            <p class="localizacao">
-              <i class="fa-solid fa-location-dot"></i>
-              Lençóis
-            </p>
-            <span class="agendar">
-              Agendar
-              <i class="fa-solid fa-arrow-right"></i>
-            </span>
-          </a>
-        </div>
-      </section>
+        <a href="#" class="lugar-card" data-tipo="depilacao">
+          <img src="../../../public/assets/ImgConteudo/Beleza img/Depilacao/" alt="Jane Santos Esteticista" />
+          <h3>Jane Santos Esteticista</h3>
+          <span class="especialidades">
+            <i class="fa-solid fa-feather"></i>
+            Depilação
+          </span>
+          <p class="localizacao">
+            <i class="fa-solid fa-location-dot"></i>
+            Lençóis
+          </p>
+          <span class="agendar">
+            Agendar
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </a>
+      </div>
+    </section>
 
-      <section class="principais-escolhas">
-        <div class="mais-vistos">
-          <h2><i>Principais escolhas.</i></h2>
-          <span>Lugares mais vistos pelos usuários.</span>
-        </div>
-
-        <div class="servicos">
-          <div class="servico">
-            <div class="numero">01</div>
-            <div class="nome-servico">
-              <h3>Josy Silva | Beauty Studio</h3>
-              <span>Salão de beleza</span>
-            </div>
-            <button>Ver mais →</button>
-          </div>
-
-          <div class="servico">
-            <div class="numero">02</div>
-            <div class="nome-servico">
-              <h3>Studio 7</h3>
-              <span>Barbearia</span>
-            </div>
-            <button>Ver mais →</button>
-          </div>
-
-          <div class="servico">
-            <div class="numero">03</div>
-            <div class="nome-servico">
-              <h3>Janaina Brasil - Estética Integrativa</h3>
-              <span>Clinica de Estética</span>
-            </div>
-            <button>Ver mais →</button>
-          </div>
-
-          <div class="servico">
-            <div class="numero">04</div>
-            <div class="nome-servico">
-              <h3>CN Studio de Beleza</h3>
-              <span>Salão de beleza</span>
-            </div>
-            <button>Ver mais →</button>
-          </div>
-
-          <div class="servico">
-            <div class="numero">05</div>
-            <div class="nome-servico">
-              <h3>Ângela Vieira Designer de Unhas</h3>
-              <span>Unhas</span>
-            </div>
-            <button>Ver mais →</button>
-          </div>
-
-          <div class="servico">
-            <div class="numero">06</div>
-            <div class="nome-servico">
-              <h3>Barbearia Marcelino Oliveira</h3>
-              <span>Barbearia</span>
-            </div>
-            <button>Ver mais →</button>
-          </div>
-        </div>
-      </section>
-
-      <section class="como-funciona" id="sobre">
-        <div class="cf-titulo">
-          <h2><i>Como funciona.</i></h2>
-          <span
-            >Em três passos simples você encontra o lugar ideal para cuidar de
-            si.</span
-          >
-        </div>
-
-        <div class="cf-passos">
-          <div class="cf-card">
-            <div class="cf-numero">1</div>
-            <h3>Escolha a categoria</h3>
-            <p>
-              Cabelo, unhas, barbearia, maquiagem ou estética. Selecione o que
-              combina com o seu momento.
-            </p>
-          </div>
-
-          <div class="cf-card">
-            <div class="cf-numero">2</div>
-            <h3>Explore os lugares</h3>
-            <p>
-              Veja as opções da sua cidade e descubra os espaços mais procurados
-              pelos usuários.
-            </p>
-          </div>
-
-          <div class="cf-card">
-            <div class="cf-numero">3</div>
-            <h3>Entre em contato</h3>
-            <p>
-              Clique em "Ver mais", fale direto com o local e agende o seu
-              horário.
-            </p>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="rodape">
-      <div class="rodape-conteudo">
-        <section class="rodape-marca">
-          <img
-            src="../../../public/assets/images/global-img/logo.png"
-            alt="Logo Portal Mandacaru"
-            class="rodape-logo"
-          />
-          <p>Descubra os melhores serviços da Chapada em um só lugar.</p>
-        </section>
-
-        <nav class="rodape-navegacao" aria-label="Categorias">
-          <h3>Categorias</h3>
-
-          <ul>
-            <li><a href="../beleza/index.html">Beleza</a></li>
-            <li><a href="../bem-estar/Bem_estar.html">Bem-estar</a></li>
-            <li><a href="../saude/index.html">Saúde</a></li>
-            <li><a href="../gastronomia/index.html">Gastronomia</a></li>
-            <li><a href="../turismo/index.html">Turismo</a></li>
-            <li></li>
-          </ul>
-        </nav>
-
-        <nav class="rodape-navegacao" aria-label="Institucional">
-          <h3>Institucional</h3>
-
-          <ul>
-            <li><a href="#">Sobre nós</a></li>
-            <li><a href="#">Contato</a></li>
-            <li><a href="#">Seja um parceiro</a></li>
-          </ul>
-        </nav>
-
-        <section class="rodape-redes">
-          <h3>Redes sociais</h3>
-
-          <div class="redes-sociais">
-            <a
-              href="https://www.instagram.com/mandacaru_portal/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <img
-                src="../../../public/assets/images/global-img/instagram.png"
-                alt="Instagram"
-              />
-            </a>
-
-            <a
-              href="https://www.facebook.com/mandacaru_portal"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <img
-                src="../../../public/assets/images/global-img/facebook.png"
-                alt="Facebook"
-              />
-            </a>
-
-            <a
-              href="https://wa.me/5577999999999"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <img
-                src="../../../public/assets/images/global-img/whatsapp.png"
-                alt="WhatsApp"
-              />
-            </a>
-          </div>
-        </section>
+    <section class="principais-escolhas">
+      <div class="mais-vistos">
+        <h2><i>Principais escolhas.</i></h2>
+        <span>Lugares mais vistos pelos usuários.</span>
       </div>
 
-      <p class="direitos-autorais">
-        &copy; 2026 Portal Mandacarú. Todos os direitos reservados.
-      </p>
-    </footer>
-    <script src="src/script.js"></script>
-    <script src="../../../public/src/pesquisar.js" defer></script>
-  </body>
+      <div class="servicos">
+        <div class="servico">
+            <img class="numero" src="../../../public/assets/images/global-img/logo.png" alt="Josy Silva | Beauty Studio">          
+            <div class="nome-servico">
+            <h3>Josy Silva | Beauty Studio</h3>
+            <span>Salão de beleza</span>
+          </div>
+          <button>Ver mais →</button>
+        </div>
+
+        <div class="servico">
+          <img class="numero" src="../../../public/assets/images/beleza-img/studio7.png"
+            alt="Studio 7">
+          <div class="nome-servico">
+            <h3>Studio 7</h3>
+            <span>Barbearia</span>
+          </div>
+          <button>Ver mais →</button>
+        </div>
+
+        <div class="servico">
+          <img class="numero" src="../../../public/assets/images/beleza-img/Janaina.png" alt="Janaina Brasil - Estética Integrativa">
+          <div class="nome-servico">
+            <h3>Janaina Brasil - Estética Integrativa</h3>
+            <span>Clinica de Estética</span>
+          </div>
+          <button>Ver mais →</button>
+        </div>
+
+        <div class="servico">
+          <img class="numero" src="../../../public/assets/images/beleza-img/CN studio.png" alt="CN Studio de Beleza">
+          <div class="nome-servico">
+            <h3>CN Studio de Beleza</h3>
+            <span>Salão de beleza</span>
+          </div>
+          <button>Ver mais →</button>
+        </div>
+
+        <div class="servico">
+          <img class="numero" src="../../../public/assets/images/beleza-img/Angela Vieira.png" alt="Ângela Vieira Designer de Unhas">
+          <div class="nome-servico">
+            <h3>Ângela Vieira Designer de Unhas</h3>
+            <span>Unhas</span>
+          </div>
+          <button>Ver mais →</button>
+        </div>
+
+        <div class="servico">
+          <img class="numero" src="../../../public/assets/images/beleza-img/barbearia marcelino.png" alt="Barbearia Marcelino Oliveira">
+          <div class="nome-servico">
+            <h3>Barbearia Marcelino Oliveira</h3>
+            <span>Barbearia</span>
+          </div>
+          <button>Ver mais →</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="como-funciona" id="sobre">
+      <div class="cf-titulo">
+        <h2><i>Como funciona.</i></h2>
+        <span>Em três passos simples você encontra o lugar ideal para cuidar de
+          si.</span>
+      </div>
+
+      <div class="cf-passos">
+        <div class="cf-card">
+          <div class="cf-numero">1</div>
+          <h3>Escolha a categoria</h3>
+          <p>
+            Cabelo, unhas, barbearia, maquiagem ou estética. Selecione o que
+            combina com o seu momento.
+          </p>
+        </div>
+
+        <div class="cf-card">
+          <div class="cf-numero">2</div>
+          <h3>Explore os lugares</h3>
+          <p>
+            Veja as opções da sua cidade e descubra os espaços mais procurados
+            pelos usuários.
+          </p>
+        </div>
+
+        <div class="cf-card">
+          <div class="cf-numero">3</div>
+          <h3>Entre em contato</h3>
+          <p>
+            Clique em "Ver mais", fale direto com o local e agende o seu
+            horário.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="rodape-conteudo">
+      <section class="rodape-marca">
+        <img src="../../../public/assets/images/global-img/logo.png" alt="Logo Portal Mandacaru" class="rodape-logo" />
+        <p>Descubra os melhores serviços da Chapada em um só lugar.</p>
+      </section>
+
+      <nav class="rodape-navegacao" aria-label="Categorias">
+        <h3>Categorias</h3>
+
+        <ul>
+          <li><a href="../beleza/index.html">Beleza</a></li>
+          <li><a href="../bem-estar/Bem_estar.html">Bem-estar</a></li>
+          <li><a href="../saude/index.html">Saúde</a></li>
+          <li><a href="../gastronomia/index.html">Gastronomia</a></li>
+          <li><a href="../turismo/index.html">Turismo</a></li>
+          <li></li>
+        </ul>
+      </nav>
+
+      <nav class="rodape-navegacao" aria-label="Institucional">
+        <h3>Institucional</h3>
+
+        <ul>
+          <li><a href="#">Sobre nós</a></li>
+          <li><a href="#">Contato</a></li>
+          <li><a href="#">Seja um parceiro</a></li>
+        </ul>
+      </nav>
+
+      <section class="rodape-redes">
+        <h3>Redes sociais</h3>
+
+        <div class="redes-sociais">
+          <a href="https://www.instagram.com/mandacaru_portal/" target="_blank" rel="noopener noreferrer">
+            <img src="../../../public/assets/images/global-img/instagram.png" alt="Instagram" />
+          </a>
+
+          <a href="https://www.facebook.com/mandacaru_portal" target="_blank" rel="noopener noreferrer">
+            <img src="../../../public/assets/images/global-img/facebook.png" alt="Facebook" />
+          </a>
+
+          <a href="https://wa.me/5577999999999" target="_blank" rel="noopener noreferrer">
+            <img src="../../../public/assets/images/global-img/whatsapp.png" alt="WhatsApp" />
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <p class="direitos-autorais">
+      &copy; 2026 Portal Mandacarú. Todos os direitos reservados.
+    </p>
+  </footer>
+  <script src="src/script.js"></script>
+  <script src="../../../public/src/pesquisar.js" defer></script>
+</body>
+
 </html>
