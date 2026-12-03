@@ -376,7 +376,14 @@ body:has(.hamburguer:hover) .painel,
 ===========*/
 
 .lugares {
-    scroll-margin-top: 90px;
+    display: flex;
+    align-items: flex-start;
+    gap: 90px;
+    background-color: var(--creme-fundo-principal);
+    margin: 12px 0 30px;
+    padding: 20px;
+    border-radius: 0 0 12px 12px;
+    scroll-margin-top: 50px;
 }
 
 .lugares-grid {
@@ -420,20 +427,23 @@ body:has(.hamburguer:hover) .painel,
 
 .lugar-card h3 {
     width: 100%;
-    font-size: 1.3rem;
+    font-size: 1.1rem;
     align-self: flex-start;
     font-family: georgia, sans-serif;
     font-weight: 400;
     margin-bottom: 10px;
     margin-top: 5px;
+    white-space: nowrap;
 }
 
-.especialidade {
+.especialidades {
     display: inline-flex;
     align-items: center;
     gap: 6px;
     align-self: flex-start;
-    color: #283B2D;
+    background-color: rgb(99, 170, 217);
+    padding: 2px;
+    color: var(--cor-texto);
 
    
     border-radius: 6px;
@@ -479,6 +489,44 @@ body:has(.hamburguer:hover) .painel,
     background-color: var(--cor-primaria);
 }
 
+/* PAINEL DE CIDADES */
+
+.filtro-cidades {
+    display: none;
+    flex-direction: column;
+    gap: 12px;
+    width: 160px;
+    min-width: 240px;
+    padding: 30px;
+    background-color: var(--cor-superficie);
+    border: 1px solid var(--cor-borda);
+    border-radius: 10px;
+}
+
+.filtro-cidades.ativo {
+    display: flex;
+}
+
+.filtro-cidades h3 {
+    color: var(--cor-texto);
+    font-size: 1.1rem;
+}
+
+.cidade-btn {
+    padding: 10px;
+    background-color: var(--cor-destaque);
+    color: var(--cor-texto);
+    border: 1px solid var(--cor-borda);
+    border-radius: 6px;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.cidade-btn:hover {
+    background-color: var(--cor-primaria);
+    color: white;
+}
 /*principais escolhas */
 .principais-escolhas {
     background: var(--cor-fundo);
