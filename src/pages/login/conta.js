@@ -6,16 +6,6 @@ Entrar.addEventListener('click', function (event){
     event.preventDefault();
 
 
- console.log("Digitado no Email:", loginEmail.value);
-    console.log("Salvo no LocalStorage (Email):", localStorage.getItem("email"));
-    console.log("Digitado na Senha:", loginSenha.value);
-    console.log("Salvo no LocalStorage (Senha):", localStorage.getItem("senha"))
-
-
-
-
-
-
     if (loginEmail.value !== "" && loginSenha.value !== "" && loginEmail.value === localStorage.getItem("emailsalvo") 
         && loginSenha.value === localStorage.getItem("senhasalva")
     ){  loginEmail.style.border = "" 
