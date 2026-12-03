@@ -1,17 +1,42 @@
 <!doctype html>
 <html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <title>
+      Portal Mandacaru — Encontre os melhores profissionais de saúde
+    </title>
+  </head>
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
-  <title>
-    Portal Mandacaru — Encontre os melhores profissionais de saúde
-  </title>
-</head>
+  <body>
+    <header>
+      <div class="painel">
+        <a href="">Inicio</a>
+        <a href="../beleza/index.html">Beleza</a>
+        <a href="../saude/index.html">Saúde</a>
+        <a href="../bem-estar/Bem_estar.html">Bem estar</a>
+        <a href="../gastronomia/index.html">Gastronomia</a>
+        <a href="../turismo/index.html">Turismo</a>
+      </div>
+      <nav class="nav1">
+        <div class="lo-burguer">
+          <button class="hamburguer" type="button" aria-label="Abrir menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <img
+            src="../../../public/assets/images/global-img/logo.png"
+            alt="logo"
+            class="logo"
+          />
+        </div>
 
-<<<<<<< Updated upstream
         <div class="pesquisa">
           <input
             type="search"
@@ -36,674 +61,660 @@
             </p>
           </div>
         </section>
-=======
-<body>
-  <header>
-    <div class="painel">
-      <a href="">Inicio</a>
-      <a href="../beleza/index.html">Beleza</a>
-      <a href="../saude/index.html">Saúde</a>
-      <a href="../bem-estar/Bem_estar.html">Bem estar</a>
-      <a href="../gastronomia/index.html">Gastronomia</a>
-      <a href="../turismo/index.html">Turismo</a>
-    </div>
-    <nav class="nav1">
-      <div class="lo-burguer">
-        <button class="hamburguer" type="button" aria-label="Abrir menu">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-        <img src="../../../public/assets/images/global-img/logo.png" alt="logo" class="logo" />
->>>>>>> Stashed changes
       </div>
 
-      <div class="pesquisa">
-        <input type="search" placeholder="Pesquisar" autocomplete="off" id="pesquisa" />
-        <button type="button" onclick="pesquisar()">&#8981;</button>
-      </div>
+      <!-- sessão de especialidades com filtro parte clicavel -->
+      <section id="especialidades">
 
-      <a href="" class="btnEntrar">Entrar</a>
-    </nav>
-  </header>
-  <main>
-    <div class="corpo">
-      <section class="hero">
-        <div class="apresentacao">
-          <h1>Sua consulta marcada em menos de 1 minuto.</h1>
-          <p>
-            Horário marcado, sem fila e sem complicação. Escolha a
-            especialidade, o profissional e pronto.
-          </p>
-        </div>
-      </section>
-    </div>
+        <div class="filtro-cabecalho">
+    <h2><i>Explore por categoria.</i></h2>
+    <a href="#sobre" class="link-duvidas">
+      Dúvidas sobre como funciona? <i class="fa-solid fa-arrow-down"></i>
+    </a>
+  </div>
 
-    <!-- sessão de especialidades com filtro parte clicavel -->
-    <section id="especialidades">
-
-      <div class="filtro-cabecalho">
-        <h2><i>Explore por categoria.</i></h2>
-        <a href="#sobre" class="link-duvidas">
-          Dúvidas sobre como funciona? <i class="fa-solid fa-arrow-down"></i>
-        </a>
-      </div>
-
-      <div class="categorias-grid">
-        <form action="#lugares" style="display: contents;">
+        <div class="categorias-grid">
+          <form action="#lugares" style="display: contents;">
           <button onclick="filtrar('clinicaGeral')" class="categoria">
             <i class="fa-solid fa-stethoscope"></i>
             <span>Clinica Geral</span>
           </button>
-        </form>
+          </form>
 
-        <form action="#lugares" style="display: contents;">
+          <form action="#lugares" style="display: contents;">
           <button onclick="filtrar('pediatria')" class="categoria">
             <i class="fa-solid fa-baby"></i>
             <span>Pediatria</span>
           </button>
-        </form>
+          </form>
 
-        <form action="#lugares" style="display: contents;">
+          <form action="#lugares" style="display: contents;">
           <button onclick="filtrar('fisioterapia')" class="categoria">
             <i class="fa-solid fa-person-walking"></i>
             <span>Fisioteapia</span>
           </button>
-        </form>
+          </form>
 
-        <form action="#lugares" style="display: contents;">
+          <form action="#lugares" style="display: contents;">
           <button onclick="filtrar('ginecologia')" class="categoria">
             <i class="fa-solid fa-person-pregnant"></i>
             <span>Ginecologia</span>
           </button>
-        </form>
+          </form>
 
-        <form action="#lugares" style="display: contents;">
+          <form action="#lugares" style="display: contents;">
           <button onclick="filtrar('Dermatologia')" class="categoria">
             <i class="fa-solid fa-hand-sparkles"></i>
             <span>Dermatologia</span>
           </button>
-        </form>
+          </form>
 
-        <form action="#lugares" style="display: contents;">
+          <form action="#lugares" style="display: contents;">
           <button onclick="filtrar('todos')" class="categoria">
             <i class="fa-solid fa-list"></i>
             <span>Ver todos</span>
           </button>
-        </form>
-      </div>
-    </section>
-    <!-- quando clicar em uma opçao de especialidades, essa sessão tem efeito, oq tiver dentro de filtrar aparece oq ta dentro data-tipo -->
-    <section class="lugares" id="lugares">
-      <div class="filtro-cidades" id="filtro-cidades">
-        <h3>Escolha uma cidade</h3>
-
-        <button type="button" class="cidade-btn" onclick="filtrarCidade('todas')">
-          Todas as cidades
-        </button>
-
-        <button type="button" class="cidade-btn" onclick="filtrarCidade('Seabra')">
-          Seabra
-        </button>
-
-        <button type="button" class="cidade-btn" onclick="filtrarCidade('Iraquara')">
-          Iraquara
-        </button>
-
-        <button type="button" class="cidade-btn" onclick="filtrarCidade('Mucugê')">
-          Mucugê
-        </button>
-
-        <button type="button" class="cidade-btn" onclick="filtrarCidade('Itaberaba')">
-          Itaberaba
-        </button>
-
-        <button type="button" class="cidade-btn" onclick="filtrarCidade('Ruy Barbosa')">
-          Ruy Barbosa
-        </button>
-
-        <button type="button" class="cidade-btn" onclick="filtrarCidade('Catité')">
-          Catité
-        </button>
-      </div>
-      <div class="lugares-grid">
-        <!-- Clinicas Gerais -->
-        <a href="#" class="lugar-card" data-tipo="clinicaGeral">
-          <img src="../../../public/assets/ImgConteudo/Saude img/ClinicaGeral/ClinicaContiComigow.png"
-            alt="Clinica Conti Comigo" />
-          <h3>Clínica Conti Comigo</h3>
-          <span class="especialidades">
-            <i class="fa-solid fa-stethoscope"></i>
-            Clínica Geral
-          </span>
-
-          <p class="localizacao">
-            <i class="fa-solid fa-location-dot"></i>
-            Mucugê
-          </p>
-          <span class="agendar">
-            Agendar
-            <i class="fa-solid fa-arrow-right"></i>
-          </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="clinicaGeral">
-          <img src="../../../public/assets/ImgConteudo/Saude img/ClinicaGeral/img_9914-YD0vxwb34LC408O8.png"
-            alt="Clinica Bastos" />
-          <h3>Clínica Bastos</h3>
-        
-          <span class="especialidades">
-            <i class="fa-solid fa-stethoscope"></i>
-            Clínica Geral
-          </span>
-
-          <p class="localizacao">
-            <i class="fa-solid fa-location-dot"></i>
-            Seabra
-          </p>
-          <span class="agendar">
-            Agendar
-            <i class="fa-solid fa-arrow-right"></i>
-          </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="clinicaGeral">
-          <img src="../../../public/assets/ImgConteudo/Saude img/ClinicaGeral/MedClinIraquara.png"
-            alt="Restaurante com mesas preparadas para jantar" />
-          <h3>MedClin</h3>
-          <span class="especialidades">
-            <i class="fa-solid fa-stethoscope"></i>
-            Clínica Geral
-          </span>
-
-          <p class="localizacao">
-            <i class="fa-solid fa-location-dot"></i>
-            Iraquara
-          </p>
-          <span class="agendar">
-            Agendar
-            <i class="fa-solid fa-arrow-right"></i>
-          </span>
-        </a>
-        <a href="#" class="lugar-card" data-tipo="clinicaGeral">
-          <img src="../../../public/assets/ImgConteudo/Saude img/ClinicaGeral/hospitalItaberaba.jpg"
-            alt="Hospital Itaberaba" />
-          <h3>Hospital Chapada</h3>
-
-          <span class="especialidades">
-            <i class="fa-solid fa-stethoscope"></i>
-            Clínica Geral
-          </span>
-
-          <p class="localizacao">
-            <i class="fa-solid fa-location-dot"></i>
-            Itaberaba
-          </p>
-          <span class="agendar">
-            Agendar
-            <i class="fa-solid fa-arrow-right"></i>
-          </span>
-        </a>
-
-        <!-- Lugares de pediatria -->
-        <a href="#" class="lugar-card" id="orgpediatria" data-tipo="pediatria">
-          <img src="../../../public/assets/ImgConteudo/Saude img/Pediatria/MeuMundinho.png" id="orgpediatria"
-            alt="Pediatria" />
-          <h3>Clínica Meu Mundinho</h3>
-
-          <span class="especialidades">
-            <i class="fa-solid fa-baby"></i>
-            Pediatria
-          </span>
-          <p class="localizacao">
-            <i class="fa-solid fa-location-dot"></i>
-            Seabra
-          </p>
-          <span class="agendar">
-            Agendar
-            <i class="fa-solid fa-arrow-right"></i>
-          </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="pediatria">
-          <img src="../../../public/assets/ImgConteudo/Saude img/Pediatria/AmoSaudeConsutorioPediatrico.png"
-            alt="Pediatria" />
-          <h3>Amo Saúde Consutório</h3>
-
-          <span class="especialidades">
-            <i class="fa-solid fa-baby"></i>
-            Pediatria
-          </span>
-          <p class="localizacao">
-            <i class="fa-solid fa-location-dot"></i>
-            Seabra
-          </p>
-          <span class="agendar">
-            Agendar
-            <i class="fa-solid fa-arrow-right"></i>
-          </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="pediatria">
-          <img src="../../../public/assets/ImgConteudo/Saude img/Pediatria/ClinicaCuidarESorrir.png" id="pediatria"
-            alt="Pediatria" />
-          <h3>Clínica Cuidar & Sorrir</h3>
-
-          <span class="especialidades">
-            <i class="fa-solid fa-baby"></i>
-            Pediatria
-          </span>
-          <p class="localizacao">
-            <i class="fa-solid fa-location-dot"></i>
-            Iraquara
-          </p>
-          <span class="agendar">
-            Agendar
-            <i class="fa-solid fa-arrow-right"></i>
-          </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="pediatria">
-          <img src="../../../public/assets/ImgConteudo/Saude img/Pediatria/Imersy.png" id="orgpediatria"
-            alt="Pediatria" />
-          <h3>Clínica Imensy</h3>
-
-          <span class="especialidades">
-            <i class="fa-solid fa-baby"></i>
-            Pediatria
-          </span>
-          <p class="localizacao">
-            <i class="fa-solid fa-location-dot"></i>
-            Mucugê
-          </p>
-          <span class="agendar">
-            Agendar
-            <i class="fa-solid fa-arrow-right"></i>
-          </span>
-        </a>
-
-        <!-- lugares de fisioterapia -->
-        <a href="#" class="lugar-card" data-tipo="fisioterapia">
-          <img src="../../../public/assets/ImgConteudo/Saude img/Fisioterapia/CERII.png" alt="CER II" />
-          <h3>CER II</h3>
-
-          <span class="especialidades">
-            <i class="fa-solid fa-person-walking"></i>
-            Fisioterapia
-          </span>
-          <p class="localizacao">
-            <i class="fa-solid fa-location-dot"></i>
-            Iraquara
-          </p>
-          <span class="agendar">
-            Agendar
-            <i class="fa-solid fa-arrow-right"></i>
-          </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="fisioterapia">
-          <img src="../../../public/assets/ImgConteudo/Saude img/Fisioterapia/FisioCOCSeabra.png"
-            alt="Café servido em uma cafeteria aconchegante" />
-          <h3>Fisio COC</h3>
-
-          <span class="especialidades">
-            <i class="fa-solid fa-person-walking"></i>
-            Fisioterapia
-          </span>
-          <p class="localizacao">
-            <i class="fa-solid fa-location-dot"></i>
-            Seabra
-          </p>
-          <span class="agendar">
-            Agendar
-            <i class="fa-solid fa-arrow-right"></i>
-          </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="fisioterapia">
-          <img src="../../../public/assets/ImgConteudo/Saude img/Fisioterapia/FisioVidaItaberaba.png"
-            alt="Café servido em uma cafeteria aconchegante" />
-          <h3>Fisio Vida</h3>
-
-          <span class="especialidades">
-            <i class="fa-solid fa-person-walking"></i>
-            Fisioterapia
-          </span>
-          <p class="localizacao">
-            <i class="fa-solid fa-location-dot"></i>
-            Itaberaba
-          </p>
-          <span class="agendar">
-            Agendar
-            <i class="fa-solid fa-arrow-right"></i>
-          </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="fisioterapia">
-          <img src="../../../public/assets/ImgConteudo/Saude img/Fisioterapia/IntitutoReabilitarMucuge.png" alt="" />
-          <h3>Instituto Reabilitar</h3>
-
-          <span class="especialidades">
-            <i class="fa-solid fa-person-walking"></i>
-            Fisioterapia
-          </span>
-          <p class="localizacao">
-            <i class="fa-solid fa-location-dot"></i>
-            Mucuge
-          </p>
-          <span class="agendar">
-            Agendar
-            <i class="fa-solid fa-arrow-right"></i>
-          </span>
-        </a>
-
-        <!-- lugares de ginecologia -->
-        <a href="#" class="lugar-card" data-tipo="ginecologia">
-          <img src="../../../public/assets/ImgConteudo/Saude img/Ginecolonogista/HMED-day-Hospital-Seabra.png"
-            alt="HMED-day-Hospital" />
-          <h3>HMED Day Hospital</h3>
-
-          <span class="especialidades">
-            <i class="fa-solid fa-person-pregnant"></i>
-            Ginecologia
-          </span>
-          <p class="localizacao">
-            <i class="fa-solid fa-location-dot"></i>
-            Seabra
-          </p>
-          <span class="agendar">
-            Agendar
-            <i class="fa-solid fa-arrow-right"></i>
-          </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="ginecologia">
-          <img src="../../../public/assets/ImgConteudo/Saude img/Ginecolonogista/ClinicaMaeSeabra.png"
-            alt="Café servido em uma cafeteria aconchegante" />
-          <h3> Clínica Mãe</h3>
-
-          <span class="especialidades">
-            <i class="fa-solid fa-person-pregnant"></i>
-            Ginecologia
-          </span>
-          <p class="localizacao">
-            <i class="fa-solid fa-location-dot"></i>
-            Seabra
-          </p>
-          <span class="agendar">
-            Agendar
-            <i class="fa-solid fa-arrow-right"></i>
-          </span>
-        </a>
-        <a href="#" class="lugar-card" data-tipo="ginecologia">
-          <img src="../../../public/assets/ImgConteudo/Saude img/Ginecolonogista/HospitalAmericoChagasIraquara.png"
-            alt="Café servido em uma cafeteria aconchegante" />
-          <h3>Hospital Américo Chagas</h3>
-
-          <span class="especialidades">
-            <i class="fa-solid fa-person-pregnant"></i>
-            Ginecologia
-          </span>
-          <p class="localizacao">
-            <i class="fa-solid fa-location-dot"></i>
-            Iraquara
-          </p>
-          <span class="agendar">
-            Agendar
-            <i class="fa-solid fa-arrow-right"></i>
-          </span>
-        </a>
-        <a href="#" class="lugar-card" data-tipo="ginecologia">
-          <img src="../../../public/assets/ImgConteudo/Saude img/Ginecolonogista/itaberabaAmoSaude.jpg"
-            alt="Amo aude" />
-          <h3>Amo Saúde</h3>
-
-          <span class="especialidades">
-            <i class="fa-solid fa-person-pregnant"></i>
-            Ginecologia
-          </span>
-          <p class="localizacao">
-            <i class="fa-solid fa-location-dot"></i>
-            Itaberaba
-          </p>
-          <span class="agendar">
-            Agendar
-            <i class="fa-solid fa-arrow-right"></i>
-          </span>
-        </a>
-
-        <!-- lugares de Dermatologia -->
-        <a href="#" class="lugar-card" data-tipo="Dermatologia">
-          <img src="../../../public/assets/ImgConteudo/Saude img/Dermatologita/Provida-Catite.png" alt="Provida" />
-          <h3>Policlínica Provida</h3>
-          <span class="especialidades">
-            <i class="fa-solid fa-person-pregnant"></i>
-            Dermatologia
-          </span>
-          <p class="localizacao">
-            <i class="fa-solid fa-location-dot"></i>
-            Catité
-          </p>
-          <span class="agendar">
-            Agendar
-            <i class="fa-solid fa-arrow-right"></i>
-          </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="Dermatologia">
-          <img src="../../../public/assets/ImgConteudo/Saude img/Dermatologita/Clinica-Bela-Vista-Ruy-Barbosa.png"
-            alt="Bela Vista" />
-          <h3>Clínica Bela Vista</h3>
-          <span class="especialidades">
-            <i class="fa-solid fa-person-pregnant"></i>
-            Dermatologia
-          </span>
-          <p class="localizacao">
-            <i class="fa-solid fa-location-dot"></i>
-            Ruy Barbosa
-          </p>
-          <span class="agendar">
-            Agendar
-            <i class="fa-solid fa-arrow-right"></i>
-          </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="Dermatologia">
-          <img src="../../../public/assets/ImgConteudo/Saude img/Dermatologita/c-med-itaberaba.png" alt="c-med" />
-          <h3>Clínica C+Med</h3>
-          <span class="especialidades">
-            <i class="fa-solid fa-person-pregnant"></i>
-            Dermatologia
-          </span>
-          <p class="localizacao">
-            <i class="fa-solid fa-location-dot"></i>
-            Itaberaba
-          </p>
-          <span class="agendar">
-            Agendar
-            <i class="fa-solid fa-arrow-right"></i>
-          </span>
-        </a>
-
-        <a href="#" class="lugar-card" data-tipo="Dermatologia">
-          <img src="../../../public/assets/ImgConteudo/Saude img/Dermatologita/Dantasmed-iraquara.png"
-            alt="Dantasmed" />
-          <h3>Dantas Med</h3>
-          <span class="especialidades">
-            <i class="fa-solid fa-person-pregnant"></i>
-            Dermatologia
-          </span>
-          <p class="localizacao">
-            <i class="fa-solid fa-location-dot"></i>
-            Iraquara
-          </p>
-          <span class="agendar">
-            Agendar
-            <i class="fa-solid fa-arrow-right"></i>
-          </span>
-        </a>
-      </div>
-    </section>
-    <section class="principais-escolhas">
-      <div class="mais-vistos">
-        <h2>
-          <i>Principais escolhas.</i>
-        </h2>
-
-        <span> Clínicas mais vistas pelos usuários. </span>
-      </div>
-
-      <div class="servicos">
-        <div class="servico">
-          <div class="numero">01</div>
-          <div class="nome-servico">
-            <h3>Clínica Santa Bárbara</h3>
-            <span>Clinica Geral</span>
-          </div>
-          <button>Ver mais →</button>
+          </form>
         </div>
+      </section>
+      <!-- quando clicar em uma opçao de especialidades, essa sessão tem efeito, oq tiver dentro de filtrar aparece oq ta dentro data-tipo -->
+      <section class="lugares" id="lugares">
+        <div class="lugares-grid">
+          <!-- Clinicas Gerais -->
+          <a href="#" class="lugar-card" data-tipo="clinicaGeral">
+            <img
+              src="../../../public/assets/ImgConteudo/Saude img/ClinicaGeral/ClinicaContiComigow.png"
+              alt="Clinica Conti Comigo"
+            />
+            <h3>Clínica Conti Comigo</h3>
+            <span class="especialidade">
+              <i class="fa-solid fa-stethoscope"></i>
+              Clínica Geral
+            </span>
 
-        <div class="servico">
-          <div class="numero">02</div>
-          <div class="nome-servico">
+            <p class="localizacao">
+              <i class="fa-solid fa-location-dot"></i>
+              Mucugê
+            </p>
+            <span class="agendar">
+              Agendar
+              <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </a>
+
+          <a href="#" class="lugar-card" data-tipo="clinicaGeral">
+            <img
+              src="../../../public/assets/ImgConteudo/Saude img/ClinicaGeral/img_9914-YD0vxwb34LC408O8.png"
+              alt="Clinica Bastos"
+            />
+            <h3>Clínica Bastos</h3>
+            <span class="especialidade">
+              <i class="fa-solid fa-stethoscope"></i>
+              Clínica Geral
+            </span>
+
+            <p class="localizacao">
+              <i class="fa-solid fa-location-dot"></i>
+              Seabra
+            </p>
+            <span class="agendar">
+              Agendar
+              <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </a>
+
+          <a href="#" class="lugar-card" data-tipo="clinicaGeral">
+            <img
+              src="../../../public/assets/ImgConteudo/Saude img/ClinicaGeral/MedClinIraquara.png"
+              alt="Restaurante com mesas preparadas para jantar"
+            />
+            <h3>MedClin</h3>
+            <span class="especialidade">
+              <i class="fa-solid fa-stethoscope"></i>
+              Clínica Geral
+            </span>
+
+            <p class="localizacao">
+              <i class="fa-solid fa-location-dot"></i>
+               Iraquara
+            </p>
+            <span class="agendar">
+              Agendar
+              <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </a>
+          <a href="#" class="lugar-card" data-tipo="clinicaGeral">
+            <img
+              src="../../../public/assets/ImgConteudo/Saude img/ClinicaGeral/hospitalItaberaba.jpg"
+              alt="Hospital Itaberaba"
+            />
+            <h3>Hospital Chapada</h3>
+
+            <span class="especialidade">
+              <i class="fa-solid fa-stethoscope"></i>
+              Clínica Geral
+            </span>
+
+            <p class="localizacao">
+              <i class="fa-solid fa-location-dot"></i>
+              Itaberaba
+            </p>
+            <span class="agendar">
+              Agendar
+              <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </a>
+
+          <!-- Lugares de pediatria -->
+          <a href="#" class="lugar-card" id="orgpediatria" data-tipo="pediatria">
+            <img src="../../../public/assets/ImgConteudo/Saude img/Pediatria/MeuMundinho.png" id="orgpediatria" alt="Pediatria" />
             <h3>Clínica Meu Mundinho</h3>
-            <span>Pediatria</span>
+
+            <span class="especialidades">
+              <i class="fa-solid fa-baby"></i>
+              Pediatria
+            </span>
+            <p class="localizacao">
+              <i class="fa-solid fa-location-dot"></i>
+              Seabra
+            </p>
+            <span class="agendar">
+              Agendar
+              <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </a>
+
+          <a href="#" class="lugar-card" data-tipo="pediatria">
+            <img src="../../../public/assets/ImgConteudo/Saude img/Pediatria/AmoSaudeConsutorioPediatrico.png" alt="Pediatria" />
+            <h3>Amo Saúde Consutório</h3>
+
+            <span class="especialidades">
+              <i class="fa-solid fa-baby"></i>
+              Pediatria
+            </span>
+            <p class="localizacao">
+              <i class="fa-solid fa-location-dot"></i>
+              Seabra
+            </p>
+            <span class="agendar">
+              Agendar
+              <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </a>
+
+          <a href="#" class="lugar-card" data-tipo="pediatria">
+            <img src="../../../public/assets/ImgConteudo/Saude img/Pediatria/ClinicaCuidarESorrir.png" id="pediatria" alt="Pediatria" />
+            <h3>Clínica Cuidar & Sorrir</h3>
+
+            <span class="especialidades">
+              <i class="fa-solid fa-baby"></i>
+              Pediatria
+            </span>
+            <p class="localizacao">
+              <i class="fa-solid fa-location-dot"></i>
+              Iraquara
+            </p>
+            <span class="agendar">
+              Agendar
+              <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </a>
+
+          <a href="#" class="lugar-card" data-tipo="pediatria">
+            <img src="../../../public/assets/ImgConteudo/Saude img/Pediatria/Imersy.png" id="orgpediatria" alt="Pediatria" />
+            <h3>Clínica Imensy</h3>
+
+            <span class="especialidades">
+              <i class="fa-solid fa-baby"></i>
+              Pediatria
+            </span>
+            <p class="localizacao">
+              <i class="fa-solid fa-location-dot"></i>
+              Mucugê
+            </p>
+            <span class="agendar">
+              Agendar
+              <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </a>
+
+          <!-- lugares de fisioterapia -->
+          <a href="#" class="lugar-card" data-tipo="fisioterapia">
+            <img
+              src="../../../public/assets/ImgConteudo/Saude img/Fisioterapia/CERII.png"
+              alt="CER II"
+            />
+            <h3>CER II</h3>
+
+            <span class="especialidades">
+              <i class="fa-solid fa-person-walking"></i>
+              Fisioterapia
+            </span>
+            <p class="localizacao">
+              <i class="fa-solid fa-location-dot"></i>
+              Iraquara
+            </p>
+            <span class="agendar">
+              Agendar
+              <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </a>
+
+          <a href="#" class="lugar-card" data-tipo="fisioterapia">
+            <img
+              src="../../../public/assets/ImgConteudo/Saude img/Fisioterapia/FisioCOCSeabra.png"
+              alt="Café servido em uma cafeteria aconchegante"
+            />
+            <h3>Fisio COC</h3>
+
+            <span class="especialidades">
+              <i class="fa-solid fa-person-walking"></i>
+              Fisioterapia
+            </span>
+            <p class="localizacao">
+              <i class="fa-solid fa-location-dot"></i>
+              Seabra
+            </p>
+            <span class="agendar">
+              Agendar
+              <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </a>
+
+          <a href="#" class="lugar-card" data-tipo="fisioterapia">
+            <img
+              src="../../../public/assets/ImgConteudo/Saude img/Fisioterapia/FisioVidaItaberaba.png"
+              alt="Café servido em uma cafeteria aconchegante"
+            />
+            <h3>Fisio Vida</h3>
+
+            <span class="especialidades">
+              <i class="fa-solid fa-person-walking"></i>
+              Fisioterapia
+            </span>
+            <p class="localizacao">
+              <i class="fa-solid fa-location-dot"></i>
+              Itaberaba
+            </p>
+            <span class="agendar">
+              Agendar
+              <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </a>
+
+          <a href="#" class="lugar-card" data-tipo="fisioterapia">
+            <img
+              src="../../../public/assets/ImgConteudo/Saude img/Fisioterapia/IntitutoReabilitarMucuge.png"
+              alt=""
+            />
+            <h3>Instituto Reabilitar</h3>
+
+            <span class="especialidades">
+              <i class="fa-solid fa-person-walking"></i>
+              Fisioterapia
+            </span>
+            <p class="localizacao">
+              <i class="fa-solid fa-location-dot"></i>
+              Mucuge
+            </p>
+            <span class="agendar">
+              Agendar
+              <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </a>
+
+          <!-- lugares de ginecologia -->
+          <a href="#" class="lugar-card" data-tipo="ginecologia">
+            <img
+              src="../../../public/assets/ImgConteudo/Saude img/Ginecolonogista/HMED-day-Hospital-Seabra.png"
+              alt="HMED-day-Hospital"
+            />
+            <h3>HMED Day Hospital</h3>
+
+            <span class="especialidades">
+              <i class="fa-solid fa-person-pregnant"></i>
+              Ginecologia
+            </span>
+            <p class="localizacao">
+              <i class="fa-solid fa-location-dot"></i>
+              Seabra
+            </p>
+            <span class="agendar">
+              Agendar
+              <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </a>
+
+          <a href="#" class="lugar-card" data-tipo="ginecologia">
+            <img
+              src="../../../public/assets/ImgConteudo/Saude img/Ginecolonogista/ClinicaMaeSeabra.png"
+              alt="Café servido em uma cafeteria aconchegante"
+            />
+            <h3> Clínica Mãe</h3>
+
+            <span class="especialidades">
+              <i class="fa-solid fa-person-pregnant"></i>
+              Ginecologia
+            </span>
+            <p class="localizacao">
+              <i class="fa-solid fa-location-dot"></i>
+              Seabra
+            </p>
+            <span class="agendar">
+              Agendar
+              <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </a>
+          <a href="#" class="lugar-card" data-tipo="ginecologia">
+            <img
+              src="../../../public/assets/ImgConteudo/Saude img/Ginecolonogista/HospitalAmericoChagasIraquara.png"
+              alt="Café servido em uma cafeteria aconchegante"
+            />
+            <h3>Hospital Américo Chagas</h3>
+
+            <span class="especialidades">
+              <i class="fa-solid fa-person-pregnant"></i>
+              Ginecologia
+            </span>
+            <p class="localizacao">
+              <i class="fa-solid fa-location-dot"></i>
+              Iraquara
+            </p>
+            <span class="agendar">
+              Agendar
+              <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </a>
+          <a href="#" class="lugar-card" data-tipo="ginecologia">
+            <img
+              src="../../../public/assets/ImgConteudo/Saude img/Ginecolonogista/itaberabaAmoSaude.jpg"
+              alt="Amo aude"
+            />
+            <h3>Amo Saúde</h3>
+
+            <span class="especialidades">
+              <i class="fa-solid fa-person-pregnant"></i>
+              Ginecologia
+            </span>
+            <p class="localizacao">
+              <i class="fa-solid fa-location-dot"></i>
+              Itaberaba
+            </p>
+            <span class="agendar">
+              Agendar
+              <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </a>
+
+          <!-- lugares de Dermatologia -->
+          <a href="#" class="lugar-card" data-tipo="Dermatologia">
+            <img
+              src="../../../public/assets/ImgConteudo/Saude img/Dermatologita/Provida-Catite.png"
+              alt="Provida"
+            />
+            <h3>Policlínica Provida</h3>
+            <span class="especialidades">
+              <i class="fa-solid fa-person-pregnant"></i>
+              Dermatologia
+            </span>
+            <p class="localizacao">
+              <i class="fa-solid fa-location-dot"></i>
+              Catité
+            </p>
+            <span class="agendar">
+              Agendar
+              <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </a>
+
+          <a href="#" class="lugar-card" data-tipo="Dermatologia">
+            <img
+              src="../../../public/assets/ImgConteudo/Saude img/Dermatologita/Clinica-Bela-Vista-Ruy-Barbosa.png"
+              alt="Bela Vista"
+            />
+            <h3>Clínica Bela Vista</h3>
+            <span class="especialidades">
+              <i class="fa-solid fa-person-pregnant"></i>
+              Dermatologia
+            </span>
+            <p class="localizacao">
+              <i class="fa-solid fa-location-dot"></i>
+              Ruy Barbosa
+            </p>
+            <span class="agendar">
+              Agendar
+              <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </a>
+
+          <a href="#" class="lugar-card" data-tipo="Dermatologia">
+            <img
+              src="../../../public/assets/ImgConteudo/Saude img/Dermatologita/c-med-itaberaba.png"
+              alt="c-med"
+            />
+            <h3>Clínica C+Med</h3>
+            <span class="especialidades">
+              <i class="fa-solid fa-person-pregnant"></i>
+              Dermatologia
+            </span>
+            <p class="localizacao">
+              <i class="fa-solid fa-location-dot"></i>
+              Itaberaba
+            </p>
+            <span class="agendar">
+              Agendar
+              <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </a>
+
+          <a href="#" class="lugar-card" data-tipo="Dermatologia">
+            <img
+              src="../../../public/assets/ImgConteudo/Saude img/Dermatologita/Dantasmed-iraquara.png"
+              alt="Dantasmed"
+            />
+            <h3>Dantas Med</h3>
+            <span class="especialidades">
+              <i class="fa-solid fa-person-pregnant"></i>
+              Dermatologia
+            </span>
+            <p class="localizacao">
+              <i class="fa-solid fa-location-dot"></i>
+              Iraquara
+            </p>
+            <span class="agendar">
+              Agendar
+              <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </a>
+        </div>
+      </section>
+      <section class="principais-escolhas">
+        <div class="mais-vistos">
+          <h2>
+            <i>Principais escolhas.</i>
+          </h2>
+
+          <span> Clínicas mais vistas pelos usuários. </span>
+        </div>
+
+        <div class="servicos">
+          <div class="servico">
+            <div class="numero">01</div>
+            <div class="nome-servico">
+              <h3>Clínica Santa Bárbara</h3>
+              <span>Clinica Geral</span>
+            </div>
+            <button>Ver mais →</button>
           </div>
-          <button>Ver mais →</button>
-        </div>
 
-        <div class="servico">
-          <div class="numero">03</div>
-
-          <div class="nome-servico">
-            <h3>VitalClin</h3>
-            <span>psicologia</span>
+          <div class="servico">
+            <div class="numero">02</div>
+            <div class="nome-servico">
+              <h3>Clínica Meu Mundinho</h3>
+              <span>Pediatria</span>
+            </div>
+            <button>Ver mais →</button>
           </div>
-          <button>Ver mais →</button>
-        </div>
 
-        <div class="servico">
-          <div class="numero">04</div>
+          <div class="servico">
+            <div class="numero">03</div>
 
-          <div class="nome-servico">
-            <h3>Clínica de Fisioterapia da Chapada</h3>
-            <span>Fisioteapia</span>
+            <div class="nome-servico">
+              <h3>VitalClin</h3>
+              <span>psicologia</span>
+            </div>
+            <button>Ver mais →</button>
           </div>
-          <button>Ver mais →</button>
-        </div>
 
-        <div class="servico">
-          <div class="numero">05</div>
+          <div class="servico">
+            <div class="numero">04</div>
 
-          <div class="nome-servico">
-            <h3>Clínica Mais Saúde</h3>
-            <span>Ginecologia</span>
+            <div class="nome-servico">
+              <h3>Clínica de Fisioterapia da Chapada</h3>
+              <span>Fisioteapia</span>
+            </div>
+            <button>Ver mais →</button>
           </div>
-          <button>Ver mais →</button>
-        </div>
 
-        <div class="servico">
-          <div class="numero">06</div>
+          <div class="servico">
+            <div class="numero">05</div>
 
-          <div class="nome-servico">
-            <h3>Consultório Dr. Fabiano Félix Terra</h3>
-            <span>Dermatologia</span>
+            <div class="nome-servico">
+              <h3>Clínica Mais Saúde</h3>
+              <span>Ginecologia</span>
+            </div>
+            <button>Ver mais →</button>
           </div>
-          <button>Ver mais →</button>
-        </div>
-      </div>
-    </section>
 
-    <section class="como-funciona" id="sobre">
-      <div class="cf-titulo">
-        <h2><i>Como funciona.</i></h2>
-        <span>Em três passos simples você encontra o lugar ideal para cuidar de
-          si.</span>
-      </div>
+          <div class="servico">
+            <div class="numero">06</div>
 
-      <div class="cf-passos">
-        <div class="cf-card">
-          <div class="cf-numero">1</div>
-          <h3>Escolha a categoria</h3>
-          <p>
-            Clínicas Gerais, Pediatria, entre outros. Selecione a clínica desejada e agende.
-          </p>
+            <div class="nome-servico">
+              <h3>Consultório Dr. Fabiano Félix Terra</h3>
+              <span>Dermatologia</span>
+            </div>
+            <button>Ver mais →</button>
+          </div>
         </div>
-
-        <div class="cf-card">
-          <div class="cf-numero">2</div>
-          <h3>Explore os lugares</h3>
-          <p>
-            Veja as opções da sua região e descubra as clínicas mais procuradas
-            pelos usuários.
-          </p>
-        </div>
-
-        <div class="cf-card">
-          <div class="cf-numero">3</div>
-          <h3>Entre em contato</h3>
-          <p>
-            Clique em "Ver mais", fale direto com o local e comece a cuidar do
-            seu bem-estar.
-          </p>
-        </div>
-      </div>
-    </section>
-  </main>
-  <footer class="rodape">
-    <div class="rodape-conteudo">
-      <section class="rodape-marca">
-        <img src="../../../public/assets/images/global-img/logo.png" alt="Logo Portal Mandacaru" class="rodape-logo" />
-        <p>Descubra os melhores serviços da Chapada em um só lugar.</p>
       </section>
 
-      <nav class="rodape-navegacao" aria-label="Categorias">
-        <h3>Categorias</h3>
+      <section class="como-funciona" id="sobre">
+        <div class="cf-titulo">
+          <h2><i>Como funciona.</i></h2>
+          <span
+            >Em três passos simples você encontra o lugar ideal para cuidar de
+            si.</span
+          >
+        </div>
 
-        <ul>
-          <li><a href="../beleza/index.html">Beleza</a></li>
-          <li><a href="../bem-estar/Bem_estar.html">Bem-estar</a></li>
-          <li><a href="../saude/index.html">Saúde</a></li>
-          <li><a href="../gastronomia/index.html">Gastronomia</a></li>
-          <li><a href="../turismo/index.html">Turismo</a></li>
-        </ul>
-      </nav>
+        <div class="cf-passos">
+          <div class="cf-card">
+            <div class="cf-numero">1</div>
+            <h3>Escolha a categoria</h3>
+            <p>
+              Clínicas Gerais, Pediatria, entre outros. Selecione a clínica desejada e agende.
+            </p>
+          </div>
 
-      <nav class="rodape-navegacao" aria-label="Institucional">
-        <h3>Institucional</h3>
+          <div class="cf-card">
+            <div class="cf-numero">2</div>
+            <h3>Explore os lugares</h3>
+            <p>
+              Veja as opções da sua região e descubra as clínicas mais procuradas
+              pelos usuários.
+            </p>
+          </div>
 
-        <ul>
-          <li><a href="#">Sobre nós</a></li>
-          <li><a href="#">Contato</a></li>
-          <li><a href="#">Seja um parceiro</a></li>
-        </ul>
-      </nav>
-
-      <section class="rodape-redes">
-        <h3>Redes sociais</h3>
-
-        <div class="redes-sociais">
-          <a href="https://www.instagram.com/mandacaru_portal/" target="_blank" rel="noopener noreferrer">
-            <img src="../../../public/assets/images/global-img/instagram.png" alt="Instagram" />
-          </a>
-
-          <a href="https://www.facebook.com/mandacaru_portal" target="_blank" rel="noopener noreferrer">
-            <img src="../../../public/assets/images/global-img/facebook.png" alt="Facebook" />
-          </a>
-
-          <a href="https://wa.me/5577999999999" target="_blank" rel="noopener noreferrer">
-            <img src="../../../public/assets/images/global-img/whatsapp.png" alt="WhatsApp" />
-          </a>
+          <div class="cf-card">
+            <div class="cf-numero">3</div>
+            <h3>Entre em contato</h3>
+            <p>
+              Clique em "Ver mais", fale direto com o local e comece a cuidar do
+              seu bem-estar.
+            </p>
+          </div>
         </div>
       </section>
-    </div>
+    </main>
+    <footer class="rodape">
+      <div class="rodape-conteudo">
+        <section class="rodape-marca">
+          <img
+            src="../../../public/assets/images/global-img/logo.png"
+            alt="Logo Portal Mandacaru"
+            class="rodape-logo"
+          />
+          <p>Descubra os melhores serviços da Chapada em um só lugar.</p>
+        </section>
 
-    <p class="direitos-autorais">
-      &copy; 2026 Portal Mandacarú. Todos os direitos reservados.
-    </p>
-  </footer>
-  <script src="src/script.js"></script>
-  <script src="../../../public/src/pesquisar.js" defer></script>
-</body>
+        <nav class="rodape-navegacao" aria-label="Categorias">
+          <h3>Categorias</h3>
 
+          <ul>
+            <li><a href="../beleza/index.html">Beleza</a></li>
+            <li><a href="../bem-estar/Bem_estar.html">Bem-estar</a></li>
+            <li><a href="../saude/index.html">Saúde</a></li>
+            <li><a href="../gastronomia/index.html">Gastronomia</a></li>
+            <li><a href="../turismo/index.html">Turismo</a></li>
+          </ul>
+        </nav>
+
+        <nav class="rodape-navegacao" aria-label="Institucional">
+          <h3>Institucional</h3>
+
+          <ul>
+            <li><a href="#">Sobre nós</a></li>
+            <li><a href="#">Contato</a></li>
+            <li><a href="#">Seja um parceiro</a></li>
+          </ul>
+        </nav>
+
+        <section class="rodape-redes">
+          <h3>Redes sociais</h3>
+
+          <div class="redes-sociais">
+            <a
+              href="https://www.instagram.com/mandacaru_portal/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="../../../public/assets/images/global-img/instagram.png"
+                alt="Instagram"
+              />
+            </a>
+
+            <a
+              href="https://www.facebook.com/mandacaru_portal"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="../../../public/assets/images/global-img/facebook.png"
+                alt="Facebook"
+              />
+            </a>
+
+            <a
+              href="https://wa.me/5577999999999"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="../../../public/assets/images/global-img/whatsapp.png"
+                alt="WhatsApp"
+              />
+            </a>
+          </div>
+        </section>
+      </div>
+
+      <p class="direitos-autorais">
+        &copy; 2026 Portal Mandacarú. Todos os direitos reservados.
+      </p>
+    </footer>
+    <script src="src/script.js"></script>
+    <script src="../../../public/src/pesquisar.js" defer></script>
+    <script src="src/conexao.js"></script>
+  </body>
 </html>

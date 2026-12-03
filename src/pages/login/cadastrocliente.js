@@ -57,13 +57,6 @@ btnCriar.addEventListener('click', function() {
     
     }
 );
-
-
-
-
-
-
-
 //dia
 
 dias.forEach(function(item) {
