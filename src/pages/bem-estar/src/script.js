@@ -70,6 +70,9 @@ window.addEventListener('resize', updateCarousel);
 updateCarousel();
 }
 
+
+
+
 function filtrar(pedido) {
   document.querySelectorAll('.lugar-card').forEach(lugar => {
     if (pedido === 'todos' || lugar.dataset.tipo === pedido) {
@@ -78,10 +81,40 @@ function filtrar(pedido) {
       lugar.style.display = 'none';
     }
   });
+  especialidadeAtual = pedido;
 }
 
+
+
+
+
+// Filtrar cidade
+document.querySelector('#filtro-cidades').classList.add('ativo');
+
+function filtrarCidade(cidade) {
+  document.querySelectorAll('.lugar-card').forEach(lugar => {
+    if ( (especialidadeAtual === 'todos' || lugar.dataset.tipo === especialidadeAtual) &&
+      (cidade === 'todas' || lugar.querySelector('.localizacao').textContent.trim().toLowerCase() === cidade.toLowerCase())) {
+      lugar.style.display = '';
+    } else {
+      lugar.style.display = 'none';
+    }
+  });
+}
 
 // aqui é so pra mostrar uma especialidade expecifica logo de cara, fique de boa
 window.addEventListener('DOMContentLoaded', () => {
   filtrar('academia');
 });
+
+
+function manterLogin() {
+    const renan1 = document.querySelector('.btnEntrar');
+    const renan2 = localStorage.getItem('nomesalvo');
+
+    if (renan2 && renan1) {
+        renan1.textContent = renan2;
+    }
+}
+
+document.addEventListener('DOMContentLoaded', manterLogin);

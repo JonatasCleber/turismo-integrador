@@ -65,35 +65,35 @@
             </div><br>
 
         <div class="categorias-grid">
-            <form action="#lugares" style="display: contents;">
+            <form action="#lugares">
             <button onclick="filtrar('esportes')" class="categoria">
                 <i class="fa-solid fa-baseball"></i>
                 <span>Esportes</span>
             </button>
             </form>
 
-            <form action="#lugares" style="display: contents;">
+            <form action="#lugares">
             <button onclick="filtrar('lazer')" class="categoria">
                 <i class="fa-solid fa-gamepad"></i>
                 <span>Lazer</span>
             </button>
             </form>
 
-            <form action="#lugares" style="display: contents;">
+            <form action="#lugares">
             <button onclick="filtrar('academia')" class="categoria">
                 <i class="fa-solid fa-dumbbell"></i>
                 <span>Academia</span>
             </button>
             </form>
 
-            <form action="#lugares" style="display: contents;">
+            <form action="#lugares">
             <button onclick="filtrar('corpo-e-mente')" class="categoria">
                 <i class="fa-solid fa-brain"></i>
                 <span>Corpo e Mente</span>
             </button>
             </form>
 
-            <form action="#lugares" style="display: contents;">
+            <form action="#lugares">
             <button onclick="filtrar('todos')" class="categoria">
                 <i class="fa-solid fa-list"></i>
                 <span>Ver todos</span>
@@ -103,14 +103,51 @@
     </section>
 
     <section class="lugares" id="lugares">
+            <div class="filtro-cidades" id="filtro-cidades">
+        <h3>Escolha uma cidade</h3>
 
+        <button type="button" class="cidade-btn" onclick="filtrarCidade('todas')">
+            <i class="fa-solid fa-list"></i>
+          Todas as cidades
+        </button>
+
+        <button type="button" class="cidade-btn" onclick="filtrarCidade('seabra')">
+            <i class="fa-solid fa-location-dot"></i>
+          Seabra
+        </button>
+
+        <button type="button" class="cidade-btn" onclick="filtrarCidade('iraquara')">
+            <i class="fa-solid fa-location-dot"></i>
+          Iraquara
+        </button>
+
+        <button type="button" class="cidade-btn" onclick="filtrarCidade('piatã')">
+            <i class="fa-solid fa-location-dot"></i>
+          Piatã
+        </button>
+
+        <button type="button" class="cidade-btn" onclick="filtrarCidade('Itaberaba')">
+            <i class="fa-solid fa-location-dot"></i>
+          Itaberaba
+        </button>
+
+        <button type="button" class="cidade-btn" onclick="filtrarCidade('ibicoara')">
+            <i class="fa-solid fa-location-dot"></i>
+          Ibicoara
+        </button>
+
+        <button type="button" class="cidade-btn" onclick="filtrarCidade('Lençóis')">
+            <i class="fa-solid fa-location-dot"></i>
+          Lençóis
+        </button>
+      </div>
 
 
             <div class="lugares-grid">
 
                 <!-- ESPORTES -->
                 <a href="#" class="lugar-card" data-tipo="esportes">
-                    <img src="../../../public/assets/images/global-img/logo.png" alt="logo" />
+                    <img src="../../../public/assets/images/bem-estar-img/vivamais.jpg" alt="logo" />
                     <h3>Espaço Viva +</h3><br>
                     <span class="especialidade">
                         <i class="fa-solid fa-baseball"></i>
@@ -128,7 +165,7 @@
                 </a>
 
                 <a href="#" class="lugar-card" data-tipo="esportes">
-                    <img src="../../../public/assets/images/global-img/logo.png" alt="logo" />
+                    <img src="../../../public/assets/images/bem-estar-img/askadoi.jpg" alt="logo" />
                     <h3>ASKADOI</h3><br>
                     <span class="especialidade">
                         <i class="fa-solid fa-baseball"></i>
@@ -146,7 +183,7 @@
                 </a>
 
                 <a href="#" class="lugar-card" data-tipo="esportes">
-                    <img src="../../../public/assets/images/global-img/logo.png" alt="logo" />
+                    <img src="../../../public/assets/images/bem-estar-img/sbasports.jpg" alt="logo" />
                     <h3>SBA Sports</h3>
                     <span class="especialidade">
                         <i class="fa-solid fa-baseball"></i>
@@ -163,7 +200,7 @@
                     </span>
                 </a>
                 <a href="#" class="lugar-card" data-tipo="esportes">
-                    <img src="../../../public/assets/images/global-img/logo.png" alt="logo" />
+                    <img src="../../../public/assets/images/bem-estar-img/crossexperience.jpg" alt="logo" />
                     <h3>Cross Experience Ibicoara</h3><br>
 
                     <span class="especialidade">
@@ -183,7 +220,7 @@
 
                 <!-- LAZER -->
                 <a href="#" class="lugar-card" data-tipo="lazer">
-                    <img src="../../../public/assets/images/global-img/logo.png" alt="logo" />
+                    <img src="../../../public/assets/images/bem-estar-img/clube.jpg" alt="logo" />
                     <h3>Clube de campo Seabra</h3><br>
 
                     <span class="especialidades">
@@ -201,7 +238,7 @@
                 </a>
 
                 <a href="#" class="lugar-card" data-tipo="lazer">
-                    <img src="../../../public/assets/images/global-img/logo.png" alt="logo" />
+                    <img src="../../../public/assets/images/bem-estar-img/sitio.jpg" alt="logo" />
                     <h3>Sitio's Acqua Park</h3><br>
 
                     <span class="especialidades">
@@ -219,7 +256,7 @@
                 </a>
 
                 <a href="#" class="lugar-card" data-tipo="lazer">
-                    <img src="../../../public/assets/images/global-img/logo.png" alt="logo" />
+                    <img src="../../../public/assets/images/bem-estar-img/grevilleas.jpg" alt="logo" />
                     <h3>Recanto das Grevílleas</h3><br>
 
                     <span class="especialidades">
@@ -237,7 +274,7 @@
                 </a>
 
                 <a href="#" class="lugar-card" data-tipo="lazer">
-                    <img src="../../../public/assets/images/global-img/logo.png" alt="logo" />
+                    <img src="../../../public/assets/images/bem-estar-img/clubepiata.jpg" alt="logo" />
                     <h3>Clube chapada</h3><br>
 
                     <span class="especialidades">
@@ -256,7 +293,7 @@
 
                 <!-- ACADEMIAS -->
                 <a href="#" class="lugar-card" data-tipo="academia">
-                    <img src="../../../public/assets/images/global-img/logo.png" alt="logo" />
+                    <img src="../../../public/assets/images/bem-estar-img/f2center.jpg" alt="logo" />
                     <h3>F2 Center Fitness</h3><br>
 
                     <span class="especialidades">
@@ -274,7 +311,7 @@
                 </a>
 
                 <a href="#" class="lugar-card" data-tipo="academia">
-                    <img src="../../../public/assets/images/global-img/logo.png" alt="logo" />
+                    <img src="../../../public/assets/images/bem-estar-img/iron10.jpg" alt="logo" />
                     <h3>Iron 10 GYM</h3><br>
 
                     <span class="especialidades">
@@ -292,7 +329,7 @@
                 </a>
 
                 <a href="#" class="lugar-card" data-tipo="academia">
-                    <img src="../../../public/assets/images/global-img/logo.png" alt="logo" />
+                    <img src="../../../public/assets/images/bem-estar-img/portofit.jpg" alt="logo" />
                     <h3>Porto fit</h3><br>
 
                     <span class="especialidades">
@@ -310,7 +347,7 @@
                 </a>
 
                 <a href="#" class="lugar-card" data-tipo="academia">
-                    <img src="../../../public/assets/images/global-img/logo.png" alt="logo" />
+                    <img src="../../../public/assets/images/bem-estar-img/corpusfit.jpg" alt="logo" />
                     <h3>Corpus fit</h3><br>
 
                     <span class="especialidades">
@@ -330,7 +367,7 @@
 
                 <!-- CORPO E MENTE -->
                 <a href="#" class="lugar-card" data-tipo="corpo-e-mente">
-                    <img src="../../../public/assets/images/global-img/logo.png" alt="logo" />
+                    <img src="../../../public/assets/images/bem-estar-img/massoterapia.jpg" alt="logo" />
                     <h3>Norma Martins Massoterapeuta</h3>
 
                     <span class="especialidades">
@@ -365,7 +402,7 @@
                     </span>
                 </a>
                 <a href="#" class="lugar-card" data-tipo="corpo-e-mente">
-                    <img src="../../../public/assets/images/global-img/logo.png" alt="logo" />
+                    <img src="../../../public/assets/images/bem-estar-img/geisiana.jpg" alt="logo" />
                     <h3>Espaço Terapêutico Dra Geisiana Landulfo</h3>
 
                     <span class="especialidades">
