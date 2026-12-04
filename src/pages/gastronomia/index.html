@@ -33,10 +33,12 @@
                 <img src="../../../public/assets/images/global-img/logo.png" alt="logo" class="logo" />
             </div>
 
-            <div class="pesquisa">
-                <input type="search" placeholder="Pesquisar" autocomplete="off" id="pesquisa" />
-                <button type="button" onclick="pesquisar()">&#8981;</button>
-            </div>
+            <nav id="menu" class="nav-top" aria-label="Principal">
+          <a href="#especialidades">Categorias</a>
+          <a href="#principais">Principais</a>
+          <a href="#sobre">Como funciona</a>
+          <a href="#redes">Redes sociais</a>
+        </nav>
 
             <a href="../login/login.html" class="btnEntrar">Entrar</a>
 
@@ -54,6 +56,17 @@
                     transformar sua refeição em uma experiência única.
                 </p>
             </div>
+
+            <form class="pesquisa" role="search" id="formBusca">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <input
+              id="pesquisa"
+              type="search"
+              placeholder="O que você procura? Ex.: pizzaria, pediatria, Lençóis"
+              autocomplete="off"
+            />
+            <button type="button" onclick="pesquisar()">Buscar</button>
+            </form>
         </section>
 
         <section class="gastronomia" id="categorias">

@@ -40,15 +40,12 @@
           />
         </div>
 
-        <div class="pesquisa">
-          <input
-            type="search"
-            placeholder="Pesquisar"
-            autocomplete="off"
-            id="pesquisa"
-          />
-          <button type="button" onclick="pesquisar()">&#8981;</button>
-        </div>
+        <nav id="menu" class="nav-top" aria-label="Principal">
+          <a href="#especialidades">Categorias</a>
+          <a href="#principais">Principais</a>
+          <a href="#sobre">Como funciona</a>
+          <a href="#redes">Redes sociais</a>
+        </nav>
 
         <a href="../login/login.html" class="btnEntrar">Entrar</a>
       </nav>
@@ -63,6 +60,17 @@
             especialidade, o profissional e pronto.
           </p>
         </div>
+
+        <form class="pesquisa" role="search" id="formBusca">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <input
+              id="pesquisa"
+              type="search"
+              placeholder="O que você procura? Ex.: pizzaria, pediatria, Lençóis"
+              autocomplete="off"
+            />
+            <button type="button" onclick="pesquisar()">Buscar</button>
+            </form>
       </section>
     </div>
 
@@ -538,7 +546,8 @@
         </a>
       </div>
     </section>
-    <section class="principais-escolhas">
+
+    <section class="principais-escolhas" id="principais">
       <div class="mais-vistos">
         <h2>
           <i>Principais escolhas.</i>
@@ -676,7 +685,7 @@
       <section class="rodape-redes">
         <h3>Redes sociais</h3>
 
-        <div class="redes-sociais">
+        <div class="redes-sociais" id="redes">
           <a href="https://www.instagram.com/mandacaru_portal/" target="_blank" rel="noopener noreferrer">
             <img src="../../../public/assets/images/global-img/instagram.png" alt="Instagram" />
           </a>

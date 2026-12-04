@@ -11,47 +11,65 @@
 .pesquisa {
   display: flex;
   align-items: center;
-  padding: 10px;
-  gap: 15px;
+  gap: 10px;
+  margin-top: 32px;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 8px 8px 8px 18px;
+  max-width: 600px;
+  box-shadow: rgba(65, 44, 30, 0.12);
+}
+
+.pesquisa i {
+  color: #c66b45;
 }
 
 .pesquisa input {
-  border: none;
-  border-radius: 10px;
-  padding: 10px;
-  background-color: rgba(216, 184, 121, 0.25);
-  color: var(--branco-cards);
-  outline: none;
-  width: 60vh;
-}
-
-.pesquisa input::placeholder {
-  color: var(--dourado-detalhes);
-}
-
-.pesquisa input.erro::placeholder {
-    color: #e65151ef;
-}
-
-.pesquisa input:focus {
-  outline: 1px solid var(--dourado-detalhes);
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  font: inherit;
+  font-size: 1rem;
+  padding: 10px 4px;
+  background: transparent;
+  color: #1F2634;
 }
 
 .pesquisa button {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 2.2rem;
-  background-color: transparent;
-  border: none;
-  border-radius: 50%;
-  color: var(--dourado-detalhes);
+  border: 0;
   cursor: pointer;
-  transition: 0.2s;
+  font: inherit;
+  color: #ffffff;
+  background: #66231a;
+  padding: 11px 24px;
+  border-radius: 10px;
+  transition: background 0.2s;
 }
 
 .pesquisa button:hover {
-  color: var(--branco-cards);
+  background: #4b1912;
+}
+
+.nav-top {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-top:last-child {
+  padding: 0 20px;
+}
+
+.nav-top a {
+  color: #f9e8c8;
+  font-size: 1.05rem;
+  transition: color 0.2s;
+  text-decoration: none;
+}
+
+.nav-top a:hover {
+  color: white;
 }
 
 .nav1 {

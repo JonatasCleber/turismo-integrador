@@ -32,11 +32,12 @@
         <img src="assets/img/logo.png" alt="logo dop Portal Mandacaru" class="logo" />
       </div>
 
-      <div class="pesquisa">
-
-        <input type="search" placeholder="Pesquisar"  autocomplete="off" id="pesquisa" />
-        <button type="button" onclick="pesquisar()">&#8981;</button>
-      </div>
+      <nav id="menu" class="nav-top" aria-label="Principal">
+          <a href="#especialidades">Categorias</a>
+          <a href="#principais">Principais</a>
+          <a href="#sobre">Como funciona</a>
+          <a href="#redes">Redes sociais</a>
+        </nav>
 
       <a href="../login/login.html" class="btnEntrar">Entrar</a>
 
@@ -49,6 +50,17 @@
           históricas e experiências únicas no coração da Bahia.
           Um destino marcado por sua diversidade e riqueza cultural.</p>
       </div>
+
+      <form class="pesquisa" role="search" id="formBusca">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <input
+              id="pesquisa"
+              type="search"
+              placeholder="O que você procura? Ex.: pizzaria, pediatria, Lençóis"
+              autocomplete="off"
+            />
+            <button type="button" onclick="pesquisar()">Buscar</button>
+            </form>
     </section>
 
     <section id="filtro-turismo" class="filtro-turismo">
