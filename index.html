@@ -1,11 +1,375 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-</head>
-<body>
-  
-</body>
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portal Mandacaru — Tudo da Chapada em um só lugar</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="/src/components/css/style.css">
+  </head>
+
+  <body>
+    <header>
+      <div class="top">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Portal Mandacaru — início">
+          <img
+            src="/public/assets/images/global-img/logo.png"
+            alt="Portal Mandacaru"
+          />
+        </a>
+
+        <!-- BOTAO MENU -->
+
+        <button
+          class="hamburguer"
+          type="button"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+          aria-controls="menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <!-- MENU NAV -->
+
+        <nav id="menu" class="nav-top" aria-label="Principal">
+          <a href="#categorias">Categorias</a>
+          <a href="#como-funciona">Como funciona</a>
+          <a href="#parceiros">Para negócios</a>
+          <a href="#sobre">Sobre</a>
+        </nav>
+        <a href="/src/pages/login/login.html" class="btn-entrar">Entrar</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <!-- paisagem -->
+        <svg
+          class="paisagem"
+          viewBox="0 0 1440 420"
+          preserveAspectRatio="xMidYMax slice"
+          aria-hidden="true"
+        >
+          <!-- sol -->
+          <circle cx="1080" cy="170" r="62" fill="#f5efe4" opacity=".9" />
+          <!-- camada 1 (montanha) -->
+          <path
+            d="M0 330 L120 330 L150 250 L250 240 L290 215 L560 215 L600 245 L690 255 L720 330 L1440 330 L1440 420 L0 420Z"
+            fill="#7a4a35"
+            opacity=".55"
+          />
+          <!-- camada 2 (meio) -->
+          <path
+            d="M0 360 C240 320 420 380 700 350 C980 320 1180 375 1440 340 L1440 420 L0 420Z"
+            fill="#5a3e2a"
+          />
+          <!-- camada 3 (frente) -->
+          <path
+            d="M0 395 C300 370 520 410 820 388 C1100 368 1280 405 1440 385 L1440 420 L0 420Z"
+            fill="#412c1e"
+          />
+          <!-- cacto -->
+          <g fill="#412c1e">
+            <rect x="1190" y="300" width="14" height="92" rx="7" />
+            <rect x="1166" y="326" width="12" height="36" rx="6" />
+            <rect x="1166" y="350" width="34" height="11" rx="5" />
+            <rect x="1214" y="316" width="12" height="34" rx="6" />
+            <rect x="1198" y="340" width="28" height="11" rx="5" />
+          </g>
+        </svg>
+
+        <div class="hero-content">
+          <span class="hero-label">Chapada Diamantina · Bahia</span>
+          <h1>Tudo da Chapada<br />em um só lugar.</h1>
+          <p>
+            Encontre os melhores serviços, sabores e experiências da região.
+            Beleza, saúde, bem-estar, gastronomia e turismo — reunidos pelo
+            Portal Mandacaru.
+          </p>
+
+          <form class="search" role="search" id="formBusca">
+            <label for="busca" class="so-leitor">Buscar no portal</label>
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <input
+              id="busca"
+              type="search"
+              placeholder="O que você procura? Ex.: pizzaria, pediatria, Lençóis"
+              autocomplete="off"
+            />
+            <button type="submit">Buscar</button>
+          </form>
+
+          <ul class="shortcut" aria-label="Atalhos">
+            <li><a href="src/pages/gastronomia/index.html">Restaurantes</a></li>
+            <li><a href="src/pages/saude/index.html">Consultas</a></li>
+            <li><a href="src/pages/turismo/index.html">Hospedagens</a></li>
+            <li><a href="src/pages/beleza/index.html">Salões</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- CATEGORIAS -->
+      <section id="categorias" class="section category">
+        <div class="section-header">
+          <span class="label dark-label">Explore</span>
+          <h2>Escolha uma categoria</h2>
+          <p>
+            Cada espaço do portal foi pensado para o que você precisa agora.
+          </p>
+        </div>
+
+        <div class="grid" id="grade">
+          <a
+            class="card beleza"
+            href="src/pages/beleza/index.html"
+            data-busca="beleza salão cabelo unhas barbearia maquiagem sobrancelhas cílios estética depilação"
+          >
+            <span class="icon"><i class="fa-solid fa-scissors"></i></span>
+            <h3>Beleza</h3>
+            <p>
+              Salões, barbearias e espaços de estética para realçar o seu jeito.
+            </p>
+            <ul class="chips">
+              <li>Salão</li>
+              <li>Cabelo</li>
+              <li>Unhas</li>
+              <li>Barbearia</li>
+            </ul>
+            <span class="go"
+              >Explorar <i class="fa-solid fa-arrow-right"></i
+            ></span>
+          </a>
+
+          <a
+            class="card saude"
+            href="src/pages/saude/index.html"
+            data-busca="saúde clínica geral pediatria fisioterapia ginecologia dermatologia psicologia consulta agendamento"
+          >
+            <span class="icon"><i class="fa-solid fa-stethoscope"></i></span>
+            <h3>Saúde</h3>
+            <p>
+              Agende consultas com profissionais da região, sem fila e sem
+              complicação.
+            </p>
+            <ul class="chips">
+              <li>Clínica Geral</li>
+              <li>Pediatria</li>
+              <li>Psicologia</li>
+              <li>Fisioterapia</li>
+            </ul>
+            <span class="go"
+              >Explorar <i class="fa-solid fa-arrow-right"></i
+            ></span>
+          </a>
+
+          <a
+            class="card bem-estar"
+            href="src/pages/bem-estar/Bem_estar.html"
+            data-busca="bem-estar esportes lazer academia corpo e mente equilíbrio"
+          >
+            <span class="icon"><i class="fa-solid fa-spa"></i></span>
+            <h3>Bem-estar</h3>
+            <p>
+              Equilíbrio e qualidade de vida: mexa o corpo e cuide da mente.
+            </p>
+            <ul class="chips">
+              <li>Esportes</li>
+              <li>Lazer</li>
+              <li>Academia</li>
+              <li>Corpo e Mente</li>
+            </ul>
+            <span class="go"
+              >Explorar <i class="fa-solid fa-arrow-right"></i
+            ></span>
+          </a>
+
+          <a
+            class="card gastronomia"
+            href="src/pages/gastronomia/index.html"
+            data-busca="gastronomia restaurante hamburgueria café pizzaria lanchonete padaria salgados comida"
+          >
+            <span class="icon"><i class="fa-solid fa-utensils"></i></span>
+            <h3>Gastronomia</h3>
+            <p>Descubra os melhores sabores de Seabra e região.</p>
+            <ul class="chips">
+              <li>Restaurantes</li>
+              <li>Hamburguerias</li>
+              <li>Cafés</li>
+              <li>Pizzarias</li>
+            </ul>
+            <span class="go"
+              >Explorar <i class="fa-solid fa-arrow-right"></i
+            ></span>
+          </a>
+
+          <a
+            class="card turismo"
+            href="src/pages/turismo/index.html"
+            data-busca="turismo seabra capão lençóis itaberaba mucugê piatã iraquara ibicoara hospedagem hotel passeios guia"
+          >
+            <span class="icon"><i class="fa-solid fa-mountain-sun"></i></span>
+            <h3>Turismo</h3>
+            <p>
+              Paisagens, cidades históricas e experiências únicas na Chapada.
+            </p>
+            <ul class="chips">
+              <li>Seabra</li>
+              <li>Capão</li>
+              <li>Lençóis</li>
+              <li>Mucugê</li>
+            </ul>
+            <span class="go"
+              >Explorar <i class="fa-solid fa-arrow-right"></i
+            ></span>
+          </a>
+        </div>
+
+        <p class="no-result" id="semResultado" hidden>
+          Nada encontrado por aqui. Tente outra palavra ou
+          <button type="button" id="limpar">veja todas as categorias</button>.
+        </p>
+      </section>
+
+      <!-- COMO FUNCIONA -->
+      <section id="como-funciona" class="section it-work">
+        <div class="section-header">
+          <span class="label dark-label">Simples assim</span>
+          <h2>Em três passos você encontra o lugar ideal</h2>
+        </div>
+        <ol class="steps">
+          <li>
+            <span class="num">1</span>
+            <h3>Escolha a categoria</h3>
+            <p>Beleza, saúde, bem-estar, gastronomia ou turismo.</p>
+          </li>
+          <li>
+            <span class="num">2</span>
+            <h3>Filtre e compare</h3>
+            <p>
+              Use os filtros para achar o tipo de serviço e o local que combinam
+              com você.
+            </p>
+          </li>
+          <li>
+            <span class="num">3</span>
+            <h3>Fale direto com o local</h3>
+            <p>Entre em contato, agende ou visite. Sem intermediários.</p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- PARCEIROS -->
+      <section id="parceiros" class="partners">
+        <div class="partners-inside">
+          <div>
+            <span class="label">Para negócios locais</span>
+            <h2>Seu negócio mais perto de quem procura.</h2>
+            <p>
+              Cadastre seu comércio no Portal Mandacaru e seja encontrado por
+              moradores e visitantes da Chapada Diamantina.
+            </p>
+          </div>
+          <div class="partners-actions">
+            <a class="btn btn-light" href="src/pages/login/comercio.html"
+              >Cadastrar meu comércio</a
+            >
+            <a
+              class="btn btn-outline"
+              href="src/pages/login/cadastrocliente.html"
+              >Criar conta de cliente</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- SOBRE -->
+      <section id="sobre" class="section about">
+        <div class="about-text">
+          <span class="label dark-label">Sobre o portal</span>
+          <h2>Feito na Chapada, para a Chapada.</h2>
+          <p>
+            O Portal Mandacaru nasceu para valorizar o comércio, os
+            profissionais e o turismo da região. Como o mandacaru, que floresce
+            mesmo no sertão, queremos ajudar quem é daqui a ser encontrado, e
+            quem chega a se sentir em casa.
+          </p>
+        </div>
+        <ul class="number">
+          <li><strong>5</strong><span>categorias</span></li>
+          <li><strong>8+</strong><span>cidades no turismo</span></li>
+          <li><strong>1</strong><span>portal para tudo</span></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-content">
+        <section class="footer-logo">
+          <img
+            src="/public/assets/images/Main/logo.png"
+            alt="Portal Mandacaru"
+          />
+          <p>Descubra os melhores serviços da Chapada em um só lugar.</p>
+        </section>
+
+        <nav aria-label="Categorias">
+          <h3>Categorias</h3>
+          <ul>
+            <li><a href="src/pages/beleza/index.html">Beleza</a></li>
+            <li><a href="src/pages/saude/index.html">Saúde</a></li>
+            <li><a href="src/pages/bem-estar/Bem_estar.html">Bem-estar</a></li>
+            <li><a href="src/pages/gastronomia/index.html">Gastronomia</a></li>
+            <li><a href="src/pages/turismo/index.html">Turismo</a></li>
+          </ul>
+        </nav>
+
+        <nav aria-label="Institucional">
+          <h3>Institucional</h3>
+          <ul>
+            <li><a href="#sobre">Sobre nós</a></li>
+            <li><a href="#parceiros">Seja um parceiro</a></li>
+            <li><a href="src/pages/login/login.html">Entrar</a></li>
+          </ul>
+        </nav>
+
+        <section>
+          <h3>Redes sociais</h3>
+          <div class="networks">
+            <a href="#" aria-label="Instagram" target="_blank" rel="noopener"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a
+              href="https://www.facebook.com/mandacaru_portal"
+              aria-label="Facebook"
+              target="_blank"
+              rel="noopener"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+            <a
+              href="https://wa.me/5577999999999"
+              aria-label="WhatsApp"
+              target="_blank"
+              rel="noopener"
+              ><i class="fa-brands fa-whatsapp"></i
+            ></a>
+          </div>
+        </section>
+      </div>
+      <p class="rights">
+        &copy; 2026 Portal Mandacaru. Todos os direitos reservados.
+      </p>
+    </footer>
+
+    <script src="/src/components/js/script.js"></script>
+  </body>
 </html>

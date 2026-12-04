@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Criar anúncio — Portal Mandacaru</title>
+    <link rel="stylesheet" href="anuncio.css" />
+  </head>
+
+  <body>
+    <header>
+      <div class="top">
+        <a class="logo" href="#" aria-label="Portal Mandacaru">
+          <img src="/public/assets/images/Main/logo.png" alt="Logo" />
+        </a>
+        <span class="tag">Área do comerciante</span>
+      </div>
+    </header>
+
+    <main>
+      <div class="intro">
+        <h1>Crie o seu anúncio</h1>
+        <p>
+          Escolha a categoria do seu negócio e preencha os detalhes. Ao lado,
+          você vê em tempo real como o anúncio vai aparecer no portal.
+        </p>
+      </div>
+
+      <div class="layout">
+        <form id="form" novalidate autocomplete="off">
+          <!-- Categoria -->
+          <section class="block">
+            <h2><span class="n">1</span> Categoria do negócio</h2>
+            <fieldset class="cats" id="cats">
+            </fieldset>
+            <p class="msg" id="e-categoria" role="alert" hidden></p>
+          </section>
+
+          <!-- Informações -->
+          <section class="block">
+            <h2><span class="n">2</span> Sobre o negócio</h2>
+
+            <div class="camp">
+              <label for="name">Nome do negócio</label>
+              <input
+                id="nome"
+                type="text"
+                maxlength="60"
+                placeholder="Ex.: Espaço Bela Chapada"
+              />
+              <p class="msg" id="e-nome" role="alert" hidden></p>
+            </div>
+
+            <div class="camp">
+              <label for="tipo">Tipo de negócio</label>
+              <select id="tipo" disabled>
+                <option value="">Escolha a categoria primeiro</option>
+              </select>
+              <p class="msg" id="e-tipo" role="alert" hidden></p>
+            </div>
+
+            <div class="camp">
+              <label for="descricao">Descrição</label>
+              <textarea
+                id="descricao"
+                rows="4"
+                maxlength="280"
+                placeholder="Conte o que você oferece e o que torna o seu negócio especial."
+              ></textarea>
+              <div class="contador"><span id="conta">0</span>/280</div>
+              <p class="msg" id="e-descricao" role="alert" hidden></p>
+            </div>
+
+            <div class="camp">
+              <label for="foto"
+                >Foto de capa <span class="opc">(opcional)</span></label
+              >
+              <div class="foto-linha">
+                <input id="foto" type="file" accept="image/*" />
+                <button type="button" id="tirarFoto" class="link" hidden>
+                  Remover foto
+                </button>
+              </div>
+              <p class="msg" id="e-foto" role="alert" hidden></p>
+            </div>
+          </section>
+
+          <!-- 3. Detalhes da categoria -->
+          <section class="block" id="blocoEspecifico" hidden>
+            <h2>
+              <span class="n">3</span> Detalhes de <span id="nomeCat"></span>
+            </h2>
+            <p class="help">
+              Estes campos mudam conforme a categoria escolhida.
+            </p>
+            <div id="especificos"></div>
+          </section>
+
+          <!-- 4. Local e contato -->
+          <section class="block">
+            <h2>
+              <span class="n" id="numLocal">3</span> Localização e contato
+            </h2>
+
+            <div class="duas">
+              <div class="camp">
+                <label for="cidade">Cidade</label>
+                <input
+                  id="cidade"
+                  type="text"
+                  list="cidades"
+                  maxlength="40"
+                  placeholder="Ex.: Seabra"
+                />
+                <datalist id="cidades">
+                  <option value="Seabra"></option>
+                  <option value="Lençóis"></option>
+                  <option value="Capão"></option>
+                  <option value="Mucugê"></option>
+                  <option value="Itaberaba"></option>
+                  <option value="Piatã"></option>
+                  <option value="Iraquara"></option>
+                  <option value="Ibicoara"></option>
+                </datalist>
+                <p class="msg" id="e-cidade" role="alert" hidden></p>
+              </div>
+              <div class="camp">
+                <label for="bairro"
+                  >Bairro ou rua <span class="opc">(opcional)</span></label
+                >
+                <input
+                  id="bairro"
+                  type="text"
+                  maxlength="60"
+                  placeholder="Ex.: Centro"
+                />
+              </div>
+            </div>
+
+            <div class="camp">
+              <label for="horario"
+                >Horário de funcionamento
+                <span class="opc">(opcional)</span></label
+              >
+              <input
+                id="horario"
+                type="text"
+                maxlength="60"
+                placeholder="Ex.: Seg a sáb, 8h às 18h"
+              />
+            </div>
+
+            <div class="duas">
+              <div class="camp">
+                <label for="whatsapp">WhatsApp</label>
+                <input
+                  id="whatsapp"
+                  type="tel"
+                  inputmode="numeric"
+                  maxlength="15"
+                  placeholder="(77) 99999-9999"
+                />
+                <p class="msg" id="e-whatsapp" role="alert" hidden></p>
+              </div>
+              <div class="camp">
+                <label for="instagram"
+                  >Instagram <span class="opc">(opcional)</span></label
+                >
+                <input
+                  id="instagram"
+                  type="text"
+                  maxlength="40"
+                  placeholder="@seunegocio"
+                />
+              </div>
+            </div>
+          </section>
+
+          <div class="acoes">
+            <button type="submit" class="btn btn-principal" id="publicar">
+              Publicar anúncio
+            </button>
+            <button
+              type="button"
+              class="btn btn-contorno"
+              id="cancelarEdicao"
+              hidden
+            >
+              Cancelar edição
+            </button>
+          </div>
+        </form>
+
+        <aside class="previa" aria-label="Prévia do anúncio">
+          <h2>Prévia do anúncio</h2>
+          <div id="previa"></div>
+          <p class="help">É assim que clientes vão ver o seu anúncio.</p>
+        </aside>
+      </div>
+
+      <section class="meus" id="meus">
+        <h2>Meus anúncios</h2>
+        <div id="lista" class="lista"></div>
+        <p class="vazio" id="vazio">Você ainda não publicou nenhum anúncio.</p>
+      </section>
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+    <script src=""></script>
+  </body>
+</html>
