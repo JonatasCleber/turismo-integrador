@@ -107,16 +107,6 @@ window.addEventListener('DOMContentLoaded', () => {
   filtrar('academia');
 });
 
-
-//function manterLogin() {
-//    const renan1 = document.querySelector('.btnEntrar');
-//    const renan2 = localStorage.getItem('nomesalvo');
-
-//    if (renan2 && renan1) {
-//        renan1.textContent = renan2;
-//    }
-//}
-
 document.addEventListener('DOMContentLoaded', manterLogin);
 
 
@@ -130,7 +120,6 @@ function fecharModal() {
     modal.classList.remove("ativo");
 }
 
-// Fechar ao clicar fora do card
 modal.addEventListener("click", function(event) {
     if (event.target === modal) {
         fecharModal();

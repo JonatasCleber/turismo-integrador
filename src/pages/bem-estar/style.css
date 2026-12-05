@@ -967,9 +967,6 @@ body:has(.hamburguer:hover) .painel,
     text-align: center;
 }
 
-
-
-/* Fundo escuro e desfocado */
 .modal-overlay {
     position: fixed;
     inset: 0;
@@ -982,12 +979,10 @@ body:has(.hamburguer:hover) .painel,
     z-index: 9999;
 }
 
-/* Quando o modal estiver aberto */
 .modal-overlay.ativo {
     display: flex;
 }
 
-/* Card */
 .modal-card {
     position: relative;
     background: white;
@@ -999,7 +994,7 @@ body:has(.hamburguer:hover) .painel,
     animation: aparecer 0.3s ease;
 }
 
-/* Imagem */
+
 .modal-card img {
     width: 100%;
     height: 220px;
