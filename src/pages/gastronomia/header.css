@@ -76,6 +76,7 @@
   display: flex;
   align-items: center;
   gap: 20px;
+  padding: 0 20px;
   background-color: #4b1912f5;
   color: var(--dourado-detalhes);
   justify-content: space-between;
@@ -96,7 +97,24 @@
     display: block;
     flex-shrink: 0;
 }
+.sair{
+  display: none;
+margin-right: 0px;
+  position: relative;
+  padding: 10px 2px;
+  text-decoration: none;
+  text-align: center;
+  transform: translateY(-1px);
+  border-radius: 5px;
+  color: var(--branco-cards);
+   background-color: transparent;
+  transition: 0.2s;
+  border: none;
+}
 
+.sair:hover {
+  background-color: var(--cor-primaria-escura)
+}
 .btnEntrar {
   margin-right: 10px;
   display: inline-block;

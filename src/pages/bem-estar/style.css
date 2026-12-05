@@ -103,6 +103,25 @@ html {
     display: block;
     flex-shrink: 0;
 }
+.sair {
+    display: none;
+     margin-right: 13px;
+    position: relative;
+    padding: 10px 12px; /* Aumentei um pouco o lateral para o texto respirar */
+    text-decoration: none;
+    text-align: center;
+    transform: translateY(-1px);
+    border-radius: 5px;
+    color: var(--cor-primaria-escura);
+    background-color: var(--verde-escuro-cabecalho);
+    transition: 0.2s;
+    border: 1px solid transparent; /* Reserva o espaço de 1px sem aparecer */
+}
+
+.sair:hover {
+    background: linear-gradient(to top left, rgba(85, 150, 106, 0.9), #153128cd);
+    border-color: #264138; /* Apenas muda a cor da borda que já existe */
+}
 
 .btnEntrar {
     margin-right: 10px;

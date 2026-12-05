@@ -102,7 +102,25 @@ html {
     display: block;
     flex-shrink: 0;
 }
+.sair{
+  margin-right: 14px;
+display: none;
+    display: inline-block;
+    padding: 10px 16px;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 5px;
+    color: rgb(255, 251, 251);
+    background-color: var(--marrom-escuro-cabecalho);
+    transition: 0.2s;
+  border: none;
+  transform: translateY(-2px);
+}
 
+.sair:hover {
+   background-color: var(--rosa);
+  background-color: var(--rosa);
+}
 .btnEntrar {
     margin-right: 10px;
     padding: 10px 16px;

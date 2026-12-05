@@ -120,6 +120,7 @@ body {
     display: flex;
     align-items: center;
     gap: 20px;
+    padding: 0 20px;
     background-color: rgba(14, 28, 64, 0.9);
     color: var(--cor-texto-sobre-primaria);
     justify-content: space-between;
@@ -145,7 +146,24 @@ body {
 /*==============
   BOTÃO ENTRAR
 ==============*/
+.sair{
+    display: none;
+margin-right: 14px;
+  position: relative;
+  padding: 10px 2px;
+  text-decoration: none;
+  text-align: center;
+  transform: translateY(-1px);
+  border-radius: 5px;
+  color: var(--branco-cards);
+   background-color: transparent;
+  transition: 0.2s;
+  border: none;
+}
 
+.sair:hover {
+  background-color: var(--cor-primaria-escura)
+}
 .btnEntrar {
     margin-right: 10px;
     display: inline-block;

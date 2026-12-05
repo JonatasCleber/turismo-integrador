@@ -108,7 +108,24 @@ body {
     display: block;
     flex-shrink: 0;
 }
+.sair{
+    display: none;
+  margin-right: 14px;
+  margin-right: 10px;
+    display: inline-block;
+    padding: 10px 16px;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 5px;
+    color: var(--branco-cards);
+    background-color: transparent;
+    transition: 0.2s;
+  border: none;
+}
 
+.sair:hover {
+  background-color:#362318;
+}
 .btnEntrar {
     margin-right: 10px;
     display: inline-block;

@@ -49,16 +49,38 @@ header {
     color: var(--cor-texto);
     left: 4%;
 }
+.logoj{
+    display: flex;
+    width: 145px;
+}
+
+
 .voltarj{
     color: rgb(255, 255, 255);
     font-size: 0.9rem;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     text-decoration: none;
+    height: 100px;
 }
 .voltarj:hover{
     color: oklch(86.029% 0.19908 138.942);
 }
+.sair{
+  margin-right: 14px;
+  display: inline-block;
+  padding: 10px 16px;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 5px;
+  color: var(--branco-cards);
+  background-color: var(--terracota-botoes);
+  transition: 0.2s;
+  border: none;
+}
 
+.sair:hover {
+  background-color: #a94f30;
+}
 
 
 
@@ -409,9 +431,10 @@ margin-bottom: 0px;
 }
 .calendariod3 {
     display: flex;
-    gap: 12px;
+    gap: 30px;
     font-family: system-ui, -apple-system, sans-serif;
     align-items: flex-start;
+    margin-left: 50px;
 }
 .cepd { 
     width: 120px; }
