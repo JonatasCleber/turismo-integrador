@@ -117,4 +117,22 @@ window.addEventListener('DOMContentLoaded', () => {
 //    }
 //}
 
-//document.addEventListener('DOMContentLoaded', manterLogin);
+document.addEventListener('DOMContentLoaded', manterLogin);
+
+
+const modal = document.getElementById("modal");
+
+function abrirModal() {
+    modal.classList.add("ativo");
+}
+
+function fecharModal() {
+    modal.classList.remove("ativo");
+}
+
+// Fechar ao clicar fora do card
+modal.addEventListener("click", function(event) {
+    if (event.target === modal) {
+        fecharModal();
+    }
+});
