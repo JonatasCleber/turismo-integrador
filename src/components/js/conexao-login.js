@@ -27,4 +27,10 @@ botaoSair.addEventListener('click', function () {
   paginaatualizada();
 });
 
+
 paginaatualizada();
+
+document.querySelector('.btnVoltar').addEventListener('click', function(event) {
+    event.preventDefault(); 
+    window.history.back(); 
+});

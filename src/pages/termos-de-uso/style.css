@@ -86,7 +86,6 @@ body {
   gap: 12px;
 }
 
-.btnVoltar,
 .btnEntrar {
   display: inline-flex;
   align-items: center;
@@ -103,6 +102,20 @@ body {
   transition: background-color 0.2s, color 0.2s, border-color 0.2s;
 }
 
+.btnVoltar{  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 24px;
+  border: 1px solid rgb(154, 152, 152);
+  border-radius: 4px;
+  font-family: var(--fonte);
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
 .sair{
   display: inline-flex;
   align-items: center;
