@@ -978,7 +978,7 @@ body:has(.hamburguer:hover) .painel,
     align-items: center;
     z-index: 9999;
 }
-
+/* ------------------------------POP-UP-------------------------------------- */
 .modal-overlay.ativo {
     display: flex;
 }
@@ -990,7 +990,6 @@ body:has(.hamburguer:hover) .painel,
     max-width: 500px;
     border-radius: 15px;
     overflow: hidden;
-
     animation: aparecer 0.3s ease;
 }
 
@@ -1001,7 +1000,6 @@ body:has(.hamburguer:hover) .painel,
     object-fit: cover;
 }
 
-/* Conteúdo */
 .modal-conteudo {
     padding: 25px;
     display: flex;
@@ -1042,7 +1040,6 @@ body:has(.hamburguer:hover) .painel,
     display: flex;
 }
 
-/* Botão fechar */
 .fechar-modal {
     position: absolute;
     top: 5px;
@@ -1059,7 +1056,6 @@ body:has(.hamburguer:hover) .painel,
     cursor: pointer;
 }
 
-/* Animação */
 @keyframes aparecer {
     from {
         opacity: 0;

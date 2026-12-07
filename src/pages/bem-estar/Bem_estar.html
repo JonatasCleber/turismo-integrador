@@ -34,15 +34,15 @@
             </div>
 
             <nav id="menu" class="nav-top" aria-label="Principal">
-          <a href="#especialidades">Categorias</a>
-          <a href="#principais">Principais</a>
-          <a href="#sobre">Como funciona</a>
-          <a href="#redes">Redes sociais</a>
-        </nav>
+                <a href="#categorias-grid">Categorias</a>
+                <a href="#principais">Principais</a>
+                <a href="#sobre">Como funciona</a>
+                <a href="#redes">Redes sociais</a>
+            </nav>
 
             <div class="algumasopc0">
-            <a href="../login/login.html" class="btnEntrar">Entrar</a>
-            <button type="button" class="sair" >Sair</button>
+                <a href="../login/login.html" class="btnEntrar">Entrar</a>
+                <button type="button" class="sair">Sair</button>
             </div>
         </nav>
 
@@ -59,441 +59,420 @@
 
         <form class="pesquisa" role="search" id="formBusca">
             <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
-            <input
-              id="pesquisa"
-              type="search"
-              placeholder="O que você procura? Ex.: pizzaria, pediatria, Lençóis"
-              autocomplete="off"
-            />
+            <input id="pesquisa" type="search" placeholder="O que você procura? Ex.: pizzaria, pediatria, Lençóis"
+                autocomplete="off" />
             <button type="button" onclick="pesquisar()">Buscar</button>
-            </form>
+        </form>
     </Section>
 
-    <section class="s2">
+    <section class="s2" id="categorias-grid">
 
         <div class="filtro-cabecalho">
-                <h2><i>Explore por categoria.</i></h2>
-                <a href="#sobre" class="link-duvidas">
-                    Dúvidas sobre como funciona? <i class="fa-solid fa-arrow-down"></i>
-                </a>
-            </div><br>
+            <h2><i>Explore por categoria.</i></h2>
+            <a href="#sobre" class="link-duvidas">
+                Dúvidas sobre como funciona? <i class="fa-solid fa-arrow-down"></i>
+            </a>
+        </div><br>
 
         <div class="categorias-grid">
             <form action="#lugares">
-            <button onclick="filtrar('esportes')" class="categoria">
-                <i class="fa-solid fa-baseball"></i>
-                <span>Esportes</span>
-            </button>
+                <button onclick="filtrar('esportes')" class="categoria">
+                    <i class="fa-solid fa-baseball"></i>
+                    <span>Esportes</span>
+                </button>
             </form>
 
             <form action="#lugares">
-            <button onclick="filtrar('lazer')" class="categoria">
-                <i class="fa-solid fa-gamepad"></i>
-                <span>Lazer</span>
-            </button>
+                <button onclick="filtrar('lazer')" class="categoria">
+                    <i class="fa-solid fa-gamepad"></i>
+                    <span>Lazer</span>
+                </button>
             </form>
 
             <form action="#lugares">
-            <button onclick="filtrar('academia')" class="categoria">
-                <i class="fa-solid fa-dumbbell"></i>
-                <span>Academia</span>
-            </button>
+                <button onclick="filtrar('academia')" class="categoria">
+                    <i class="fa-solid fa-dumbbell"></i>
+                    <span>Academia</span>
+                </button>
             </form>
 
             <form action="#lugares">
-            <button onclick="filtrar('corpo-e-mente')" class="categoria">
-                <i class="fa-solid fa-brain"></i>
-                <span>Corpo e Mente</span>
-            </button>
+                <button onclick="filtrar('corpo-e-mente')" class="categoria">
+                    <i class="fa-solid fa-brain"></i>
+                    <span>Corpo e Mente</span>
+                </button>
             </form>
 
             <form action="#lugares">
-            <button onclick="filtrar('todos')" class="categoria">
-                <i class="fa-solid fa-list"></i>
-                <span>Ver todos</span>
-            </button>
+                <button onclick="filtrar('todos')" class="categoria">
+                    <i class="fa-solid fa-list"></i>
+                    <span>Ver todos</span>
+                </button>
             </form>
         </div>
     </section>
 
     <section class="lugares" id="lugares">
-            <div class="filtro-cidades" id="filtro-cidades">
-        <h3>Escolha uma cidade</h3>
+        <div class="filtro-cidades" id="filtro-cidades">
+            <h3>Escolha uma cidade</h3>
 
-        <button type="button" class="cidade-btn" onclick="filtrarCidade('todas')">
-            <i class="fa-solid fa-list"></i>
-          Todas as cidades
-        </button>
+            <button type="button" class="cidade-btn" onclick="filtrarCidade('todas')">
+                <i class="fa-solid fa-list"></i>
+                Todas as cidades
+            </button>
 
-        <button type="button" class="cidade-btn" onclick="filtrarCidade('seabra')">
-            <i class="fa-solid fa-location-dot"></i>
-          Seabra
-        </button>
+            <button type="button" class="cidade-btn" onclick="filtrarCidade('seabra')">
+                <i class="fa-solid fa-location-dot"></i>
+                Seabra
+            </button>
 
-        <button type="button" class="cidade-btn" onclick="filtrarCidade('iraquara')">
-            <i class="fa-solid fa-location-dot"></i>
-          Iraquara
-        </button>
+            <button type="button" class="cidade-btn" onclick="filtrarCidade('iraquara')">
+                <i class="fa-solid fa-location-dot"></i>
+                Iraquara
+            </button>
 
-        <button type="button" class="cidade-btn" onclick="filtrarCidade('piatã')">
-            <i class="fa-solid fa-location-dot"></i>
-          Piatã
-        </button>
+            <button type="button" class="cidade-btn" onclick="filtrarCidade('piatã')">
+                <i class="fa-solid fa-location-dot"></i>
+                Piatã
+            </button>
 
-        <button type="button" class="cidade-btn" onclick="filtrarCidade('Itaberaba')">
-            <i class="fa-solid fa-location-dot"></i>
-          Itaberaba
-        </button>
+            <button type="button" class="cidade-btn" onclick="filtrarCidade('Itaberaba')">
+                <i class="fa-solid fa-location-dot"></i>
+                Itaberaba
+            </button>
 
-        <button type="button" class="cidade-btn" onclick="filtrarCidade('ibicoara')">
-            <i class="fa-solid fa-location-dot"></i>
-          Ibicoara
-        </button>
+            <button type="button" class="cidade-btn" onclick="filtrarCidade('ibicoara')">
+                <i class="fa-solid fa-location-dot"></i>
+                Ibicoara
+            </button>
 
-        <button type="button" class="cidade-btn" onclick="filtrarCidade('Lençóis')">
-            <i class="fa-solid fa-location-dot"></i>
-          Lençóis
-        </button>
-      </div>
-
-
-            <div class="lugares-grid">
-
-                <!-- ESPORTES -->
-                <a href="#" class="lugar-card" data-tipo="esportes">
-                    <img src="../../../public/assets/images/bem-estar-img/vivamais.jpg" alt="logo" />
-                    <h3>Espaço Viva +</h3><br>
-                    <span class="especialidade">
-                        <i class="fa-solid fa-baseball"></i>
-                        Esportes
-                    </span>
-
-                    <p class="localizacao">
-                        <i class="fa-solid fa-location-dot"></i>
-                        Seabra
-                    </p>
-                    <button class="agendar" onclick="abrirModal()">
-                        Agendar 
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </button>
-                </a>
-
-                <a href="#" class="lugar-card" data-tipo="esportes">
-                    <img src="../../../public/assets/images/bem-estar-img/askadoi.jpg" alt="logo" />
-                    <h3>ASKADOI</h3><br>
-                    <span class="especialidade">
-                        <i class="fa-solid fa-baseball"></i>
-                        Esportes
-                    </span>
-
-                    <p class="localizacao">
-                        <i class="fa-solid fa-location-dot"></i>
-                        Itaberaba
-                    </p>
-                    <button class="agendar" onclick="abrirModal()">
-                        Agendar
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </button>
-                </a>
-
-                <a href="#" class="lugar-card" data-tipo="esportes">
-                    <img src="../../../public/assets/images/bem-estar-img/sbasports.jpg" alt="logo" />
-                    <h3>SBA Sports</h3>
-                    <span class="especialidade">
-                        <i class="fa-solid fa-baseball"></i>
-                        Esportes
-                    </span>
-
-                    <p class="localizacao">
-                        <i class="fa-solid fa-location-dot"></i>
-                        Seabra
-                    </p>
-                    <button class="agendar" onclick="abrirModal()">
-                        Agendar
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </button>
-                </a>
-                <a href="#" class="lugar-card" data-tipo="esportes">
-                    <img src="../../../public/assets/images/bem-estar-img/crossexperience.jpg" alt="logo" />
-                    <h3>Cross Experience Ibicoara</h3><br>
-
-                    <span class="especialidade">
-                        <i class="fa-solid fa-baseball"></i>
-                        Esportes
-                    </span>
-
-                    <p class="localizacao">
-                        <i class="fa-solid fa-location-dot"></i>
-                        Ibicoara
-                    </p>
-                    <button class="agendar" onclick="abrirModal()">
-                        Agendar
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </button>
-                </a>
-
-                <!-- LAZER -->
-                <a href="#" class="lugar-card" data-tipo="lazer">
-                    <img src="../../../public/assets/images/bem-estar-img/clube.jpg" alt="logo" />
-                    <h3>Clube de campo Seabra</h3><br>
-
-                    <span class="especialidades">
-                        <i class="fa-solid fa-gamepad"></i>
-                        Lazer
-                    </span>
-                    <p class="localizacao">
-                        <i class="fa-solid fa-location-dot"></i>
-                        Seabra
-                    </p>
-                    <button class="agendar" onclick="abrirModal()">
-                        Agendar
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </button>
-                </a>
-
-                <a href="#" class="lugar-card" data-tipo="lazer">
-                    <img src="../../../public/assets/images/bem-estar-img/sitio.jpg" alt="logo" />
-                    <h3>Sitio's Acqua Park</h3><br>
-
-                    <span class="especialidades">
-                        <i class="fa-solid fa-gamepad"></i>
-                        Lazer
-                    </span>
-                    <p class="localizacao">
-                        <i class="fa-solid fa-location-dot"></i>
-                        Itaberaba
-                    </p>
-                    <button class="agendar" onclick="abrirModal()">
-                        Agendar
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </button>
-                </a>
-
-                <a href="#" class="lugar-card" data-tipo="lazer">
-                    <img src="../../../public/assets/images/bem-estar-img/grevilleas.jpg" alt="logo" />
-                    <h3>Recanto das Grevílleas</h3><br>
-
-                    <span class="especialidades">
-                        <i class="fa-solid fa-gamepad"></i>
-                        Lazer
-                    </span>
-                    <p class="localizacao">
-                        <i class="fa-solid fa-location-dot"></i>
-                        Iraquara
-                    </p>
-                    <button class="agendar" onclick="abrirModal()">
-                        Agendar
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </button>
-                </a>
-
-                <a href="#" class="lugar-card" data-tipo="lazer">
-                    <img src="../../../public/assets/images/bem-estar-img/clubepiata.jpg" alt="logo" />
-                    <h3>Clube chapada</h3><br>
-
-                    <span class="especialidades">
-                        <i class="fa-solid fa-gamepad"></i>
-                        Lazer
-                    </span>
-                    <p class="localizacao">
-                        <i class="fa-solid fa-location-dot"></i>
-                        Piatã
-                    </p>
-                    <button class="agendar" onclick="abrirModal()">
-                        Agendar
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </button>
-                </a>
-
-                <!-- ACADEMIAS -->
-                <a href="#" class="lugar-card" data-tipo="academia">
-                    <img src="../../../public/assets/images/bem-estar-img/f2center.jpg" alt="logo" />
-                    <h3>F2 Center Fitness</h3><br>
-
-                    <span class="especialidades">
-                        <i class="fa-solid fa-dumbbell"></i>
-                        Academia
-                    </span>
-                    <p class="localizacao">
-                        <i class="fa-solid fa-location-dot"></i>
-                        Seabra
-                    </p>
-                    <button class="agendar" onclick="abrirModal()">
-                        Agendar
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </button>
-                </a>
-
-                <a href="#" class="lugar-card" data-tipo="academia">
-                    <img src="../../../public/assets/images/bem-estar-img/iron10.jpg" alt="logo" />
-                    <h3>Iron 10 GYM</h3><br>
-
-                    <span class="especialidades">
-                        <i class="fa-solid fa-dumbbell"></i>
-                        Academia
-                    </span>
-                    <p class="localizacao">
-                        <i class="fa-solid fa-location-dot"></i>
-                        Seabra
-                    </p>
-                    <button class="agendar" onclick="abrirModal()">
-                        Agendar
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </button>
-                </a>
-
-                <a href="#" class="lugar-card" data-tipo="academia">
-                    <img src="../../../public/assets/images/bem-estar-img/portofit.jpg" alt="logo" />
-                    <h3>Porto fit</h3><br>
-
-                    <span class="especialidades">
-                        <i class="fa-solid fa-dumbbell"></i>
-                        Academia
-                    </span>
-                    <p class="localizacao">
-                        <i class="fa-solid fa-location-dot"></i>
-                        Seabra
-                    </p>
-                    <button class="agendar" onclick="abrirModal()">
-                        Agendar
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </button>
-                </a>
-
-                <a href="#" class="lugar-card" data-tipo="academia">
-                    <img src="../../../public/assets/images/bem-estar-img/corpusfit.jpg" alt="logo" />
-                    <h3>Corpus fit</h3><br>
-
-                    <span class="especialidades">
-                        <i class="fa-solid fa-dumbbell"></i>
-                        Academia
-                    </span>
-                    <p class="localizacao">
-                        <i class="fa-solid fa-location-dot"></i>
-                        Seabra
-                    </p>
-                    <button class="agendar" onclick="abrirModal()">
-                        Agendar
-                        <i class="fa-solid fa-arrow-right"></i>
-                   </button>
-                </a>
-
-
-                <!-- CORPO E MENTE -->
-                <a href="#" class="lugar-card" data-tipo="corpo-e-mente">
-                    <img src="../../../public/assets/images/bem-estar-img/massoterapia.jpg" alt="logo" />
-                    <h3>Norma Martins Massoterapeuta</h3>
-
-                    <span class="especialidades">
-                        <i class="fa-solid fa-brain"></i>
-                        Corpo e Mente
-                    </span>
-                    <p class="localizacao">
-                        <i class="fa-solid fa-location-dot"></i>
-                        Seabra
-                    </p>
-                    <button class="agendar" onclick="abrirModal()">
-                        Agendar
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </button>
-                </a>
-
-                <a href="#" class="lugar-card" data-tipo="corpo-e-mente">
-                    <img src="../../../public/assets/images/global-img/logo.png" alt="logo" />
-                    <h3>SISA - Massagem & Yoga</h3><br>
-
-                    <span class="especialidades">
-                        <i class="fa-solid fa-brain"></i>
-                        Corpo e mente
-                    </span>
-                    <p class="localizacao">
-                        <i class="fa-solid fa-location-dot"></i>
-                        Lençóis
-                    </p>
-                    <button class="agendar" onclick="abrirModal()">
-                        Agendar
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </button>
-                </a>
-                <a href="#" class="lugar-card" data-tipo="corpo-e-mente">
-                    <img src="../../../public/assets/images/bem-estar-img/geisiana.jpg" alt="logo" />
-                    <h3>Espaço Terapêutico Dra Geisiana Landulfo</h3>
-
-                    <span class="especialidades">
-                        <i class="fa-solid fa-brain"></i>
-                        Corpo e mente
-                    </span>
-                    <p class="localizacao">
-                        <i class="fa-solid fa-location-dot"></i>
-                        Itaberaba
-                    </p>
-                    <button class="agendar" onclick="abrirModal()">
-                        Agendar
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </button>
-                </a>
-                <a href="#" class="lugar-card" data-tipo="corpo-e-mente">
-                    <img src="../../../public/assets/images/global-img/logo.png" alt="logo" />
-                    <h3>Psicóloga Angélica Nunes</h3><br>
-
-                    <span class="especialidades">
-                        <i class="fa-solid fa-brain"></i>
-                        Corpo e mente
-                    </span>
-                    <p class="localizacao">
-                        <i class="fa-solid fa-location-dot"></i>
-                        Iraquara
-                    </p>
-                    <button class="agendar" onclick="abrirModal()">
-                        Agendar
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </button>
-                </a>
-            </div>
-
-            <div class="modal-overlay" id="modal">
-<!-- ======================================POP UP========================================= -->
-    <div class="modal-card">
-
-        <button class="fechar-modal" onclick="fecharModal()">
-            &times;
-        </button>
-        <div class="modal-conteudo">
-           <img src="../../../public/assets/images/bem-estar-img/f2center.jpg" alt="logo" />
-                    <h3>F2 Center Fitness</h3><br>
-
-                    <p> 
-                        A F2 Center Fitness é uma academia em
-                         Seabra que oferece 
-                        estrutura para musculação e atividades físicas.
-                     </p>
-
-                    <span class="especialidades">
-                        <i class="fa-solid fa-dumbbell"></i>
-                        Academia
-                    </span>
-                    <p class="localizacao">
-                        <i class="fa-solid fa-location-dot"></i>
-                        Seabra
-                    </p>
-                    
-            <a href="#whatsapp" class="btn-agendar">
-                <i class="fa-brands fa-whatsapp"></i>
-                whatsapp
-            </a>
-            <a href="#instagram" class="btn-agendar">
-                <i class="fa-brands fa-instagram"></i>
-                instagram
-            </a>
+            <button type="button" class="cidade-btn" onclick="filtrarCidade('Lençóis')">
+                <i class="fa-solid fa-location-dot"></i>
+                Lençóis
+            </button>
         </div>
 
-    </div>
 
-</div>
-<!-- ======================================POP UP========================================= -->
-        </section>
+        <div class="lugares-grid">
 
-    <section class="principais-escolhas">
+            <!-- ESPORTES -->
+            <div href="" class="lugar-card" data-tipo="esportes">
+                <img src="../../../public/assets/images/bem-estar-img/vivamais.jpg" alt="logo" />
+                <h3>Espaço Viva +</h3><br>
+                <span class="especialidade">
+                    <i class="fa-solid fa-baseball"></i>
+                    Esportes
+                </span>
+
+                <p class="localizacao">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Seabra
+                </p>
+                <button class="agendar" onclick="abrirModal()">
+                    Ver mais
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+
+            <div href="#" class="lugar-card" data-tipo="esportes">
+                <img src="../../../public/assets/images/bem-estar-img/askadoi.jpg" alt="logo" />
+                <h3>ASKADOI</h3><br>
+                <span class="especialidade">
+                    <i class="fa-solid fa-baseball"></i>
+                    Esportes
+                </span>
+
+                <p class="localizacao">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Itaberaba
+                </p>
+                <button class="agendar" onclick="abrirModal()">
+                    Ver mais
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+
+            <div href="#" class="lugar-card" data-tipo="esportes">
+                <img src="../../../public/assets/images/bem-estar-img/sbasports.jpg" alt="logo" />
+                <h3>SBA Sports</h3>
+                <span class="especialidade">
+                    <i class="fa-solid fa-baseball"></i>
+                    Esportes
+                </span>
+
+                <p class="localizacao">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Seabra
+                </p>
+                <button class="agendar" onclick="abrirModal()">
+                    Ver mais
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+            <div href="#" class="lugar-card" data-tipo="esportes">
+                <img src="../../../public/assets/images/bem-estar-img/crossexperience.jpg" alt="logo" />
+                <h3>Cross Experience Ibicoara</h3><br>
+
+                <span class="especialidade">
+                    <i class="fa-solid fa-baseball"></i>
+                    Esportes
+                </span>
+
+                <p class="localizacao">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Ibicoara
+                </p>
+                <button class="agendar" onclick="abrirModal()">
+                    Ver mais
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+
+            <!-- LAZER -->
+            <div href="#" class="lugar-card" data-tipo="lazer">
+                <img src="../../../public/assets/images/bem-estar-img/clube.jpg" alt="logo" />
+                <h3>Clube de campo Seabra</h3><br>
+
+                <span class="especialidades">
+                    <i class="fa-solid fa-gamepad"></i>
+                    Lazer
+                </span>
+                <p class="localizacao">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Seabra
+                </p>
+                <button class="agendar" onclick="abrirModal()">
+                    Ver mais
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+
+            <div href="#" class="lugar-card" data-tipo="lazer">
+                <img src="../../../public/assets/images/bem-estar-img/sitio.jpg" alt="logo" />
+                <h3>Sitio's Acqua Park</h3><br>
+
+                <span class="especialidades">
+                    <i class="fa-solid fa-gamepad"></i>
+                    Lazer
+                </span>
+                <p class="localizacao">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Itaberaba
+                </p>
+                <button class="agendar" onclick="abrirModal()">
+                    Ver mais
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+
+            <div href="#" class="lugar-card" data-tipo="lazer">
+                <img src="../../../public/assets/images/bem-estar-img/grevilleas.jpg" alt="logo" />
+                <h3>Recanto das Grevílleas</h3><br>
+
+                <span class="especialidades">
+                    <i class="fa-solid fa-gamepad"></i>
+                    Lazer
+                </span>
+                <p class="localizacao">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Iraquara
+                </p>
+                <button class="agendar" onclick="abrirModal()">
+                    Ver mais
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+
+            <div href="#" class="lugar-card" data-tipo="lazer">
+                <img src="../../../public/assets/images/bem-estar-img/clubepiata.jpg" alt="logo" />
+                <h3>Clube chapada</h3><br>
+
+                <span class="especialidades">
+                    <i class="fa-solid fa-gamepad"></i>
+                    Lazer
+                </span>
+                <p class="localizacao">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Piatã
+                </p>
+                <button class="agendar" onclick="abrirModal()">
+                    Ver mais
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+
+            <!-- ACADEMIAS -->
+            <div class="lugar-card" data-tipo="academia">
+                <img src="../../../public/assets/images/bem-estar-img/f2center.jpg" alt="logo" />
+                <h3>F2 Center Fitness</h3><br>
+
+                <span class="especialidades">
+                    <i class="fa-solid fa-dumbbell"></i>
+                    Academia
+                </span>
+                <p class="localizacao">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Seabra
+                </p>
+                <button class="agendar">
+                    Ver mais
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+
+            <div href="#" class="lugar-card" data-tipo="academia">
+                <img src="../../../public/assets/images/bem-estar-img/iron10.jpg" alt="logo" />
+                <h3>Iron 10 GYM</h3><br>
+
+                <span class="especialidades">
+                    <i class="fa-solid fa-dumbbell"></i>
+                    Academia
+                </span>
+                <p class="localizacao">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Seabra
+                </p>
+                <button class="agendar">
+                    Ver mais
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+
+            <div href="#" class="lugar-card" data-tipo="academia">
+                <img src="../../../public/assets/images/bem-estar-img/portofit.jpg" alt="logo" />
+                <h3>Porto fit</h3><br>
+
+                <span class="especialidades">
+                    <i class="fa-solid fa-dumbbell"></i>
+                    Academia
+                </span>
+                <p class="localizacao">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Seabra
+                </p>
+                <button class="agendar">
+                    Ver mais
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+
+            <div href="#" class="lugar-card" data-tipo="academia">
+                <img src="../../../public/assets/images/bem-estar-img/corpusfit.jpg" alt="logo" />
+                <h3>Corpus fit</h3><br>
+
+                <span class="especialidades">
+                    <i class="fa-solid fa-dumbbell"></i>
+                    Academia
+                </span>
+                <p class="localizacao">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Seabra
+                </p>
+                <button class="agendar">
+                    Ver mais
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+
+
+            <!-- CORPO E MENTE -->
+            <div href="#" class="lugar-card" data-tipo="corpo-e-mente">
+                <img src="../../../public/assets/images/bem-estar-img/massoterapia.jpg" alt="logo" />
+                <h3>Norma Martins Massoterapeuta</h3>
+
+                <span class="especialidades">
+                    <i class="fa-solid fa-brain"></i>
+                    Corpo e Mente
+                </span>
+                <p class="localizacao">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Seabra
+                </p>
+                <button class="agendar">
+                    Ver mais
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+
+            <div href="#" class="lugar-card" data-tipo="corpo-e-mente">
+                <img src="../../../public/assets/images/global-img/logo.png" alt="logo" />
+                <h3>SISA - Massagem & Yoga</h3><br>
+
+                <span class="especialidades">
+                    <i class="fa-solid fa-brain"></i>
+                    Corpo e mente
+                </span>
+                <p class="localizacao">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Lençóis
+                </p>
+                <button class="agendar">
+                    Ver mais
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+            <div href="#" class="lugar-card" data-tipo="corpo-e-mente">
+                <img src="../../../public/assets/images/bem-estar-img/geisiana.jpg" alt="logo" />
+                <h3>Espaço Terapêutico Dra Geisiana Landulfo</h3>
+
+                <span class="especialidades">
+                    <i class="fa-solid fa-brain"></i>
+                    Corpo e mente
+                </span>
+                <p class="localizacao">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Itaberaba
+                </p>
+                <button class="agendar">
+                    Ver mais
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+            <div href="#" class="lugar-card" data-tipo="corpo-e-mente">
+                <img src="../../../public/assets/images/global-img/logo.png" alt="logo" />
+                <h3>Psicóloga Angélica Nunes</h3><br>
+
+                <span class="especialidades">
+                    <i class="fa-solid fa-brain"></i>
+                    Corpo e mente
+                </span>
+                <p class="localizacao">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Iraquara
+                </p>
+                <button class="agendar">
+                    Ver mais
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="modal-overlay" id="modal">
+            <div class="modal-card">
+                <button class="fechar-modal" onclick="fecharModal()">&times;</button>
+
+                <div class="modal-conteudo">
+                    <img id="modal-img" alt="">
+                    <h3 id="modal-titulo"></h3>
+                    <p id="modal-descricao"></p>
+                    <span class="especialidades" id="modal-especialidade"></span>
+                    <p class="localizacao" id="modal-localizacao"></p>
+
+                    <a id="modal-whatsapp" class="btn-agendar" target="_blank">
+                        <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                    </a>
+                    <a id="modal-instagram" class="btn-agendar" target="_blank">
+                        <i class="fa-brands fa-instagram"></i> Instagram
+                    </a>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- ======================================POP UP========================================= -->
+    </section>
+
+    <section class="principais-escolhas" id="principais">
         <div class="mais-vistos">
             <h2>
                 <i>Principais escolhas.</i>
@@ -559,7 +538,8 @@
 
 
             <div class="servico">
-                <img class="numero" src="../../../public/assets/images/bem-estar-img/clubedecampo.png" alt="Clube de campo Seabra">
+                <img class="numero" src="../../../public/assets/images/bem-estar-img/clubedecampo.png"
+                    alt="Clube de campo Seabra">
 
                 <div class="nome-servico">
                     <h3>Clube de campo Seabra</h3>
@@ -570,7 +550,8 @@
 
 
             <div class="servico">
-                <img class="numero" src="../../../public/assets/images/bem-estar-img/norma.png" alt="Norma Martins Massoterapeuta">
+                <img class="numero" src="../../../public/assets/images/bem-estar-img/norma.png"
+                    alt="Norma Martins Massoterapeuta">
 
                 <div class="nome-servico">
                     <h3>Norma Martins Massoterapeuta</h3>
@@ -654,7 +635,7 @@
         </div>
     </section>
 
-    <footer class="rodape">
+    <footer class="rodape" id="redes">
         <div class="rodape-conteudo">
 
             <section class="rodape-marca">
@@ -665,13 +646,14 @@
 
             <nav class="rodape-navegacao" aria-label="Categorias">
                 <h3>Categorias</h3>
-          <ul>
-            <li><a href="../beleza/index.html">Beleza</a></li>
-            <li><a href="../bem-estar/Bem_estar.html">Bem-estar</a></li>
-            <li><a href="../saude/index.html">Saúde</a></li>
-            <li><a href="../gastronomia/index.html">Gastronomia</a></li>
-            <li><a href="../turismo/index.html">Turismo</a><li>
-          </ul>
+                <ul>
+                    <li><a href="../beleza/index.html">Beleza</a></li>
+                    <li><a href="../bem-estar/Bem_estar.html">Bem-estar</a></li>
+                    <li><a href="../saude/index.html">Saúde</a></li>
+                    <li><a href="../gastronomia/index.html">Gastronomia</a></li>
+                    <li><a href="../turismo/index.html">Turismo</a>
+                    <li>
+                </ul>
             </nav>
 
             <nav class="rodape-navegacao" aria-label="Institucional">
@@ -679,7 +661,7 @@
 
                 <ul>
                     <li><a href="#">Sobre nós</a></li>
-                    <li><a href="https://www.instagram.com/portal.mandacaru/">Contato</a></li>
+                    <li><a href="https://www.instagram.com/proj.mandacaru/">Contato</a></li>
                     <li><a href="../login/login.html">Seja um parceiro</a></li>
                 </ul>
             </nav>
@@ -688,11 +670,11 @@
                 <h3>Redes sociais</h3>
 
                 <div class="redes-sociais">
-                    <a href="https://www.instagram.com/portal.mandacaru/" target="_blank" rel="noopener noreferrer">
+                    <a href="https://www.instagram.com/mandacaru_portal/" target="_blank" rel="noopener noreferrer">
                         <img src="../../../public/assets/images/global-img/instagram.png" alt="Instagram">
                     </a>
 
-                    <a href="https://www.facebook.com/profile.php?id=61597200815232" target="_blank" rel="noopener noreferrer">
+                    <a href="https://www.facebook.com/mandacaru_portal" target="_blank" rel="noopener noreferrer">
                         <img src="../../../public/assets/images/global-img/facebook.png" alt="Facebook">
                     </a>
 
@@ -711,9 +693,9 @@
     </footer>
     <script src="../../components/js/conexao-login.js"></script>
 
-<script src="src/script.js"></script>
+    <script src="src/script.js"></script>
 
-<script src="../../../public/src/pesquisar.js" defer></script>
+    <script src="../../../public/src/pesquisar.js" defer></script>
 
 
 

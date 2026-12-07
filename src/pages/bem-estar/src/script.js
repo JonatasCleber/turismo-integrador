@@ -86,8 +86,6 @@ function filtrar(pedido) {
 
 
 
-
-
 // Filtrar cidade
 document.querySelector('#filtro-cidades').classList.add('ativo');
 
@@ -102,26 +100,33 @@ function filtrarCidade(cidade) {
   });
 }
 
-// aqui é so pra mostrar uma especialidade expecifica logo de cara, fique de boa
 window.addEventListener('DOMContentLoaded', () => {
   filtrar('academia');
 });
 
-document.addEventListener('DOMContentLoaded', manterLogin);
-
 
 const modal = document.getElementById("modal");
 
-function abrirModal() {
-    modal.classList.add("ativo");
-}
+document.querySelectorAll(".agendar").forEach(botao => {
+    botao.addEventListener("click", () => {
+        const card = botao.closest(".lugar-card");
+
+        document.getElementById("modal-img").src = card.querySelector("img").src;
+        document.getElementById("modal-titulo").textContent = card.querySelector("h3").textContent;
+        document.getElementById("modal-descricao").textContent = card.dataset.descricao;
+        document.getElementById("modal-especialidade").innerHTML = card.querySelector(".especialidade, .especialidades").innerHTML;
+        document.getElementById("modal-localizacao").innerHTML = card.querySelector(".localizacao").innerHTML;
+        document.getElementById("modal-whatsapp").href = card.dataset.whatsapp;
+        document.getElementById("modal-instagram").href = card.dataset.instagram;
+
+        modal.classList.add("ativo");
+    });
+});
 
 function fecharModal() {
     modal.classList.remove("ativo");
 }
 
-modal.addEventListener("click", function(event) {
-    if (event.target === modal) {
-        fecharModal();
-    }
+modal.addEventListener("click", e => {
+    if (e.target === modal) fecharModal();
 });
