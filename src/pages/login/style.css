@@ -5,13 +5,23 @@
 }
 body {
 background: linear-gradient(
-  135deg,
-  rgb(17, 17, 17),
-  rgb(44, 45, 44)
-);
+    180deg,
+    #412c1e 0%,
+    #7a4a35 38%,
+    #c66b45 72%,
+    #d8b879 100%
+  );
 
-
+  overflow: hidden;
 }
+
+svg {
+    position: absolute;
+    z-index: -1;
+    width: 100vw;
+    transform: translateY(33%);
+}
+
 .logo {
     width: 150px;
     height: auto;
@@ -28,11 +38,14 @@ header {
     width: 100%;
     z-index: 1000;
 }
-.hero{
-    min-height: 100vh;
+.hero {
+    width: 100vw;
+    height: 100vh;
     display: flex;
     align-items: center;
-    justify-content: center;    
+    justify-content: center;
+    overflow: hidden; 
+    
 }
 .hero h1 {
     position: relative;
