@@ -24,67 +24,67 @@ body {
 }
 
 .pesquisa {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-top: 32px;
-  background: #ffffff;
-  border-radius: 14px;
-  padding: 8px 8px 8px 18px;
-  max-width: 600px;
-  box-shadow: rgba(65, 44, 30, 0.12);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 32px;
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 8px 8px 8px 18px;
+    max-width: 600px;
+    box-shadow: rgba(65, 44, 30, 0.12);
 }
 
 .pesquisa i {
-  color: #c66b45;
+    color: #c66b45;
 }
 
 .pesquisa input {
-  flex: 1;
-  min-width: 0;
-  border: 0;
-  outline: 0;
-  font: inherit;
-  font-size: 1rem;
-  padding: 10px 4px;
-  background: transparent;
-  color: #1F2634;
+    flex: 1;
+    min-width: 0;
+    border: 0;
+    outline: 0;
+    font: inherit;
+    font-size: 1rem;
+    padding: 10px 4px;
+    background: transparent;
+    color: #1F2634;
 }
 
 .pesquisa button {
-  border: 0;
-  cursor: pointer;
-  font: inherit;
-  color: #ffffff;
-  background: #5a3e2a;
-  padding: 11px 24px;
-  border-radius: 10px;
-  transition: background 0.2s;
+    border: 0;
+    cursor: pointer;
+    font: inherit;
+    color: #ffffff;
+    background: #5a3e2a;
+    padding: 11px 24px;
+    border-radius: 10px;
+    transition: background 0.2s;
 }
 
 .pesquisa button:hover {
-  background: #b25d36;
+    background: #b25d36;
 }
 
 .nav-top {
-  display: flex;
-  align-items: center;
-  gap: 25px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
 }
 
 .nav-top:last-child {
-  padding: 0 20px;
+    padding: 0 20px;
 }
 
 .nav-top a {
-  color: #dbcaa9;
-  font-size: 1.05rem;
-  transition: color 0.2s;
-  text-decoration: none;
+    color: #dbcaa9;
+    font-size: 1.05rem;
+    transition: color 0.2s;
+    text-decoration: none;
 }
 
 .nav-top a:hover {
-  color: white;
+    color: white;
 }
 
 
@@ -108,10 +108,11 @@ body {
     display: block;
     flex-shrink: 0;
 }
-.sair{
+
+.sair {
     display: none;
-  margin-right: 14px;
-  margin-right: 10px;
+    margin-right: 14px;
+    margin-right: 10px;
     display: inline-block;
     padding: 10px 16px;
     text-decoration: none;
@@ -120,12 +121,13 @@ body {
     color: var(--branco-cards);
     background-color: transparent;
     transition: 0.2s;
-  border: none;
+    border: none;
 }
 
 .sair:hover {
-  background-color:#362318;
+    background-color: #362318;
 }
+
 .btnEntrar {
     margin-right: 10px;
     display: inline-block;
@@ -218,8 +220,8 @@ body:has(.hamburguer:hover) .painel,
     display: flex;
     flex-direction: column;
     width: 100%;
-    min-height: 100vh;
-    padding: 200px 60px 80px;
+    min-height: 600px;
+    padding: 80px 6% 0;
     background-image: url(../../../public/assets/images/turismo-img/fundo.png);
     min-height: 100vh;
     background-size: cover;
@@ -437,10 +439,12 @@ body:has(.hamburguer:hover) .painel,
     position: relative;
     z-index: 1;
 }
-#img2j{
+
+#img2j {
     scale: 1.2;
     background-color: #2f3b30;
 }
+
 .mais-vistos {
     text-align: center;
     max-width: 700px;
@@ -565,7 +569,7 @@ body:has(.hamburguer:hover) .painel,
     font-size: 0.8rem;
     font-weight: 600;
     letter-spacing: 2px;
-    text-transform: uppercase; 
+    text-transform: uppercase;
     margin-bottom: 10px;
 }
 
@@ -587,8 +591,8 @@ body:has(.hamburguer:hover) .painel,
 
 .carrosel-track {
     display: flex;
-    gap: 30px; 
-    transition: transform 0.4s ease-in-out; 
+    gap: 30px;
+    transition: transform 0.4s ease-in-out;
 }
 
 
@@ -597,7 +601,7 @@ body:has(.hamburguer:hover) .painel,
     background-color: #f1e9d8;
     border-radius: 12px;
     overflow: hidden;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3); 
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
     padding-bottom: 15px;
     border: solid 1px var(--marrom-escuro-cabecalho);
 }
@@ -606,7 +610,7 @@ body:has(.hamburguer:hover) .painel,
 .conte img {
     width: 100%;
     height: 150px;
-    object-fit: cover; 
+    object-fit: cover;
     border-bottom: solid 1px var(--marrom-escuro-cabecalho);
     background: linear-gradient(to top right, #0044ff, #ff00b3);
     border-radius: 7px;
@@ -637,14 +641,15 @@ body:has(.hamburguer:hover) .painel,
 }
 
 
-#prev, #next {
-    position: relative; 
-    background: linear-gradient(to top left, #412c1e, #c4a567); 
+#prev,
+#next {
+    position: relative;
+    background: linear-gradient(to top left, #412c1e, #c4a567);
     color: white;
     border: none;
     padding: 4px 12px;
     cursor: pointer;
-    border-radius: 40%; 
+    border-radius: 40%;
     font-size: 1rem;
     transition: 0.3s;
     left: 48%;
@@ -652,8 +657,10 @@ body:has(.hamburguer:hover) .painel,
     box-shadow: 0 7px 10px rgba(0, 0, 0, 0.3);
 }
 
-#prev:hover, #next:hover {
-    background: linear-gradient(to bottom right, #412c1e, #c4a567);; 
+#prev:hover,
+#next:hover {
+    background: linear-gradient(to bottom right, #412c1e, #c4a567);
+    ;
 }
 
 .como-funciona {
@@ -823,6 +830,7 @@ body:has(.hamburguer:hover) .painel,
     align-items: center;
     z-index: 9999;
 }
+
 /* ------------------------------POP-UP-------------------------------------- */
 .modal-overlay.ativo {
     display: flex;
@@ -864,18 +872,22 @@ body:has(.hamburguer:hover) .painel,
     border-radius: 10px;
     text-align: center;
 }
+
 .modal-conteudo a:hover {
     background-color: #865e41;
 }
+
 .modal-conteudo h3 {
     font-size: 1.5rem;
     color: #352418;
 }
+
 .modal-conteudo p {
     font-size: 1rem;
     color: black;
     line-height: 1.5;
 }
+
 .modal-conteudo span {
     align-self: flex-start;
     padding: 5px 8px;

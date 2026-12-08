@@ -34,15 +34,16 @@
             </div>
 
             <nav id="menu" class="nav-top" aria-label="Principal">
-                <a href="#categorias">Categorias</a>
+                <a href="#especialidades">Categorias</a>
                 <a href="#principais">Principais</a>
                 <a href="#sobre">Como funciona</a>
-                <a href="#redes">Redes sociais</a>
+                <a href="#rodape">Redes sociais</a>
             </nav>
-            <div class="algumasopc0">
-                <a href="../login/login.html" class="btnEntrar">Entrar</a>
-                <button type="button" class="sair">Sair</button>
-            </div>
+     
+        <div class="algumasopc0">
+            <a href="../login/login.html" class="btnEntrar">Entrar</a>
+            <button type="button" class="sair">Sair</button>
+        </div>
         </nav>
 
     </header>
@@ -122,48 +123,48 @@
 
         <section class="lugares" id="lugares">
             <div class="filtro-cidades" id="filtro-cidades">
-        <h3>Escolha uma cidade</h3>
+                <h3>Escolha uma cidade</h3>
 
-        <button type="button" class="cidade-btn" onclick="filtrarCidade('todas')">
-          <i class="fa-solid fa-list"></i>
-          Todas as cidades
-        </button>
+                <button type="button" class="cidade-btn" onclick="filtrarCidade('todas')">
+                    <i class="fa-solid fa-list"></i>
+                    Todas as cidades
+                </button>
 
-        <button type="button" class="cidade-btn" onclick="filtrarCidade('Seabra')">
-          <i class="fa-solid fa-location-dot"></i>
-          Seabra
-        </button>
+                <button type="button" class="cidade-btn" onclick="filtrarCidade('Seabra')">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Seabra
+                </button>
 
-        <button type="button" class="cidade-btn" onclick="filtrarCidade('Iraquara')">
-          <i class="fa-solid fa-location-dot"></i>
-          Iraquara
-        </button>
+                <button type="button" class="cidade-btn" onclick="filtrarCidade('Iraquara')">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Iraquara
+                </button>
 
-        <button type="button" class="cidade-btn" onclick="filtrarCidade('Mucugê')">
-          <i class="fa-solid fa-location-dot"></i>
-          Mucugê
-        </button>
+                <button type="button" class="cidade-btn" onclick="filtrarCidade('Mucugê')">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Mucugê
+                </button>
 
-        <button type="button" class="cidade-btn" onclick="filtrarCidade('Piatã')">
-          <i class="fa-solid fa-location-dot"></i>
-          Piatã
-        </button>
+                <button type="button" class="cidade-btn" onclick="filtrarCidade('Piatã')">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Piatã
+                </button>
 
-        <button type="button" class="cidade-btn" onclick="filtrarCidade('Ruy Barbosa')">
-          <i class="fa-solid fa-location-dot"></i>
-          Ruy Barbosa
-        </button>
+                <button type="button" class="cidade-btn" onclick="filtrarCidade('Ruy Barbosa')">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Ruy Barbosa
+                </button>
 
-        <button type="button" class="cidade-btn" onclick="filtrarCidade('Palmeiras')">
-          <i class="fa-solid fa-location-dot"></i>
-          Palmeiras
-        </button>
+                <button type="button" class="cidade-btn" onclick="filtrarCidade('Palmeiras')">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Palmeiras
+                </button>
 
-        <button type="button" class="cidade-btn" onclick="filtrarCidade('Lençois')">
-          <i class="fa-solid fa-location-dot"></i>
-          Lençois
-        </button>
-      </div>
+                <button type="button" class="cidade-btn" onclick="filtrarCidade('Lençois')">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Lençois
+                </button>
+            </div>
 
             <div class="lugares-grid">
                 <a href="#" class="lugar-card" data-tipo="cafe">
@@ -527,28 +528,28 @@
 
             </div>
             <div class="modal-overlay" id="modal">
-            <div class="modal-card">
-                <button class="fechar-modal" onclick="fecharModal()">&times;</button>
+                <div class="modal-card">
+                    <button class="fechar-modal" onclick="fecharModal()">&times;</button>
 
-                <div class="modal-conteudo">
-                    <img id="modal-img" alt="">
-                    <h3 id="modal-titulo"></h3>
-                    <p id="modal-descricao"></p>
-                    <span class="especialidades" id="modal-especialidade"></span>
-                    <p class="localizacao" id="modal-localizacao"></p>
+                    <div class="modal-conteudo">
+                        <img id="modal-img" alt="">
+                        <h3 id="modal-titulo"></h3>
+                        <p id="modal-descricao"></p>
+                        <span class="especialidades" id="modal-especialidade"></span>
+                        <p class="localizacao" id="modal-localizacao"></p>
 
-                    <a id="modal-whatsapp" class="btn-agendar" target="_blank">
-                        <i class="fa-brands fa-whatsapp"></i> WhatsApp
-                    </a>
-                    <a id="modal-instagram" class="btn-agendar" target="_blank">
-                        <i class="fa-brands fa-instagram"></i> Instagram
-                    </a>
+                        <a id="modal-whatsapp" class="btn-agendar" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                        </a>
+                        <a id="modal-instagram" class="btn-agendar" target="_blank">
+                            <i class="fa-brands fa-instagram"></i> Instagram
+                        </a>
+                    </div>
                 </div>
             </div>
-        </div>
         </section>
 
-        <section class="principais-escolhas" id="principais">
+        <section class="principais-escolhas">
 
             <div class="mais-vistos">
                 <h2>
@@ -696,7 +697,7 @@
 
                 </nav>
 
-                <section class="rodape-redes">
+                <section class="rodape-redes" id="rodape">
                     <h3>Redes sociais</h3>
 
                     <div class="redes-sociais" id="redes">
