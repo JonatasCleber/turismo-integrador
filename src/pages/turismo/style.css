@@ -221,7 +221,7 @@ body:has(.hamburguer:hover) .painel,
     flex-direction: column;
     width: 100%;
     min-height: 600px;
-    padding: 80px 6% 0;
+    padding: 200px 60px 80px;
     background-image: url(../../../public/assets/images/turismo-img/fundo.png);
     min-height: 100vh;
     background-size: cover;
