@@ -37,7 +37,7 @@ html {
 }
 
 body {
-    background: linear-gradient(180deg, #F5F8FD 0%, #E9EFF9 50%, #C9DDF8 100%);
+    background: var(--cor-fundo);
     background-attachment: fixed;
     color: var(--cor-texto)
 }
