@@ -416,6 +416,8 @@ body:has(.hamburguer:hover) .painel,
     background-color: var(--marrom-escuro-cabecalho);
     color: var(--creme-fundo-principal);
     border-radius: 10px;
+    border: solid 1px var(--marrom-escuro-conteudo);
+    cursor: pointer;
 }
 
 .agendar:hover {
@@ -808,4 +810,107 @@ body:has(.hamburguer:hover) .painel,
     margin-top: 30px;
     padding-top: 20px;
     text-align: center;
+}
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+/* ------------------------------POP-UP-------------------------------------- */
+.modal-overlay.ativo {
+    display: flex;
+}
+
+.modal-card {
+    position: relative;
+    background: white;
+    width: 90%;
+    max-width: 500px;
+    border-radius: 15px;
+    overflow: hidden;
+    animation: aparecer 0.3s ease;
+}
+
+
+.modal-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: solid 2px var(--marrom-escuro-conteudo);
+}
+
+.modal-conteudo {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    background-color: #865839ad;
+    border: solid 2px var(--marrom-escuro-conteudo);
+}
+
+.modal-conteudo a {
+    text-decoration: none;
+    color: white;
+    background-color: var(--marrom-escuro-conteudo);
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+.modal-conteudo a:hover {
+    background-color: #865e41;
+}
+.modal-conteudo h3 {
+    font-size: 1.5rem;
+    color: #352418;
+}
+.modal-conteudo p {
+    font-size: 1rem;
+    color: black;
+    line-height: 1.5;
+}
+.modal-conteudo span {
+    align-self: flex-start;
+    padding: 5px 8px;
+    background-color: #865839ad;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    gap: 5px;
+    display: flex;
+    color: BLACK;
+}
+
+.fechar-modal {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: black;
+    border: none;
+    border-radius: 50%;
+    color: white;
+    width: 20px;
+    height: 20px;
+
+    font-size: 20px;
+    cursor: pointer;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
 }
