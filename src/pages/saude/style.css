@@ -1181,6 +1181,7 @@ body:has(.hamburguer:hover) .painel,
     margin-top: 5px;
     background-color: var(--cor-primaria-escura);
     border-radius: 10px;
+    border: 1px solid var(--cor-foco);
     width: 100%;
     text-align: center;
     color: white;
@@ -1581,27 +1582,27 @@ body:has(.hamburguer:hover) .painel,
 .modal-conteudo a {
     text-decoration: none;
     color: white;
-    background-color: #264138;
+    background-color: var(--cor-primaria-escura);
     padding: 10px 20px;
     border-radius: 10px;
     text-align: center;
 }
 .modal-conteudo a:hover {
-    background-color: #3b6456;
+    background-color: var(--cor-primaria);
 }
 .modal-conteudo h2 {
     font-size: 1.5rem;
-    color: #162b1d;
+    color: var(--cor-texto);
 }
 .modal-conteudo p {
     font-size: 1rem;
-    color: #162b1d;
+    color: var(--cor-texto);
     line-height: 1.5;
 }
 .modal-conteudo span {
     align-self: flex-start;
-    padding: 3px 8px;
-    background-color: var(--cor-destaque);
+    padding: 5px 8px;
+    background-color: var(--cor-foco);
     border-radius: 6px;
     font-size: 0.85rem;
     font-weight: 600;
@@ -1614,7 +1615,7 @@ body:has(.hamburguer:hover) .painel,
     top: 5px;
     right: 5px;
 
-    background: #1a2c26;
+    background: var(--cor-primaria-escura);
     border: none;
     border-radius: 50%;
     color: white;
