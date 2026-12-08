@@ -66,7 +66,7 @@
     </section>
     <section id="filtro-beleza" class="filtro-beleza">
 
-       <div class="filtro-cabecalho">
+      <div class="filtro-cabecalho">
         <h2><i>Explore por categoria.</i></h2>
         <a href="#sobre" class="link-duvidas">
           Dúvidas sobre como funciona? <i class="fa-solid fa-arrow-down"></i>
@@ -120,11 +120,47 @@
         </button>
       </div>
     </section>
+    <section class="lugares" id="selecao-cidades">
+      <div class="filtro-cidades" id="filtro-cidades">
+        <h3>Escolha uma cidade</h3>
 
-    </div>
-    </section>
+        <button type="button" class="cidade-btn" onclick="filtrarCidade('todas')">
+          <i class="fa-solid fa-list"></i>
+          Todas as cidades
+        </button>
 
-    <section class="lugares" id="lugares">
+        <button type="button" class="cidade-btn" onclick="filtrarCidade('Seabra')">
+          <i class="fa-solid fa-location-dot"></i>
+          Seabra
+        </button>
+
+        <button type="button" class="cidade-btn" onclick="filtrarCidade('Iraquara')">
+          <i class="fa-solid fa-location-dot"></i>
+          Iraquara
+        </button>
+
+        <button type="button" class="cidade-btn" onclick="filtrarCidade('Mucugê')">
+          <i class="fa-solid fa-location-dot"></i>
+          Mucugê
+        </button>
+
+        <button type="button" class="cidade-btn" onclick="filtrarCidade('Itaberaba')">
+          <i class="fa-solid fa-location-dot"></i>
+          Itaberaba
+        </button>
+
+        <button type="button" class="cidade-btn" onclick="filtrarCidade('Ruy Barbosa')">
+          <i class="fa-solid fa-location-dot"></i>
+          Ruy Barbosa
+        </button>
+
+        <button type="button" class="cidade-btn" onclick="filtrarCidade('Catité')">
+          <i class="fa-solid fa-location-dot"></i>
+          Catité
+        </button>
+
+      </div>
+
       <div class="lugares-grid">
         <a href="#" class="lugar-card" data-tipo="salao">
           <img src="../../../public/assets/ImgConteudo/Beleza img/Salao de beleza/" alt="CN Studio de Beleza" />
