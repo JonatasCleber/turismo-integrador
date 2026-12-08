@@ -34,14 +34,14 @@
             </div>
 
             <nav id="menu" class="nav-top" aria-label="Principal">
-          <a href="#especialidades">Categorias</a>
-          <a href="#principais">Principais</a>
-          <a href="#sobre">Como funciona</a>
-          <a href="#redes">Redes sociais</a>
-        </nav>
-        <div class="algumasopc0">
-            <a href="../login/login.html" class="btnEntrar">Entrar</a>
-            <button type="button" class="sair" >Sair</button>
+                <a href="#especialidades">Categorias</a>
+                <a href="#principais">Principais</a>
+                <a href="#sobre">Como funciona</a>
+                <a href="#redes">Redes sociais</a>
+            </nav>
+            <div class="algumasopc0">
+                <a href="../login/login.html" class="btnEntrar">Entrar</a>
+                <button type="button" class="sair">Sair</button>
             </div>
         </nav>
 
@@ -49,7 +49,7 @@
 
     <main>
 
-        <section class="hero">  
+        <section class="hero">
             <div>
                 <h1>Criatividade servida <br>à mesa.</h1>
                 <p>
@@ -59,14 +59,10 @@
             </div>
 
             <form class="pesquisa" role="search" id="formBusca">
-            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
-            <input
-              id="pesquisa"
-              type="search"
-              placeholder="O que você procura? Ex.: pizzaria, pediatria, Lençóis"
-              autocomplete="off"
-            />
-            <button type="button" onclick="pesquisar()">Buscar</button>
+                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                <input id="pesquisa" type="search" placeholder="O que você procura? Ex.: pizzaria, pediatria, Lençóis"
+                    autocomplete="off" />
+                <button type="button" onclick="pesquisar()">Buscar</button>
             </form>
         </section>
 
@@ -78,55 +74,93 @@
                     Dúvidas sobre como funciona? <i class="fa-solid fa-arrow-down"></i>
                 </a>
             </div><br>
-
             <div class="categorias-grid">
-
                 <form action="#lugares" style="display: contents;">
-                <button onclick="filtrar('restaurante')" class="categoria">
-                    <i class="fa-solid fa-utensils"></i>
-                    <span>Restaurantes</span>
-                </button>
+                    <button onclick="filtrar('restaurante')" class="categoria">
+                        <i class="fa-solid fa-utensils"></i>
+                        <span>Restaurantes</span>
+                    </button>
                 </form>
 
                 <form action="#lugares" style="display: contents;">
-                <button onclick="filtrar('hamburgueria')" class="categoria">
-                    <i class="fa-solid fa-burger"></i>
-                    <span>Hamburguerias</span>
-                </button>
+                    <button onclick="filtrar('hamburgueria')" class="categoria">
+                        <i class="fa-solid fa-burger"></i>
+                        <span>Hamburguerias</span>
+                    </button>
                 </form>
 
                 <form action="#lugares" style="display: contents;">
-                <button onclick="filtrar('cafe')" class="categoria">
-                    <i class="fa-solid fa-mug-hot"></i>
-                    <span>Cafés</span>
-                </button>
+                    <button onclick="filtrar('cafe')" class="categoria">
+                        <i class="fa-solid fa-mug-hot"></i>
+                        <span>Cafés</span>
+                    </button>
                 </form>
 
                 <form action="#lugares" style="display: contents;">
-                <button onclick="filtrar('pizzaria')" class="categoria">
-                    <i class="fa-solid fa-pizza-slice"></i>
-                    <span>Pizzarias</span>
-                </button>
+                    <button onclick="filtrar('pizzaria')" class="categoria">
+                        <i class="fa-solid fa-pizza-slice"></i>
+                        <span>Pizzarias</span>
+                    </button>
                 </form>
 
                 <form action="#lugares" style="display: contents;">
-                <button onclick="filtrar('lanchonete')" class="categoria">
-                    <i class="fa-solid fa-bread-slice"></i>
-                    <span>Lanchonetes</span>
-                </button>
+                    <button onclick="filtrar('lanchonete')" class="categoria">
+                        <i class="fa-solid fa-bread-slice"></i>
+                        <span>Lanchonetes</span>
+                    </button>
                 </form>
 
                 <form action="#lugares" style="display: contents;">
-                <button onclick="filtrar('todos')" class="categoria">
-                    <i class="fa-solid fa-list"></i>
-                    <span>Ver todos</span>
-                </button>
+                    <button onclick="filtrar('todos')" class="categoria">
+                        <i class="fa-solid fa-list"></i>
+                        <span>Ver todos</span>
+                    </button>
                 </form>
             </div>
 
         </section>
 
         <section class="lugares" id="lugares">
+
+            <div class="filtro-cidades" id="filtro-cidades">
+        <h3>Escolha uma cidade</h3>
+
+        <button type="button" class="cidade-btn" onclick="filtrarCidade('todas')">
+          <i class="fa-solid fa-list"></i>
+          Todas as cidades
+        </button>
+
+        <button type="button" class="cidade-btn" onclick="filtrarCidade('Seabra')">
+          <i class="fa-solid fa-location-dot"></i>
+          Seabra
+        </button>
+
+        <button type="button" class="cidade-btn" onclick="filtrarCidade('Iraquara')">
+          <i class="fa-solid fa-location-dot"></i>
+          Iraquara
+        </button>
+
+        <button type="button" class="cidade-btn" onclick="filtrarCidade('Mucugê')">
+          <i class="fa-solid fa-location-dot"></i>
+          Mucugê
+        </button>
+
+        <button type="button" class="cidade-btn" onclick="filtrarCidade('Itaberaba')">
+          <i class="fa-solid fa-location-dot"></i>
+          Itaberaba
+        </button>
+
+        <button type="button" class="cidade-btn" onclick="filtrarCidade('Ruy Barbosa')">
+          <i class="fa-solid fa-location-dot"></i>
+          Ruy Barbosa
+        </button>
+
+        <button type="button" class="cidade-btn" onclick="filtrarCidade('Catité')">
+          <i class="fa-solid fa-location-dot"></i>
+          Souto Soares
+        </button>
+      </div>
+
             <div class="lugares-grid">
                 <a href="#" class="lugar-card" data-tipo="cafe">
                     <img src="../../../public/assets/ImgConteudo/Gastronômica img/Cafe/Arte&Cafe-Seabra.png"
@@ -175,24 +209,6 @@
                     <p class="localizacao">
                         <i class="fa-solid fa-location-dot"></i>
                         Piatã
-                    </p>
-                    <span class="agendar">
-                        Agendar
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </span>
-                </a>
-
-                <a href="#" class="lugar-card" data-tipo="cafe">
-                    <img src="../../../public/assets/ImgConteudo/Gastronômica img/Cafe/Carol-Cafe--MorroDoChapeu.png"
-                        alt="Carol Cafe" />
-                    <h3>Carol Café</h3>
-                    <span class="especialidades">
-                        <i class="fa-solid fa-mug-hot"></i>
-                        Café
-                    </span>
-                    <p class="localizacao">
-                        <i class="fa-solid fa-location-dot"></i>
-                        Morro do Chapeu
                     </p>
                     <span class="agendar">
                         Agendar
@@ -380,24 +396,6 @@
                     </span>
                 </a>
 
-                <a href="#" class="lugar-card" data-tipo="restaurante">
-                    <img src="../../../public/assets/ImgConteudo/Gastronômica img/Restaurante/VegetarianoIGATU-Andarai.png"
-                        alt="Vegetariano IGATU" />
-                    <h3>Vegetariano IGATU</h3>
-                    <span class="especialidades">
-                        <i class="fa-solid fa-utensils"></i>
-                        Restaurante
-                    </span>
-                    <p class="localizacao">
-                        <i class="fa-solid fa-location-dot"></i>
-                        Igatu
-                    </p>
-                    <span class="agendar">
-                        Agendar
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </span>
-                </a>
-
                 <a href="#" class="lugar-card" data-tipo="pizzaria">
                     <img src="../../../public/assets/ImgConteudo/Gastronômica img/Pizzaria/GraoDaSerra-RuyBarbosa.png"
                         alt="Grao da Serra" />
@@ -487,25 +485,6 @@
                         <i class="fa-solid fa-arrow-right"></i>
                     </span>
                 </a>
-
-                <a href="#" class="lugar-card" data-tipo="lanchonete">
-                    <img src="../../../public/assets/ImgConteudo/Gastronômica img/Pizzaria/PointDaPizzas-Utinga.png"
-                        alt="Point das Pizzas" />
-                    <h3>Point das Pizzas</h3>
-                    <span class="especialidades">
-                        <i class="fa-solid fa-hotdog"></i>
-                        Lanchonete
-                    </span>
-                    <p class="localizacao">
-                        <i class="fa-solid fa-location-dot"></i>
-                        Utinga
-                    </p>
-                    <span class="agendar">
-                        Agendar
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </span>
-                </a>
-
                 <a href="#" class="lugar-card" data-tipo="lanchonete">
                     <img src="../../../public/assets/ImgConteudo/Gastronômica img/Lanchonetes/Danburger-Abaira.png"
                         alt="Danburger" />
@@ -517,42 +496,6 @@
                     <p class="localizacao">
                         <i class="fa-solid fa-location-dot"></i>
                         Abaira
-                    </p>
-                    <span class="agendar">
-                        Agendar
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </span>
-                </a>
-
-                <a href="#" class="lugar-card" data-tipo="lanchonete">
-                    <img src="../../../public/assets/ImgConteudo/Gastronômica img/Lanchonetes/Erasmo-Jussiape.png"
-                        alt="Erasmo" />
-                    <h3>Erasmo</h3>
-                    <span class="especialidades">
-                        <i class="fa-solid fa-hotdog"></i>
-                        Lanchonete
-                    </span>
-                    <p class="localizacao">
-                        <i class="fa-solid fa-location-dot"></i>
-                        Jussiape
-                    </p>
-                    <span class="agendar">
-                        Agendar
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </span>
-                </a>
-
-                <a href="#" class="lugar-card" data-tipo="lanchonete">
-                    <img src="../../../public/assets/ImgConteudo/Gastronômica img/Lanchonetes/Lanches&Cafeteria-RiodeContas.png"
-                        alt="Lanches & Cafeteria" />
-                    <h3>Lanches & Cafeteria</h3>
-                    <span class="especialidades">
-                        <i class="fa-solid fa-hotdog"></i>
-                        Lanchonete
-                    </span>
-                    <p class="localizacao">
-                        <i class="fa-solid fa-location-dot"></i>
-                        Rio de Contas
                     </p>
                     <span class="agendar">
                         Agendar
@@ -596,7 +539,8 @@
             <div class="servicos">
 
                 <div class="servico">
-          <img class="numero" src="../../../public/assets/images/gastronomia-img/orquidea.png" alt="Restaurante Orquídea">
+                    <img class="numero" src="../../../public/assets/images/gastronomia-img/orquidea.png"
+                        alt="Restaurante Orquídea">
                     <div class="nome-servico">
                         <h3>Restaurante Orquídea</h3>
                         <span>Restaurante</span>
@@ -605,7 +549,8 @@
                 </div>
 
                 <div class="servico">
-          <img class="numero" src="../../../public/assets/images/gastronomia-img/snack mix.png" alt="Snack Mix">
+                    <img class="numero" src="../../../public/assets/images/gastronomia-img/snack mix.png"
+                        alt="Snack Mix">
                     <div class="nome-servico">
                         <h3>Snack Mix</h3>
                         <span>Hamburgueria</span>
@@ -614,7 +559,8 @@
                 </div>
 
                 <div class="servico">
-                <img class="numero" src="../../../public/assets/images/gastronomia-img/tribus.png" alt="Pizzaria Tribus">
+                    <img class="numero" src="../../../public/assets/images/gastronomia-img/tribus.png"
+                        alt="Pizzaria Tribus">
 
                     <div class="nome-servico">
                         <h3>Pizzaria Tribus</h3>
@@ -624,7 +570,8 @@
                 </div>
 
                 <div class="servico">
-                <img class="numero" src="../../../public/assets/images/gastronomia-img/padaria carvalho.png" alt="Padaria Carvalho">
+                    <img class="numero" src="../../../public/assets/images/gastronomia-img/padaria carvalho.png"
+                        alt="Padaria Carvalho">
 
                     <div class="nome-servico">
                         <h3>Padaria Carvalho</h3>
@@ -634,7 +581,8 @@
                 </div>
 
                 <div class="servico">
-                    <img class="numero" src="../../../public/assets/images/gastronomia-img/edilma cafe.png" alt="Edilma Café">
+                    <img class="numero" src="../../../public/assets/images/gastronomia-img/edilma cafe.png"
+                        alt="Edilma Café">
 
                     <div class="nome-servico">
                         <h3>Edilma Café</h3>
@@ -644,7 +592,8 @@
                 </div>
 
                 <div class="servico">
-                    <img class="numero" src="../../../public/assets/images/gastronomia-img/atacadao dos salgados.png" alt="Atacadão dos Salgados">
+                    <img class="numero" src="../../../public/assets/images/gastronomia-img/atacadao dos salgados.png"
+                        alt="Atacadão dos Salgados">
 
                     <div class="nome-servico">
                         <h3>Atacadão dos Salgados</h3>
@@ -732,7 +681,8 @@
                             <img src="../../../public/assets/images/global-img/instagram.png" alt="Instagram">
                         </a>
 
-                        <a href="https://www.facebook.com/profile.php?id=61597200815232" target="_blank" rel="noopener noreferrer">
+                        <a href="https://www.facebook.com/profile.php?id=61597200815232" target="_blank"
+                            rel="noopener noreferrer">
                             <img src="../../../public/assets/images/global-img/facebook.png" alt="Facebook">
                         </a>
 
@@ -755,7 +705,7 @@
         <script src="../../components/js/conexao-login.js"></script>
         <script src="../../../public/src/pesquisar.js" defer></script>
         <script src="script.js" defer></script>
-         
+
 </body>
 
 </html>
