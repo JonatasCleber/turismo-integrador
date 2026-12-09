@@ -57,3 +57,28 @@ window.addEventListener('DOMContentLoaded', () => {
 
     filtrarCidade('todas');
 });
+
+const modal = document.getElementById("modal");
+
+document.querySelectorAll(".agendar, .vermais").forEach(botao => {
+    botao.addEventListener("click", e => {
+
+        const card = botao.closest(".lugar-card, .servico");
+        document.getElementById("modal-img").src = card.querySelector("img").src;
+        document.getElementById("modal-titulo").textContent = card.querySelector("h3").textContent;
+        document.getElementById("modal-descricao").textContent = card.dataset.descricao || "";
+        document.getElementById("modal-especialidade").innerHTML = card.querySelector(".especialidade, .especialidades, .nome-servico span").innerHTML;
+        document.getElementById("modal-localizacao").innerHTML = card.querySelector(".localizacao")?.innerHTML || card.dataset.cidade || "";
+        document.getElementById("modal-whatsapp").href = card.dataset.whatsapp || "#";
+        document.getElementById("modal-instagram").href = card.dataset.instagram || "#";
+        modal.classList.add("ativo");
+    });
+});
+
+function fecharModal() {
+    modal.classList.remove("ativo");
+}
+
+modal.addEventListener("click", e => {
+    if (e.target === modal) fecharModal();
+});
