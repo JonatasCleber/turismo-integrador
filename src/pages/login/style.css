@@ -3,14 +3,13 @@
   margin: 0;
   box-sizing: border-box;
 }
+
 body {
-  background: linear-gradient(
-    180deg,
-    #412c1e 0%,
-    #7a4a35 38%,
-    #c66b45 72%,
-    #d8b879 100%
-  );
+  background: linear-gradient(180deg,
+      #412c1e 0%,
+      #7a4a35 38%,
+      #c66b45 72%,
+      #d8b879 100%);
 
   overflow: hidden;
 }
@@ -38,6 +37,7 @@ header {
   width: 100%;
   z-index: 1000;
 }
+
 .hero {
   width: 100vw;
   height: 100vh;
@@ -46,6 +46,7 @@ header {
   justify-content: center;
   overflow: hidden;
 }
+
 .hero h1 {
   position: relative;
   top: 80px;
@@ -54,6 +55,7 @@ header {
   color: white;
   left: 4%;
 }
+
 .hero p {
   position: relative;
   top: 120px;
@@ -61,6 +63,7 @@ header {
   color: var(--cor-texto);
   left: 4%;
 }
+
 .logoj {
   display: flex;
   width: 145px;
@@ -73,9 +76,11 @@ header {
   text-decoration: none;
   height: 100px;
 }
+
 .voltarj:hover {
   color: #a94f30;
 }
+
 .sair {
   margin-right: 14px;
   display: inline-block;
@@ -98,6 +103,7 @@ header {
   display: flex;
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
+
 .login0 {
   width: 460px;
   height: 520px;
@@ -110,17 +116,21 @@ header {
   font-size: 1rem;
   border-radius: 10px;
 }
+
 .menu-login0 {
   width: 450px;
 }
+
 .tela-login0 {
   display: flex;
   flex-direction: column;
 }
+
 .algumacoisa {
   display: flex;
   justify-content: space-between;
 }
+
 .botaoprimeiro {
   border: none;
   height: 40px;
@@ -129,9 +139,11 @@ header {
   color: oklch(0% 0 0);
   background-color: oklch(41.571% 0.00398 16.664);
 }
+
 .primeirotexto {
   height: 120px;
 }
+
 .textop0 {
   display: flex;
   justify-content: center;
@@ -141,6 +153,7 @@ header {
   font-size: 2.1rem;
   color: rgb(74, 69, 76);
 }
+
 .textop00 {
   display: flex;
   font-size: 1.7rem;
@@ -149,11 +162,13 @@ header {
   font-size: 0.9rem;
   color: rgb(74, 69, 76);
 }
+
 .asteristico01 {
   color: oklch(0% 0 0);
   height: 0;
   border: none;
 }
+
 .paragrafodologin0 {
   margin: 0 0 20px 0;
   font-size: 1.1rem;
@@ -161,25 +176,30 @@ header {
   border-bottom: 1px solid rgb(226, 224, 224);
   padding: 10px;
 }
+
 .organizatext0 {
   display: flex;
 }
+
 .Email0,
 .textop0 {
   font-size: 1.1rem;
   position: relative;
   margin-bottom: 5px;
 }
+
 .asteristico01 {
   position: relative;
   left: 5px;
   color: oklch(31.918% 0.00283 16.601);
 }
+
 .asteristico02 {
   position: relative;
   left: 3px;
   color: oklch(31.918% 0.00283 16.601);
 }
+
 input.loginX,
 .senha0 {
   width: 100%;
@@ -192,18 +212,22 @@ input.loginX,
   box-shadow: 0 2px 12px oklch(89.143% 0.0001 271.152 / 0.076);
   outline: none;
 }
+
 input.loginX:hover,
 .senha0:hover {
   border: 1px solid #a94f30;
   color: black;
 }
+
 .checkpoint0 {
   margin: 12px 0;
 }
+
 .svg0 {
   display: flex;
   align-items: center;
 }
+
 .salvarlogin0 {
   margin: 0;
   font-size: 0.9rem;
@@ -212,13 +236,14 @@ input.loginX:hover,
   top: -1px;
   color: oklch(22.145% 0.0025 248.172);
 }
+
 .senhaesquecida0 {
-  color: oklch(62.298% 0.17466 258.708);
+  color: #5a3e2a;
   cursor: pointer;
   font-size: 0.8rem;
-  left: 200px;
-  position: relative;
+  margin-left: auto;
 }
+
 .Entrar0 {
   width: 100%;
   height: 45px;
@@ -232,9 +257,10 @@ input.loginX:hover,
   background-color: #c66b45;
   transition: all 0.3s ease;
 }
+
 .Entrar0:hover {
   background: #a94f30;
-    color: white;
+  color: white;
 }
 
 .cta {
@@ -242,34 +268,39 @@ input.loginX:hover,
   margin-top: 10px;
   font-size: 0.9rem;
 }
+
 .itensdocta {
   width: 500px;
   justify-content: space-between;
   display: flex;
   gap: 80px;
 }
+
 .cta20 {
   text-decoration: none;
-  color: oklch(62.298% 0.17466 258.708);
+  color: #5a3e2a;
   cursor: pointer;
   font-size: 0.8rem;
   width: 400px;
   display: flex;
 }
+
 .cta19 {
   text-decoration: none;
-  color: oklch(62.298% 0.17466 258.708);
+  color: #5a3e2a;
   cursor: pointer;
   font-size: 0.8rem;
   width: 400px;
   display: flex;
 }
+
 .cta19:hover {
-  color: oklch(68.163% 0.18393 42.352);
+  color: #7a4a35;
 }
+
 .cta21 {
   margin-left: 0px;
-  color: oklch(62.298% 0.17466 258.708);
+  color: #5a3e2a;
   text-decoration: none;
 }
 
@@ -287,6 +318,7 @@ input.loginX:hover,
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   border-radius: 10px;
 }
+
 .tela-logind {
   top: 0px;
   width: 900px;
@@ -295,6 +327,7 @@ input.loginX:hover,
   align-items: start;
   position: relative;
 }
+
 .textop1d {
   margin-bottom: 10px;
   justify-content: center;
@@ -305,20 +338,24 @@ input.loginX:hover,
   font-size: 1.6rem;
   color: rgb(74, 69, 76);
 }
+
 .paracor1d {
   display: flex;
   gap: 8px;
   position: relative;
 }
+
 .asteristicod {
   position: relative;
   top: -4px;
   border: none;
 }
+
 .Emaild {
   position: relative;
   top: -5px;
 }
+
 .senhad {
   width: 420px;
   height: 40px;
@@ -326,20 +363,25 @@ input.loginX:hover,
   border: 1px solid oklch(75.328% 0.0034 15.848);
   box-shadow: 0 2px 12px oklch(89.143% 0.0001 271.152 / 0.076);
 }
+
 .senhad::placeholder {
   position: relative;
   left: 10px;
   top: 5px;
 }
+
 .senhad:hover {
   border: 1px solid #a94f30;
 }
+
 .senhad:after {
   border: 1px solid #a94f30;
 }
+
 .senhad:focus {
   outline: none;
 }
+
 .orgitens {
   display: flex;
   gap: 12px;
@@ -349,30 +391,36 @@ input.loginX:hover,
     sans-serif;
   align-items: flex-start;
 }
+
 .proprietariod {
   width: 288px;
 }
+
 .textop2d {
   font-size: 1rem;
   position: relative;
   margin-bottom: 10px;
   margin-top: 10px;
 }
+
 .paracor2d {
   display: flex;
   width: 30px;
   gap: 1px;
   position: relative;
 }
+
 .asteristico2d {
   top: 10px;
   position: relative;
   left: 2px;
   border: none;
 }
+
 .proprietariod {
   width: 288px;
 }
+
 .logind {
   width: 420px;
   height: 40px;
@@ -380,34 +428,42 @@ input.loginX:hover,
   border: 1px solid oklch(75.328% 0.0034 15.848);
   box-shadow: 0 2px 12px oklch(89.143% 0.0001 271.152 / 0.076);
 }
+
 .logind:hover {
   border: 1px solid #a94f30;
 }
+
 .logind:active {
   border: 1px solid #a94f30;
 }
+
 .logind::placeholder {
   position: relative;
   left: 10px;
   top: 0px;
 }
+
 .logind:focus {
   outline: none;
 }
+
 .textop3d {
   position: relative;
   margin-bottom: 10px;
 }
+
 .textop3d1 {
   width: 100px;
   position: relative;
   display: flex;
   margin-bottom: 0px;
 }
+
 .proprietariod .nomedeusuariod,
 .idaded .nomedeusuariod {
   width: 100%;
 }
+
 .orgitens {
   display: flex;
   gap: 12px;
@@ -417,6 +473,7 @@ input.loginX:hover,
     sans-serif;
   align-items: flex-start;
 }
+
 /*direita*/
 .calendariod2 {
   display: flex;
@@ -427,6 +484,7 @@ input.loginX:hover,
     sans-serif;
   align-items: flex-start;
 }
+
 .calendariod3 {
   display: flex;
   gap: 30px;
@@ -437,21 +495,26 @@ input.loginX:hover,
   align-items: flex-start;
   margin-left: 50px;
 }
+
 .cepd {
   width: 120px;
 }
+
 .paracor3d {
   display: flex;
   position: relative;
 }
+
 .asteristicotop3d {
   top: 10px;
   border: none;
   left: 4px;
 }
+
 .idaded {
   width: 120px;
 }
+
 .nomedeusuariod {
   width: 420px;
   height: 40px;
@@ -460,27 +523,34 @@ input.loginX:hover,
   border: 1px solid oklch(75.328% 0.0034 15.848);
   box-shadow: 0 2px 12px oklch(89.143% 0.0001 271.152 / 0.076);
 }
+
 .nomedeusuariod:hover {
   border: 1px solid #a94f30;
 }
+
 .nomedeusuariod:active {
   border: 1px solid #a94f30;
 }
+
 .nomedeusuariod {
   outline: none;
 }
+
 .nomedeusuariod::placeholder {
   position: relative;
   left: 10px;
   top: 0px;
 }
+
 .cepd .nomedeusuariod,
 .complementod .nomedeusuariod {
   width: 100%;
 }
+
 .direitad {
   transform: translateY(24px);
 }
+
 .complementod {
   width: 288px;
 }
@@ -490,15 +560,18 @@ input.loginX:hover,
   gap: 0px;
   position: relative;
 }
+
 .textop3d {
   margin-top: 10px;
 }
+
 .asteristicotop3d {
   display: flex;
   height: 0;
   border: none;
   position: relative;
 }
+
 .loginEntrad {
   color: rgb(250, 250, 250);
   background-color: #c66b45;
@@ -510,10 +583,12 @@ input.loginX:hover,
   border: none;
   transition: all 0.3s ease;
 }
+
 .loginEntrad:hover {
   background: #a94f30;
-    color: white;
+  color: white;
 }
+
 .salvarlogind {
   position: relative;
   top: 20px;
@@ -523,10 +598,12 @@ input.loginX:hover,
   text-decoration: none;
   color: oklch(62.298% 0.17466 258.708);
 }
+
 details {
   position: relative;
   user-select: none;
 }
+
 summary {
   list-style: none;
   margin-top: 10px;
@@ -546,9 +623,11 @@ summary {
   transition: all 0.2s ease;
   box-shadow: 0 0px 10px oklch(89.143% 0.0001 271.152);
 }
+
 summary::-webkit-details-marker {
   display: none;
 }
+
 summary::after {
   content: "▼";
   font-size: 10px;
@@ -556,17 +635,21 @@ summary::after {
   margin-left: 8px;
   transition: transform 0.2s ease;
 }
+
 details[open] summary {
   border-color: #a94f30;
   box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
 }
+
 details[open] summary::after {
   transform: rotate(180deg);
 }
+
 summary:hover {
   background-color: #f9fafb;
   border-color: #a94f30;
 }
+
 .menudasdatasd {
   position: absolute;
   top: 5px;
@@ -600,6 +683,7 @@ summary:hover {
     background-color 0.15s ease,
     color 0.15s ease;
 }
+
 .mesd:hover {
   background-color: #a94f30;
   color: oklch(0% 0 0);
@@ -623,6 +707,7 @@ summary:hover {
   overflow-y: auto;
   z-index: 2;
 }
+
 .diad {
   display: block;
   width: 100%;
@@ -637,10 +722,12 @@ summary:hover {
     background-color 0.15s ease,
     color 0.15s ease;
 }
+
 .diad:hover {
   background-color: #a94f30;
   color: oklch(0% 0 0);
 }
+
 .menudasdatasd3 {
   position: absolute;
   top: 5px;
@@ -659,6 +746,7 @@ summary:hover {
   overflow-y: auto;
   z-index: 2;
 }
+
 .itema-anod {
   width: 101px;
   padding: 6px 0px;
@@ -671,16 +759,21 @@ summary:hover {
     background-color 0.15s ease,
     color 0.15s ease;
 }
+
 .itema-anod:hover {
   background-color: #a94f30;
   color: oklch(0% 0 0);
   font-weight: 500;
 }
 
-.btn2-lembrar {
+.aceite-termos {
   display: flex;
   align-items: center;
-  transform: translate(4px, 28px);
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.btn2-lembrar {
   cursor: pointer;
   scale: 1.2;
   accent-color: #131715;
@@ -688,7 +781,6 @@ summary:hover {
   margin: 0;
 }
 
-/*cadatro do cliente*/
 .menu-login {
   width: 460px;
   height: 520px;
@@ -699,10 +791,12 @@ summary:hover {
   font-size: 1.1rem;
   border-radius: 10px;
 }
+
 .tela-login {
   display: flex;
   flex-direction: column;
 }
+
 .textop1 {
   display: flex;
   justify-content: center;
@@ -712,23 +806,27 @@ summary:hover {
   position: relative;
   top: -6px;
 }
+
 .paracor1 {
   display: flex;
   align-items: center;
   margin-bottom: 5px;
 }
+
 .Email {
   position: relative;
 
   font-size: 1rem;
   color: rgb(74, 69, 76);
 }
+
 .asteristico {
   position: relative;
   left: 4px;
   font-size: 1rem;
   color: oklch(31.918% 0.00283 16.601);
 }
+
 input.login {
   width: 100%;
   height: 40px;
@@ -740,26 +838,31 @@ input.login {
   box-shadow: 0 2px 12px oklch(89.143% 0.0001 271.152 / 0.076);
   outline: none;
 }
+
 input.login:hover {
   border: 1px solid #a94f30;
   color: black;
 }
+
 .paracor2 {
   display: flex;
   align-items: center;
   margin-top: 12px;
   margin-bottom: 5px;
 }
+
 .textop2 {
   font-size: 1rem;
   color: rgb(74, 69, 76);
 }
+
 .asteristico2 {
   position: relative;
   left: 4px;
   font-size: 1rem;
   color: oklch(31.918% 0.00283 16.601);
 }
+
 .senha {
   width: 100%;
   height: 40px;
@@ -771,26 +874,31 @@ input.login:hover {
   box-shadow: 0 2px 12px oklch(89.143% 0.0001 271.152 / 0.076);
   outline: none;
 }
+
 .senha:hover {
   border: 1px solid #a94f30;
   color: black;
 }
+
 .paracor3 {
   display: flex;
   align-items: center;
   margin-top: 12px;
   margin-bottom: 5px;
 }
+
 .textop3 {
   font-size: 1rem;
   color: rgb(74, 69, 76);
 }
+
 .asteristico3 {
   position: relative;
   left: 4px;
   font-size: 1rem;
   color: oklch(31.918% 0.00283 16.601);
 }
+
 .nomedeusuario {
   width: 100%;
   height: 40px;
@@ -802,10 +910,12 @@ input.login:hover {
   box-shadow: 0 2px 12px oklch(89.143% 0.0001 271.152 / 0.076);
   outline: none;
 }
+
 .nomedeusuario:hover {
   border: 1px solid #a94f30;
   color: black;
 }
+
 .calendario {
   width: 100px;
   display: flex;
@@ -815,12 +925,14 @@ input.login:hover {
   position: relative;
   left: 1px;
 }
+
 .menudodia,
 .menudomes,
 .menuano {
   position: relative;
   width: 100px;
 }
+
 .data {
   display: flex;
   justify-content: space-between;
@@ -836,17 +948,21 @@ input.login:hover {
   border-radius: 10px;
   cursor: pointer;
 }
+
 .data::-webkit-details-marker {
   display: none;
 }
+
 .data::after {
   content: "▼";
   font-size: 0.65rem;
   color: #a94f30;
 }
+
 .data:hover {
   border: 1px solid #a94f30;
 }
+
 .btn-mes {
   display: flex;
   justify-content: space-between;
@@ -862,17 +978,21 @@ input.login:hover {
   border-radius: 10px;
   cursor: pointer;
 }
+
 .btn-mes::-webkit-details-marker {
   display: none;
 }
+
 .btn-mes::after {
   content: "▼";
   font-size: 0.65rem;
   color: #a94f30;
 }
+
 .btn-mes:hover {
   border: 1px solid #a94f30;
 }
+
 .ano {
   display: flex;
   justify-content: space-between;
@@ -888,17 +1008,21 @@ input.login:hover {
   border-radius: 10px;
   cursor: pointer;
 }
+
 .ano::-webkit-details-marker {
   display: none;
 }
+
 .ano::after {
   content: "▼";
   font-size: 0.65rem;
   color: #a94f30;
 }
+
 .ano:hover {
   border: 1px solid #a94f30;
 }
+
 .menudasdatas,
 .menudasdatas {
   position: absolute;
@@ -917,6 +1041,7 @@ input.login:hover {
   gap: 2px;
   z-index: 20;
 }
+
 .menudoano {
   position: absolute;
   top: 45px;
@@ -934,6 +1059,7 @@ input.login:hover {
   gap: 2px;
   z-index: 20;
 }
+
 .dia {
   width: 100%;
   padding: 7px 10px;
@@ -946,10 +1072,12 @@ input.login:hover {
     background-color 0.15s ease,
     color 0.15s ease;
 }
+
 .dia:hover {
   background-color: #a94f30;
   color: oklch(0% 0 0);
 }
+
 .mes {
   width: 100%;
   padding: 7px 10px;
@@ -962,10 +1090,12 @@ input.login:hover {
     background-color 0.15s ease,
     color 0.15s ease;
 }
+
 .mes:hover {
   background-color: #a94f30;
   color: oklch(0% 0 0);
 }
+
 .item-ano {
   width: 100%;
   padding: 7px 10px;
@@ -978,22 +1108,27 @@ input.login:hover {
     background-color 0.15s ease,
     color 0.15s ease;
 }
+
 .item-ano:hover {
   background-color: #a94f30;
   color: oklch(0% 0 0);
 }
+
 .termosdeuso {
-   width: 100%;
+  width: 100%;
   margin-top: 15px;
   text-align: justify;
   font-size: 0.8rem;
   color: oklch(33.191% 0.00977 260.764);
 }
-.aa {
-  color: oklch(62.298% 0.17466 258.708);
+
+.aa,
+.aad {
+  color: #5a3e2a;
   text-decoration: none;
   cursor: pointer;
 }
+
 .loginEntra {
   width: 100%;
   height: 45px;
@@ -1007,10 +1142,12 @@ input.login:hover {
   background-color: #c66b45;
   transition: all 0.3s ease;
 }
+
 .loginEntra:hover {
   background: #a94f30;
   color: white;
 }
+
 .salvarlogin {
   margin-top: 15px;
   text-decoration: none;
@@ -1018,6 +1155,7 @@ input.login:hover {
   cursor: pointer;
   font-size: 0.8rem;
 }
+
 .salvarlogin:hover {
   color: oklch(68.163% 0.18393 42.352);
 }
@@ -1028,6 +1166,7 @@ input.login:hover {
   top: 27px;
   left: 58px;
 }
+
 .logoj {
   display: block;
   width: 145px;
@@ -1037,12 +1176,14 @@ input.login:hover {
   min-height: 100vh;
   background: linear-gradient(135deg, rgb(17, 17, 17), rgb(44, 45, 44));
 }
+
 .telamenuj {
   display: flex;
   justify-content: center;
   align-items: center;
   min-height: 100vh;
 }
+
 .loginj {
   width: 460px;
   height: 520px;
@@ -1052,25 +1193,34 @@ input.login:hover {
   font-size: 0.9rem;
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
+
 .menu-loginj {
   position: relative;
   right: 10px;
   padding: 30px 30px 0;
 }
+
 .primeirotextoj {
   margin-bottom: 34px;
   text-align: center;
 }
+
 .textop1j {
   margin: 0 0 10px;
   font-size: 1.4rem;
 }
-.paragrafodologinj {
-  margin: 0;
+
+.hero .paragrafodologinj {
+    margin: 0;
+    position: static;
+    color: inherit;
+    text-align: center;
 }
+
 .Emailj {
   margin: 13px 0 9px;
 }
+
 .tela-loginj input {
   display: block;
   box-sizing: border-box;
@@ -1080,15 +1230,19 @@ input.login:hover {
   border-radius: 10px;
   box-shadow: 0 2px 12px oklch(89.143% 0.0001 271.152 / 0.076);
 }
+
 .tela-loginj input:hover {
   border: 1px solid #a94f30;
 }
+
 .tela-loginj input:active {
   border: 1px solid #a94f30;
 }
+
 .tela-loginj input:focus {
   outline: none;
 }
+
 .Entrarj {
   display: block;
   box-sizing: border-box;
@@ -1104,20 +1258,28 @@ input.login:hover {
   transition: all 0.3s ease;
 }
 
-.Entrarj:hover{
-    background: #a94f30;
-    color: white;
+.Entrarj:hover {
+  background: #a94f30;
+  color: white;
 }
 
 .ctaj {
-  display: flex;
-  gap: 5px;
-  margin-top: 22px;
-  padding-left: 30px;
+  width: 100%;
+  text-align: left;
+  margin-top: 8px;
 }
+
 .cta2j {
-  color: rgb(74, 128, 214);
   text-decoration: none;
+  color: #5a3e2a;
+  cursor: pointer;
+  font-size: 0.8rem;
+  width: 400px;
+  display: flex;
+}
+
+.cta2j:hover {
+  text-decoration: underline;
 }
 
 .btn-lembrar {
@@ -1128,7 +1290,7 @@ input.login:hover {
   gap: 9px;
   scale: 1.4;
   accent-color: #131715;
- }
+}
 
 @media (max-width: 900px) {
 
@@ -1378,16 +1540,6 @@ input.login:hover {
 
   .loginEntrad {
     width: 100%;
-  }
-
-  .termosdeusod {
-    transform: none;
-    margin-top: 15px;
-  }
-
-  .btn2-lembrar {
-    transform: none;
-    margin-top: 15px;
   }
 
   .menudasdatasd,
