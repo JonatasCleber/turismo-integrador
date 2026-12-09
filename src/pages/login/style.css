@@ -32,7 +32,7 @@ svg {
   left: 40px;
   top: 40px;
 }
-/**/
+
 header {
   position: fixed;
   width: 100%;
@@ -236,14 +236,7 @@ input.loginX:hover,
   background: #a94f30;
     color: white;
 }
-/*
-.site{
-    width: 300px;
-    height: 300px;
-    border-radius: 10px;
-    border: 1px solid oklch(35.717% 0.00136 15.584);
-}
-*/
+
 .cta {
   width: 400px;
   margin-top: 10px;
@@ -1130,7 +1123,6 @@ input.login:hover {
   text-decoration: none;
 }
 
-/*configurações do botao*/
 .btn-lembrar {
   display: flex;
   align-items: center;
@@ -1139,4 +1131,347 @@ input.login:hover {
   gap: 9px;
   scale: 1.4;
   accent-color: #131715;
+ }
+
+@media (max-width: 900px) {
+
+  body {
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+
+  .hero {
+    width: 100%;
+  }
+
+  .hero h1 {
+    max-width: 600px;
+    font-size: 2.7rem;
+  }
+
+  .logo {
+    left: 20px;
+  }
+
+  .menu-logind {
+    width: calc(100% - 40px);
+    height: auto;
+    min-height: 520px;
+  }
+
+  .tela-logind {
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .senhad,
+  .logind,
+  .nomedeusuariod {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .calendariod2,
+  .calendariod3 {
+    width: 100%;
+    margin-left: 0;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .direitad {
+    transform: none;
+  }
+
+  .proprietariod,
+  .complementod {
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .loginEntrad {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+
+  body {
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+
+  svg {
+    width: 150%;
+    max-width: none;
+    transform: translateY(40%);
+  }
+
+  .logo {
+    width: 120px;
+    left: 15px;
+    top: 20px;
+  }
+
+  .hero {
+    width: 100%;
+    min-height: 100svh;
+    height: auto;
+    padding: 100px 20px 40px;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .hero h1 {
+    top: 0;
+    left: 0;
+    max-width: 100%;
+    font-size: 2rem;
+    text-align: center;
+  }
+
+  .hero p {
+    top: 0;
+    left: 0;
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .telamenu0 {
+    width: 100%;
+    min-height: 100svh;
+    padding: 90px 16px 30px;
+    justify-content: center;
+    align-items: flex-start;
+  }
+
+  .login0 {
+    width: 100%;
+    max-width: 460px;
+    height: auto;
+    min-height: 520px;
+    padding: 25px;
+  }
+
+  .menu-login0 {
+    width: 100%;
+  }
+
+  .textop0 {
+    font-size: 1.3rem;
+  }
+
+  .textop00 {
+    margin-right: 0;
+  }
+
+  .cta {
+    width: 100%;
+  }
+
+  .itensdocta {
+    width: 100%;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .cta20,
+  .cta19 {
+    width: auto;
+  }
+
+  .senhaesquecida0 {
+    left: auto;
+  }
+
+  .menu-login {
+    width: calc(100% - 32px);
+    max-width: 460px;
+    height: auto;
+    min-height: 520px;
+    margin: 20px auto;
+    padding: 25px;
+  }
+
+  .tela-login {
+    width: 100%;
+  }
+
+  .calendario {
+    width: 100%;
+    gap: 10px;
+    left: 0;
+  }
+
+  .menudodia,
+  .menudomes,
+  .menuano {
+    width: auto;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .data,
+  .btn-mes,
+  .ano {
+    width: 100%;
+    padding: 10px 8px;
+    font-size: 0.85rem;
+  }
+
+  .menudasdatas,
+  .menudoano {
+    left: 0;
+    transform: translate(0, 8px);
+    max-width: 100%;
+  }
+
+  .menu-logind {
+    width: calc(100% - 24px);
+    height: auto;
+    min-height: 0;
+    margin: 20px auto;
+    padding: 25px;
+  }
+
+  .tela-logind {
+    width: 100%;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .textop1d {
+    left: 0;
+    font-size: 1.4rem;
+    text-align: center;
+  }
+
+  .orgitens,
+  .calendariod2,
+  .calendariod3 {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .proprietariod,
+  .complementod {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .cepd,
+  .idaded {
+    width: calc(50% - 6px);
+    min-width: 0;
+  }
+
+  .nomedeusuariod,
+  .senhad,
+  .logind {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .direitad {
+    transform: none;
+  }
+
+  .loginEntrad {
+    width: 100%;
+  }
+
+  .termosdeusod {
+    transform: none;
+    margin-top: 15px;
+  }
+
+  .btn2-lembrar {
+    transform: none;
+    margin-top: 15px;
+  }
+
+  .menudasdatasd,
+  .menudasdatasd2,
+  .menudasdatasd3 {
+    transform: translate(0, 50px);
+  }
+
+  .telamenuj {
+    width: 100%;
+    min-height: 100svh;
+    padding: 90px 16px 30px;
+  }
+
+  .loginj {
+    width: 100%;
+    max-width: 460px;
+    height: auto;
+    min-height: 520px;
+  }
+
+  .menu-loginj {
+    width: 100%;
+    right: 0;
+    padding: 25px;
+  }
+
+  .tela-loginj input,
+  .Entrarj {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .ctaj {
+    padding-left: 0;
+    flex-wrap: wrap;
+  }
+
+  .turismoj {
+    top: 20px;
+    left: 20px;
+  }
+}
+
+@media (max-width: 380px) {
+
+  .login0,
+  .menu-login,
+  .loginj,
+  .menu-logind {
+    padding: 18px;
+  }
+
+  .textop1d,
+  .textop1j {
+    font-size: 1.2rem;
+  }
+
+  .calendario {
+    gap: 5px;
+  }
+
+  .data,
+  .btn-mes,
+  .ano {
+    padding: 8px 5px;
+    font-size: 0.75rem;
+  }
+
+  .menudodia,
+  .menudomes,
+  .menuano {
+    min-width: 0;
+  }
+
+  .itensdocta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero h1 {
+    font-size: 1.7rem;
+  }
 }
