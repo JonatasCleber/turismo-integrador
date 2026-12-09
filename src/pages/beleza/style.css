@@ -793,6 +793,108 @@ body:has(.hamburguer:hover) .painel,
     text-align: center;
 }
 
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.modal-overlay.ativo {
+    display: flex;
+}
+
+.modal-card {
+    position: relative;
+    background: white;
+    width: 90%;
+    max-width: 500px;
+    border-radius: 15px;
+    overflow: hidden;
+    animation: aparecer 0.3s ease;
+}
+
+.modal-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.modal-conteudo {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    background-color: var(--cor-destaque);
+    border: solid 2px var(--cor-primaria-escura);
+}
+
+.modal-conteudo a {
+    text-decoration: none;
+    color: white;
+    background-color: var(--cor-primaria-escura);
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.modal-conteudo a:hover {
+    background-color: var(--cor-primaria);
+}
+
+.modal-conteudo h2 {
+    font-size: 1.5rem;
+    color: var(--cor-primaria-escura);
+}
+
+.modal-conteudo p {
+    font-size: 1rem;
+    color: var(--cor-texto);
+    line-height: 1.5;
+}
+
+.modal-conteudo span {
+    align-self: flex-start;
+    padding: 3px 8px;
+    background-color: var(--cor-desabilitado);
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    gap: 5px;
+    display: flex;
+}
+
+.fechar-modal {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: var(--cor-primaria-escura);
+    border: none;
+    border-radius: 50%;
+    color: white;
+    width: 20px;
+    height: 20px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
 
 /* =============== RESPONSIVO =============== */
 
@@ -818,11 +920,11 @@ body:has(.hamburguer:hover) .painel,
         left: 0;
         width: 100%;
         height: auto;
-        padding-top: 0;
+        gap: 0;
         transform: none;
     }
     .painel.aberto { display: flex; }
-    .painel a { min-height: 48px; padding: 0 24px; }
+    .links a { top: 0; padding: 13px 24px; }
 
     .hamburguer span { transition: 0.25s; }
     .hamburguer[aria-expanded="true"] span:nth-child(1) { transform: translateY(9px) rotate(45deg); }
@@ -830,9 +932,14 @@ body:has(.hamburguer:hover) .painel,
     .hamburguer[aria-expanded="true"] span:nth-child(3) { transform: translateY(-9px) rotate(-45deg); }
 
     /* capa e busca */
-    .hero { padding: 110px 20px 60px; }
-    .titulo h1 { font-size: clamp(2rem, 9vw, 2.8rem); }
-    .titulo p { font-size: 1.05rem; margin-top: 16px; }
+    .hero {
+        padding: 110px 20px 60px;
+        background: linear-gradient(rgba(58, 2, 2, 0.8), rgba(58, 2, 2, 0.6)),
+            url(../../../public/assets/images/gastronomia-img/fundo.png) center / cover no-repeat;
+    }
+    .hero h1 { font-size: clamp(2rem, 9vw, 2.8rem); }
+    .hero br { display: none; }
+    .hero p { font-size: 1.05rem; margin-top: 16px; }
     .pesquisa { flex-wrap: wrap; padding: 10px; }
     .pesquisa i { display: none; }
     .pesquisa input { flex-basis: 100%; padding: 8px 6px; }
@@ -840,13 +947,12 @@ body:has(.hamburguer:hover) .painel,
 
     /* categorias e filtro */
     .filtro-cabecalho h2 { font-size: 1.9rem; }
-    .categorias-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 15px; }
-    .categoria:last-child:nth-child(odd) { grid-column: span 2; }
+    .categorias-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .filtro-cidades { width: 100%; min-width: 0; padding: 20px; }
 
     /* cards */
     .lugares { flex-direction: column; align-items: stretch; padding: 15px; }
-    .lugares-grid { grid-template-columns: 1fr; gap: 12px; }
+    .lugares-grid { grid-template-columns: 1fr; gap: 12px; width: 100%; margin: 0; }
     .lugar-card {
         display: grid;
         grid-template-columns: 110px minmax(0, 1fr);
@@ -873,7 +979,7 @@ body:has(.hamburguer:hover) .painel,
         justify-self: start;
         align-self: start;
     }
-    .lugar-card h3 { font-size: 1.05rem; line-height: 1.25; margin: 0 0 8px; white-space: normal; overflow-wrap: anywhere; }
+    .lugar-card h3 { font-size: 1.05rem; line-height: 1.25; min-height: 0; margin: 0 0 8px; white-space: normal; overflow-wrap: anywhere; }
     .lugar-card .especialidade,
     .lugar-card .especialidades {
         padding: 3px 8px;
@@ -915,8 +1021,11 @@ body:has(.hamburguer:hover) .painel,
     .rodape-marca,
     .rodape-redes { grid-column: 1 / -1; max-width: none; }
     .rodape-logo { width: 150px; margin-bottom: 10px; }
-    .rodape h3 { font-size: 1rem; margin-bottom: 12px; color: #E7B0DE; }
+    .rodape h3 { font-size: 1rem; margin-bottom: 12px; color: #f6d6c7; }
     .rodape li { margin-bottom: 8px; font-size: 0.95rem; }
     .redes-sociais { gap: 16px; }
     .direitos-autorais { margin-top: 24px; padding-top: 16px; font-size: 0.8rem; }
+
+    /* pop-up */
+    .modal-card { max-height: 90vh; overflow-y: auto; }
 }
