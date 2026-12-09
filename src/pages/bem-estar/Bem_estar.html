@@ -156,7 +156,7 @@
         <div class="lugares-grid">
 
             <!-- ESPORTES -->
-            <div href="" class="lugar-card" data-tipo="esportes">
+            <div href="" class="lugar-card" id="espaco" data-tipo="esportes">
                 <img src="../../../public/assets/images/bem-estar-img/vivamais.jpg" alt="logo" />
                 <h3>Espaço Viva +</h3><br>
                 <span class="especialidade">
@@ -192,7 +192,7 @@
                 </button>
             </div>
 
-            <div href="#" class="lugar-card" data-tipo="esportes">
+            <div href="#" class="lugar-card" id="sbasports" data-tipo="esportes">
                 <img src="../../../public/assets/images/bem-estar-img/sbasports.jpg" alt="logo" />
                 <h3>SBA Sports</h3>
                 <span class="especialidade">
@@ -229,7 +229,7 @@
             </div>
 
             <!-- LAZER -->
-            <div href="#" class="lugar-card" data-tipo="lazer">
+            <div href="#" id="clube-de-campo" class="lugar-card" data-tipo="lazer">
                 <img src="../../../public/assets/images/bem-estar-img/clube.jpg" alt="logo" />
                 <h3>Clube de campo Seabra</h3><br>
 
@@ -302,7 +302,7 @@
             </div>
 
             <!-- ACADEMIAS -->
-            <div class="lugar-card" data-tipo="academia">
+            <div class="lugar-card" id="centerfitness" data-tipo="academia">
                 <img src="../../../public/assets/images/bem-estar-img/f2center.jpg" alt="logo" />
                 <h3>F2 Center Fitness</h3><br>
 
@@ -320,7 +320,7 @@
                 </button>
             </div>
 
-            <div href="#" class="lugar-card" data-tipo="academia">
+            <div href="#" class="lugar-card" id="iron10gym" data-tipo="academia">
                 <img src="../../../public/assets/images/bem-estar-img/iron10.jpg" alt="logo" />
                 <h3>Iron 10 GYM</h3><br>
 
@@ -376,7 +376,7 @@
 
 
             <!-- CORPO E MENTE -->
-            <div href="#" class="lugar-card" data-tipo="corpo-e-mente">
+            <div href="#" class="lugar-card" id="nmm" data-tipo="corpo-e-mente">
                 <img src="../../../public/assets/images/bem-estar-img/massoterapia.jpg" alt="logo" />
                 <h3>Norma Martins Massoterapeuta</h3>
 
@@ -500,7 +500,7 @@
                     <h3>F2 Center Fitness</h3>
                     <span>Academia</span>
                 </div>
-                <button>Ver mais →</button>
+                <button onclick="document.querySelector('#centerfitness .agendar').click()">Ver mais →</button>
             </div>
 
 
@@ -511,7 +511,7 @@
                     <h3>Iron 10 Gym</h3>
                     <span>Academia</span>
                 </div>
-                <button>Ver mais →</button>
+                <button onclick="document.querySelector('#iron10gym .agendar').click()">Ver mais →</button>
             </div>
 
 
@@ -522,7 +522,7 @@
                     <h3>SBA Sports</h3>
                     <span>Esportes</span>
                 </div>
-                <button>Ver mais →</button>
+                <button onclick="document.querySelector('#sbasports .agendar').click()">Ver mais →</button>
             </div>
 
 
@@ -533,7 +533,7 @@
                     <h3>Espaço Viva +</h3>
                     <span>Esportes</span>
                 </div>
-                <button>Ver mais →</button>
+                <button onclick="document.querySelector('#espaco .agendar').click()">Ver mais →</button>
             </div>
 
 
@@ -545,7 +545,7 @@
                     <h3>Clube de campo Seabra</h3>
                     <span>Lazer</span>
                 </div>
-                <button>Ver mais →</button>
+                <button onclick="document.querySelector('#clube-de-campo .agendar').click()">Ver mais →</button>
             </div>
 
 
@@ -557,7 +557,7 @@
                     <h3>Norma Martins Massoterapeuta</h3>
                     <span>Corpo e mente</span>
                 </div>
-                <button>Ver mais →</button>
+                <button onclick="document.querySelector('#nmm .agendar').click()">Ver mais →</button>
             </div>
 
         </div>
