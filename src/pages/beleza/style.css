@@ -792,3 +792,131 @@ body:has(.hamburguer:hover) .painel,
     padding-top: 20px;
     text-align: center;
 }
+
+
+/* =============== RESPONSIVO =============== */
+
+/* ---------- Tablet ---------- */
+@media (max-width: 960px) {
+    .lugares { gap: 20px; }
+    .lugares-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; }
+
+    .cf-passos { flex-direction: column; }
+    .cf-card { flex: none; }
+}
+
+/* ---------- Celular ---------- */
+@media (max-width: 760px) {
+    /* topo e menu */
+    .nav1 { height: 70px; gap: 8px; padding: 0 8px; }
+    .nav1 .logo { width: 120px; max-height: 55px; object-fit: contain; }
+    .nav-top { display: none; }
+
+    .painel {
+        display: none;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        height: auto;
+        padding-top: 0;
+        transform: none;
+    }
+    .painel.aberto { display: flex; }
+    .painel a { min-height: 48px; padding: 0 24px; }
+
+    .hamburguer span { transition: 0.25s; }
+    .hamburguer[aria-expanded="true"] span:nth-child(1) { transform: translateY(9px) rotate(45deg); }
+    .hamburguer[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+    .hamburguer[aria-expanded="true"] span:nth-child(3) { transform: translateY(-9px) rotate(-45deg); }
+
+    /* capa e busca */
+    .hero { padding: 110px 20px 60px; }
+    .titulo h1 { font-size: clamp(2rem, 9vw, 2.8rem); }
+    .titulo p { font-size: 1.05rem; margin-top: 16px; }
+    .pesquisa { flex-wrap: wrap; padding: 10px; }
+    .pesquisa i { display: none; }
+    .pesquisa input { flex-basis: 100%; padding: 8px 6px; }
+    .pesquisa button { width: 100%; }
+
+    /* categorias e filtro */
+    .filtro-cabecalho h2 { font-size: 1.9rem; }
+    .categorias-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 15px; }
+    .categoria:last-child:nth-child(odd) { grid-column: span 2; }
+    .filtro-cidades { width: 100%; min-width: 0; padding: 20px; }
+
+    /* cards */
+    .lugares { flex-direction: column; align-items: stretch; padding: 15px; }
+    .lugares-grid { grid-template-columns: 1fr; gap: 12px; }
+    .lugar-card {
+        display: grid;
+        grid-template-columns: 110px minmax(0, 1fr);
+        grid-template-rows: auto auto 1fr auto;
+        column-gap: 12px;
+        align-content: start;
+        margin: 0;
+        padding: 10px;
+    }
+    .lugar-card br { display: none; }
+    .lugar-card img {
+        grid-column: 1;
+        grid-row: 1 / span 3;
+        width: 110px;
+        height: 110px;
+        aspect-ratio: auto;
+        align-self: center;
+    }
+    .lugar-card h3,
+    .lugar-card .especialidade,
+    .lugar-card .especialidades,
+    .lugar-card .localizacao {
+        grid-column: 2;
+        justify-self: start;
+        align-self: start;
+    }
+    .lugar-card h3 { font-size: 1.05rem; line-height: 1.25; margin: 0 0 8px; white-space: normal; overflow-wrap: anywhere; }
+    .lugar-card .especialidade,
+    .lugar-card .especialidades {
+        padding: 3px 8px;
+        border-radius: 6px;
+        font-size: 0.78rem;
+        font-weight: 600;
+    }
+    .lugar-card .localizacao { margin: 8px 0 0; font-size: 0.85rem; }
+    .lugar-card .agendar { grid-column: 1 / -1; margin-top: 10px; }
+
+    /* principais escolhas */
+    .principais-escolhas { padding: 60px 20px; }
+    .mais-vistos { margin-bottom: 40px; }
+    .mais-vistos h2 { font-size: 2rem; }
+    .servico { flex-wrap: wrap; }
+    .nome-servico { min-width: 0; }
+    .nome-servico h3 { font-size: 18px; }
+    .servico button { width: 100%; }
+
+    /* como funciona */
+    .como-funciona { padding: 20px 20px 60px; }
+    .cf-titulo { margin-bottom: 30px; }
+    .cf-titulo h2 { font-size: 2rem; }
+    .cf-passos { gap: 14px; }
+    .cf-card {
+        display: grid;
+        grid-template-columns: 44px 1fr;
+        column-gap: 15px;
+        padding: 20px;
+        text-align: left;
+    }
+    .cf-numero { grid-row: span 2; width: 44px; height: 44px; margin: 0; font-size: 1.2rem; }
+    .cf-card h3 { font-size: 1.15rem; margin-bottom: 6px; }
+    .cf-card p { font-size: 0.92rem; }
+
+    /* rodapé */
+    .rodape { padding: 32px 24px 20px; border-radius: 24px 24px 0 0; }
+    .rodape-conteudo { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 20px; }
+    .rodape-marca,
+    .rodape-redes { grid-column: 1 / -1; max-width: none; }
+    .rodape-logo { width: 150px; margin-bottom: 10px; }
+    .rodape h3 { font-size: 1rem; margin-bottom: 12px; color: #E7B0DE; }
+    .rodape li { margin-bottom: 8px; font-size: 0.95rem; }
+    .redes-sociais { gap: 16px; }
+    .direitos-autorais { margin-top: 24px; padding-top: 16px; font-size: 0.8rem; }
+}

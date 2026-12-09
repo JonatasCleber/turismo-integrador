@@ -34,3 +34,11 @@ document.getElementById('pesquisa').addEventListener('keydown', function (event)
     pesquisar();
   }
 });
+
+const botaoMenu = document.querySelector(".hamburguer");
+const painelMenu = document.querySelector(".painel");
+
+botaoMenu.addEventListener("click", () => {
+    const aberto = painelMenu.classList.toggle("aberto");
+    botaoMenu.setAttribute("aria-expanded", aberto);
+});

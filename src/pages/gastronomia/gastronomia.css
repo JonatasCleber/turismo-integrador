@@ -1,4 +1,213 @@
 :root {
+  --creme-fundo-principal: #f5efe4;
+  --dourado-detalhes: #d8b879;
+  --branco-cards: #ffffff;
+  --terracota-botoes: #c66b45;
+  --verde-claro-letras: #71805a;
+  --cinza-letras: #202020;
+  --verde-escuro-cabecalho: #4b1912;
+}
+
+.pesquisa {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 32px;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 8px 8px 8px 18px;
+  max-width: 600px;
+  box-shadow: rgba(65, 44, 30, 0.12);
+}
+
+.pesquisa i {
+  color: #c66b45;
+}
+
+.pesquisa input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  font: inherit;
+  font-size: 1rem;
+  padding: 10px 4px;
+  background: transparent;
+  color: #1F2634;
+}
+
+.pesquisa button {
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+  color: #ffffff;
+  background: #66231a;
+  padding: 11px 24px;
+  border-radius: 10px;
+  transition: background 0.2s;
+}
+
+.pesquisa button:hover {
+  background: #4b1912;
+}
+
+.nav-top {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-top:last-child {
+  padding: 0 20px;
+}
+
+.nav-top a {
+  color: #f9e8c8;
+  font-size: 1.05rem;
+  transition: color 0.2s;
+  text-decoration: none;
+}
+
+.nav-top a:hover {
+  color: white;
+}
+
+.nav1 {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 0 20px;
+  background-color: #4b1912f5;
+  color: var(--dourado-detalhes);
+  justify-content: space-between;
+  position: fixed;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 7px 20px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(5px);
+}
+
+.navTags a:hover {
+  color: #ffe0a3;
+  text-decoration: underline;
+}
+
+.nav1 .logo {
+  width: 150px;
+  height: auto;
+  display: block;
+  flex-shrink: 0;
+}
+
+.sair {
+  display: none;
+  margin-right: 0px;
+  position: relative;
+  padding: 10px 2px;
+  text-decoration: none;
+  text-align: center;
+  transform: translateY(-1px);
+  border-radius: 5px;
+  color: var(--branco-cards);
+  background-color: transparent;
+  transition: 0.2s;
+  border: none;
+}
+
+.sair:hover {
+  background-color: var(--cor-primaria-escura);
+}
+
+.btnEntrar {
+  margin-right: 10px;
+  display: inline-block;
+  padding: 10px 16px;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 5px;
+  color: var(--branco-cards);
+  background-color: var(--terracota-botoes);
+  transition: 0.2s;
+}
+
+.btnEntrar:hover {
+  background-color: #a94f30;
+}
+
+.lo-burguer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.painel {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  height: 100vh;
+  width: 200px;
+  transform: translateX(-150%);
+  transition: transform 0.65s ease;
+  background-color: #4b1912f5;
+  position: fixed;
+  z-index: 1000;
+  box-shadow: 0 18px 30px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(5px);
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+}
+
+.links a {
+  text-decoration: none;
+  padding: 17px 28px;
+  font-weight: 600;
+  color: #f5efe8;
+  position: relative;
+  top: 170px;
+  border-bottom: solid 0.1px rgba(255, 255, 255, 0.082);
+}
+
+.links a:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+  border-left: solid 2px white;
+  color: #f5dedb;
+}
+
+.hamburguer {
+  height: 60px;
+  width: 50px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+}
+
+.hamburguer span {
+  display: block;
+  width: 28px;
+  height: 3px;
+  border-radius: 2px;
+  background: rgb(234, 223, 204);
+}
+
+.hamburguer:hover span {
+  background: #ffffff;
+}
+
+body:has(.hamburguer:hover) .painel,
+.painel:hover {
+  transform: translateX(0);
+}
+
+:root {
     --creme-fundo-principal: #ede7d1;
     --dourado-detalhes: #f6d6c7;
     --branco-cards: #ffffff;
@@ -692,4 +901,138 @@ body {
         opacity: 1;
         transform: scale(1);
     }
+}
+
+/* =============== RESPONSIVO =============== */
+
+/* ---------- Tablet ---------- */
+@media (max-width: 960px) {
+    .lugares { gap: 20px; }
+    .lugares-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; }
+
+    .cf-passos { flex-direction: column; }
+    .cf-card { flex: none; }
+}
+
+/* ---------- Celular ---------- */
+@media (max-width: 760px) {
+    /* topo e menu */
+    .nav1 { height: 70px; gap: 8px; padding: 0 8px; }
+    .nav1 .logo { width: 120px; max-height: 55px; object-fit: contain; }
+    .nav-top { display: none; }
+
+    .painel {
+        display: none;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        height: auto;
+        gap: 0;
+        transform: none;
+    }
+    .painel.aberto { display: flex; }
+    .links a { top: 0; padding: 13px 24px; }
+
+    .hamburguer span { transition: 0.25s; }
+    .hamburguer[aria-expanded="true"] span:nth-child(1) { transform: translateY(9px) rotate(45deg); }
+    .hamburguer[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+    .hamburguer[aria-expanded="true"] span:nth-child(3) { transform: translateY(-9px) rotate(-45deg); }
+
+    /* capa e busca */
+    .hero {
+        padding: 110px 20px 60px;
+        background: linear-gradient(rgba(58, 2, 2, 0.8), rgba(58, 2, 2, 0.6)),
+            url(../../../public/assets/images/gastronomia-img/fundo.png) center / cover no-repeat;
+    }
+    .hero h1 { font-size: clamp(2rem, 9vw, 2.8rem); }
+    .hero br { display: none; }
+    .hero p { font-size: 1.05rem; margin-top: 16px; }
+    .pesquisa { flex-wrap: wrap; padding: 10px; }
+    .pesquisa i { display: none; }
+    .pesquisa input { flex-basis: 100%; padding: 8px 6px; }
+    .pesquisa button { width: 100%; }
+
+    /* categorias e filtro */
+    .filtro-cabecalho h2 { font-size: 1.9rem; }
+    .categorias-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .filtro-cidades { width: 100%; min-width: 0; padding: 20px; }
+
+    /* cards */
+    .lugares { flex-direction: column; align-items: stretch; padding: 15px; }
+    .lugares-grid { grid-template-columns: 1fr; gap: 12px; width: 100%; margin: 0; }
+    .lugar-card {
+        display: grid;
+        grid-template-columns: 110px minmax(0, 1fr);
+        grid-template-rows: auto auto 1fr auto;
+        column-gap: 12px;
+        align-content: start;
+        margin: 0;
+        padding: 10px;
+    }
+    .lugar-card br { display: none; }
+    .lugar-card img {
+        grid-column: 1;
+        grid-row: 1 / span 3;
+        width: 110px;
+        height: 110px;
+        aspect-ratio: auto;
+        align-self: center;
+    }
+    .lugar-card h3,
+    .lugar-card .especialidade,
+    .lugar-card .especialidades,
+    .lugar-card .localizacao {
+        grid-column: 2;
+        justify-self: start;
+        align-self: start;
+    }
+    .lugar-card h3 { font-size: 1.05rem; line-height: 1.25; min-height: 0; margin: 0 0 8px; white-space: normal; overflow-wrap: anywhere; }
+    .lugar-card .especialidade,
+    .lugar-card .especialidades {
+        padding: 3px 8px;
+        border-radius: 6px;
+        font-size: 0.78rem;
+        font-weight: 600;
+    }
+    .lugar-card .localizacao { margin: 8px 0 0; font-size: 0.85rem; }
+    .lugar-card .agendar { grid-column: 1 / -1; margin-top: 10px; }
+
+    /* principais escolhas */
+    .principais-escolhas { padding: 60px 20px; }
+    .mais-vistos { margin-bottom: 40px; }
+    .mais-vistos h2 { font-size: 2rem; }
+    .servico { flex-wrap: wrap; }
+    .nome-servico { min-width: 0; }
+    .nome-servico h3 { font-size: 18px; }
+    .servico button { width: 100%; }
+
+    /* como funciona */
+    .como-funciona { padding: 20px 20px 60px; }
+    .cf-titulo { margin-bottom: 30px; }
+    .cf-titulo h2 { font-size: 2rem; }
+    .cf-passos { gap: 14px; }
+    .cf-card {
+        display: grid;
+        grid-template-columns: 44px 1fr;
+        column-gap: 15px;
+        padding: 20px;
+        text-align: left;
+    }
+    .cf-numero { grid-row: span 2; width: 44px; height: 44px; margin: 0; font-size: 1.2rem; }
+    .cf-card h3 { font-size: 1.15rem; margin-bottom: 6px; }
+    .cf-card p { font-size: 0.92rem; }
+
+    /* rodapé */
+    .rodape { padding: 32px 24px 20px; border-radius: 24px 24px 0 0; }
+    .rodape-conteudo { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 20px; }
+    .rodape-marca,
+    .rodape-redes { grid-column: 1 / -1; max-width: none; }
+    .rodape-logo { width: 150px; margin-bottom: 10px; }
+    .rodape h3 { font-size: 1rem; margin-bottom: 12px; color: #f6d6c7; }
+    .rodape li { margin-bottom: 8px; font-size: 0.95rem; }
+    .redes-sociais { gap: 16px; }
+    .direitos-autorais { margin-top: 24px; padding-top: 16px; font-size: 0.8rem; }
+
+    /* pop-up */
+    .modal-card { max-height: 90vh; overflow-y: auto; }
 }
