@@ -89,42 +89,42 @@
 
       <div class="categorias-grid">
         <form action="#lugares" style="display: contents;">
-          <button onclick="filtrar('clinicaGeral')" class="categoria">
+          <button onclick="filtrar('clinicaGeral')" class="categoria" type="submit">
             <i class="fa-solid fa-stethoscope"></i>
             <span>Clinica Geral</span>
           </button>
         </form>
 
         <form action="#lugares" style="display: contents;">
-          <button onclick="filtrar('pediatria')" class="categoria">
+          <button onclick="filtrar('pediatria')" class="categoria" type="submit">
             <i class="fa-solid fa-baby"></i>
             <span>Pediatria</span>
           </button>
         </form>
 
         <form action="#lugares" style="display: contents;">
-          <button onclick="filtrar('fisioterapia')" class="categoria">
+          <button onclick="filtrar('fisioterapia')" class="categoria" type="submit">
             <i class="fa-solid fa-person-walking"></i>
             <span>Fisioteapia</span>
           </button>
         </form>
 
         <form action="#lugares" style="display: contents;">
-          <button onclick="filtrar('ginecologia')" class="categoria">
+          <button onclick="filtrar('ginecologia')" class="categoria" type="submit">
             <i class="fa-solid fa-person-pregnant"></i>
             <span>Ginecologia</span>
           </button>
         </form>
 
         <form action="#lugares" style="display: contents;">
-          <button onclick="filtrar('Dermatologia')" class="categoria">
+          <button onclick="filtrar('Dermatologia')" class="categoria" type="submit">
             <i class="fa-solid fa-hand-sparkles"></i>
             <span>Dermatologia</span>
           </button>
         </form>
 
         <form action="#lugares" style="display: contents;">
-          <button onclick="filtrar('todos')" class="categoria">
+          <button onclick="filtrar('todos')" class="categoria" type="submit">
             <i class="fa-solid fa-list"></i>
             <span>Ver todos</span>
           </button>
@@ -173,7 +173,7 @@
       </div>
       <div class="lugares-grid">
         <!-- Clinicas Gerais -->
-        <div href="#" class="lugar-card" data-tipo="clinicaGeral">
+        <div href="#" class="lugar-card" data-tipo="clinicaGeral" id="clinicaContiComigo">
           <img src="../../../public/assets/ImgConteudo/Saude img/ClinicaGeral/ClinicaContiComigow.png"
             alt="Clinica Conti Comigo" />
           <h3>Clínica Conti Comigo</h3>
@@ -251,7 +251,7 @@
         </div>
 
         <!-- Lugares de pediatria -->
-        <div href="#" class="lugar-card" id="orgpediatria" data-tipo="pediatria">
+        <div href="#" class="lugar-card" id="clinicaMeuMundinho" data-tipo="pediatria">
           <img src="../../../public/assets/ImgConteudo/Saude img/Pediatria/MeuMundinho.png" id="orgpediatria"
             alt="Pediatria" />
           <h3>Clínica Meu Mundinho</h3>
@@ -328,7 +328,7 @@
         </div>
 
         <!-- lugares de fisioterapia -->
-        <div href="#" class="lugar-card" data-tipo="fisioterapia">
+        <div href="#" class="lugar-card" id="CERII" data-tipo="fisioterapia">
           <img src="../../../public/assets/ImgConteudo/Saude img/Fisioterapia/CERII.png" alt="CER II" />
           <h3>CER II</h3>
 
@@ -346,7 +346,7 @@
           </button>
         </div>
 
-        <div href="#" class="lugar-card" data-tipo="fisioterapia">
+        <div href="#" class="lugar-card" id="fisioCOC" data-tipo="fisioterapia">
           <img src="../../../public/assets/ImgConteudo/Saude img/Fisioterapia/FisioCOCSeabra.png"
             alt="Café servido em uma cafeteria aconchegante" />
           <h3>Fisio COC</h3>
@@ -422,7 +422,7 @@
           </button>
         </div>
 
-        <div href="#" class="lugar-card" data-tipo="ginecologia">
+        <div href="#" class="lugar-card" id="clinicaMae" data-tipo="ginecologia">
           <img src="../../../public/assets/ImgConteudo/Saude img/Ginecolonogista/ClinicaMaeSeabra.png"
             alt="Café servido em uma cafeteria aconchegante" />
           <h3> Clínica Mãe</h3>
@@ -478,7 +478,7 @@
         </div>
 
         <!-- lugares de Dermatologia -->
-        <div href="#" class="lugar-card" data-tipo="Dermatologia">
+        <div href="#" class="lugar-card" id="policlinicaProvida" data-tipo="Dermatologia">
           <img src="../../../public/assets/ImgConteudo/Saude img/Dermatologita/Provida-Catite.png" alt="Provida" />
           <h3>Policlínica Provida</h3>
           <span class="especialidades">
@@ -587,7 +587,7 @@
             <h3>Clínica Conti Comigo</h3>
             <span>Clinica Geral</span>
           </div>
-          <button>Ver mais →</button>
+          <button onclick="document.querySelector('#clinicaContiComigo .agendar').click()">Ver mais →</button>
         </div>
 
         <div class="servico">
@@ -596,7 +596,7 @@
             <h3>Clínica Meu Mundinho</h3>
             <span>Pediatria</span>
           </div>
-          <button>Ver mais →</button>
+          <button onclick="document.querySelector('#clinicaMeuMundinho .agendar').click()">Ver mais →</button>
         </div>
 
         <div class="servico">
@@ -605,7 +605,7 @@
             <h3>Fisio COC</h3>
             <span>Fisioterapia</span>
           </div>
-          <button>Ver mais →</button>
+          <button onclick="document.querySelector('#fisioCOC .agendar').click()">Ver mais →</button>
         </div>
 
         <div class="servico">
@@ -615,7 +615,7 @@
             <h3>CER II</h3>
             <span>Fisioteapia</span>
           </div>
-          <button>Ver mais →</button>
+          <button onclick="document.querySelector('#CERII .agendar').click()">Ver mais →</button>
         </div>
 
         <div class="servico">
@@ -624,17 +624,17 @@
             <h3>Clínica Mãe</h3>
             <span>Ginecologia</span>
           </div>
-          <button>Ver mais →</button>
+          <button onclick="document.querySelector('#clinicaMae .agendar').click()">Ver mais →</button>
         </div>
 
         <div class="servico">
           <img class="numero" src="../../../public/assets/ImgConteudo/Saude img/Principais-Escolhas/Provida.jpg" alt="06">
 
-          <div class="nome-servico">
+          <div class="nome-servico" id="policlinicaProvida" data-tipo="Dermatologia">
             <h3>Policlínica Provida</h3>
             <span>Dermatologia</span>
           </div>
-          <button>Ver mais →</button>
+          <button onclick="document.querySelector('#policlinicaProvida .agendar').click()">Ver mais →</button>
         </div>
       </div>
     </section>

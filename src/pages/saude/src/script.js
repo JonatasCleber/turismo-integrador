@@ -55,7 +55,7 @@ window.addEventListener('DOMContentLoaded', () => {
 
 const modal = document.getElementById("modal");
 
-document.querySelectorAll(".agendar").forEach(botao => {
+document.querySelectorAll(".agendar", ".vermais").forEach(botao => {
     botao.addEventListener("click", () => {
         const card = botao.closest(".lugar-card");
 
