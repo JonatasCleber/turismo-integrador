@@ -676,12 +676,7 @@ summary:hover {
   color: oklch(0% 0 0);
   font-weight: 500;
 }
-.termosdeusod {
-  margin-top: 0;
-  position: relative;
-  transform: translate(27px, 20px);
-  font-size: 0.8rem;
-}
+
 .btn2-lembrar {
   display: flex;
   align-items: center;
@@ -988,7 +983,9 @@ input.login:hover {
   color: oklch(0% 0 0);
 }
 .termosdeuso {
+   width: 100%;
   margin-top: 15px;
+  text-align: justify;
   font-size: 0.8rem;
   color: oklch(33.191% 0.00977 260.764);
 }
